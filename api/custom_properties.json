@@ -3278,7 +3278,7 @@
                 "_list-group.scss"
             ],
             "other_values": [],
-            "value": "#{$list-group-action-active-bg}",
+            "value": "hsl(0, 0%, 90%)",
             "variable-name": "--bsi-list-group-action-active-bg"
         },
         {
@@ -3287,7 +3287,7 @@
                 "_list-group.scss"
             ],
             "other_values": [],
-            "value": "#{$list-group-action-active-color}",
+            "value": "var(--bsi-color-text-base)",
             "variable-name": "--bsi-list-group-action-active-color"
         },
         {
@@ -3296,7 +3296,7 @@
                 "_list-group.scss"
             ],
             "other_values": [],
-            "value": "#{$list-group-hover-bg}",
+            "value": "var(--bsi-color-background-muted)",
             "variable-name": "--bsi-list-group-action-hover-bg"
         },
         {
@@ -3305,7 +3305,7 @@
                 "_list-group.scss"
             ],
             "other_values": [],
-            "value": "#{$list-group-action-hover-color}",
+            "value": "var(--bsi-list-group-action-color)",
             "variable-name": "--bsi-list-group-action-hover-color"
         },
         {
@@ -3314,7 +3314,7 @@
                 "_list-group.scss"
             ],
             "other_values": [],
-            "value": "#{$list-group-action-color}",
+            "value": "var(--bsi-color-link)",
             "variable-name": "--bsi-list-group-action-color"
         },
         {
@@ -3323,7 +3323,7 @@
                 "_list-group.scss"
             ],
             "other_values": [],
-            "value": "#{$list-group-active-bg}",
+            "value": "var(--bsi-color-background-primary)",
             "variable-name": "--bsi-list-group-active-bg"
         },
         {
@@ -3332,7 +3332,7 @@
                 "_list-group.scss"
             ],
             "other_values": [],
-            "value": "#{$list-group-active-border-color}",
+            "value": "var(--bsi-list-group-active-bg)",
             "variable-name": "--bsi-list-group-active-border-color"
         },
         {
@@ -3341,7 +3341,7 @@
                 "_list-group.scss"
             ],
             "other_values": [],
-            "value": "#{$list-group-active-color}",
+            "value": "var(--bsi-color-text-inverse)",
             "variable-name": "--bsi-list-group-active-color"
         },
         {
@@ -3350,7 +3350,7 @@
                 "_list-group.scss"
             ],
             "other_values": [],
-            "value": "#{$list-group-bg}",
+            "value": "var(--bsi-color-background-inverse)",
             "variable-name": "--bsi-list-group-bg"
         },
         {
@@ -3359,7 +3359,7 @@
                 "_list-group.scss"
             ],
             "other_values": [],
-            "value": "#{$list-group-border-color}",
+            "value": "rgba(0, 0, 0, 0.125)",
             "variable-name": "--bsi-list-group-border-color"
         },
         {
@@ -3368,7 +3368,7 @@
                 "_list-group.scss"
             ],
             "other_values": [],
-            "value": "#{$list-group-border-radius}",
+            "value": "var(--bsi-radius-smooth)",
             "variable-name": "--bsi-list-group-border-radius"
         },
         {
@@ -3377,7 +3377,7 @@
                 "_list-group.scss"
             ],
             "other_values": [],
-            "value": "#{$list-group-border-width}",
+            "value": "var(--bsi-border-width)",
             "variable-name": "--bsi-list-group-border-width"
         },
         {
@@ -3386,7 +3386,7 @@
                 "_list-group.scss"
             ],
             "other_values": [],
-            "value": "#{$list-group-color}",
+            "value": "var(--bsi-color-text-base)",
             "variable-name": "--bsi-list-group-color"
         },
         {
@@ -3395,7 +3395,7 @@
                 "_list-group.scss"
             ],
             "other_values": [],
-            "value": "#{$list-group-disabled-bg}",
+            "value": "var(--bsi-list-group-bg)",
             "variable-name": "--bsi-list-group-disabled-bg"
         },
         {
@@ -3404,7 +3404,7 @@
                 "_list-group.scss"
             ],
             "other_values": [],
-            "value": "#{$list-group-disabled-color}",
+            "value": "hsl(0, 0%, 32%)",
             "variable-name": "--bsi-list-group-disabled-color"
         },
         {
@@ -3413,7 +3413,7 @@
                 "_list-group.scss"
             ],
             "other_values": [],
-            "value": "#{$list-group-item-padding-x}",
+            "value": "1rem",
             "variable-name": "--bsi-list-group-item-padding-x"
         },
         {
@@ -3422,7 +3422,7 @@
                 "_list-group.scss"
             ],
             "other_values": [],
-            "value": "#{$list-group-item-padding-y}",
+            "value": "1rem",
             "variable-name": "--bsi-list-group-item-padding-y"
         }
     ],
@@ -3498,7 +3498,7 @@
                 "_modal.scss"
             ],
             "other_values": [
-                "#{$modal-content-box-shadow-sm-up}"
+                "0 0.5rem 1rem rgba(0, 0, 0, 0.15)"
             ],
             "value": "var(--bsi-elevation-medium)",
             "variable-name": "--bsi-modal-box-shadow"
@@ -3574,10 +3574,10 @@
                 "_modal.scss"
             ],
             "other_values": [
-                "#{$modal-dialog-margin-y-sm-up}",
-                "#{$modal-dialog-margin}",
                 "#{min($v-gap * 8, 10vh)}",
-                "0"
+                "0",
+                "0.5rem",
+                "1.5rem"
             ],
             "value": "auto",
             "variable-name": "--bsi-modal-margin"
