@@ -112,12 +112,8 @@
 
 // Form
 @forward 'forms/forms';
-// @forward 'forms/labels'; // Keep? It was already removed in 3.x before this merge
 @forward 'forms/form-control';
-// @forward 'forms/form-range'; // Keep? It was already removed in 3.x before this merge
-// @forward 'forms/floating-labels'; // Keep? It was already removed in 3.x before this merge
 @forward 'forms/input-group';
-// @forward 'forms/validation'; // Keep? It was already removed in 3.x before this merge
 @forward 'forms/form-input-file';
 @forward 'forms/form-input-number';
 @forward 'forms/form-input-upload';
