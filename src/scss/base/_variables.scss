@@ -548,10 +548,6 @@ $small-font-size: 0.875rem !default;
 // Links
 $link-decoration: underline;
 
-//skiplinks
-$skiplinks-color: $primary !default;
-$skiplinks-bg: $color-background-primary-lighter !default;
-
 // Input
 
 $input-btn-padding-y: 0.375rem !default;
@@ -868,25 +864,10 @@ $accordion-button-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/20
 $accordion-button-active-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='#{$accordion-icon-active-color}'><path fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/></svg>") !default;
 // scss-docs-end accordion-variables
 
-// Skiplinks
-$skiplink-padding-y: 0.5rem;
-$skiplink-padding-x: 0.5rem;
-
 // Dropdown
 $dropdown-padding-y: 0.5rem !default;
 
 // scss-docs-end dropdown-variables
-
-// Dropdown custom
-$dropdown-menu-animation-speed: 0.3s;
-
-// Navs
-
-// scss-docs-start nav-variables
-$nav-pills-border-radius: $border-radius !default;
-$nav-pills-link-active-color: $component-active-color !default;
-$nav-pills-link-active-bg: $component-active-bg !default;
-// scss-docs-end nav-variables
 
 //Navigation
 
@@ -914,14 +895,9 @@ $header-slim-theme-light-button-color: $primary !default;
 $header-slim-theme-light-button-hover-color: $primary !default;
 
 // Header Center
-$header-center-max-height-mob: 80px;
 // Header Center theme light
 $header-center-theme-light-bg-color: $white !default;
 $header-center-theme-light-text-color: $primary !default;
-
-// Anchors vertical offset:
-$anchor-v-offset-lg: 72px;
-$anchor-v-offset: $header-center-max-height-mob + 16px;
 
 //cards
 $card-shadow: 0 2px 20px 0 rgba(0, 0, 0, 0.1) !default;
