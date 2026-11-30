@@ -77,9 +77,6 @@ $colors: map.merge(
   $colors
 );
 
-// Border Color
-$border-color: $gray-border !default;
-
 // Info Colors
 $success: $green-accessible !default;
 $info: $secondary !default;
@@ -390,7 +387,6 @@ $box-shadow-sm: 0 0.125rem 0.25rem rgba($black, 0.075) !default;
 $box-shadow-inset: inset 0 1px 2px rgba($black, 0.075) !default;
 // scss-docs-end box-shadow-variables
 
-$component-active-color: $white !default;
 $component-active-bg: $primary !default;
 
 $caret-width: 0.3em !default;
@@ -716,13 +712,6 @@ $form-validation-states: (
 ) !default;
 // scss-docs-end form-validation-states
 
-// Close
-
-// scss-docs-start close-variables
-$btn-close-color: $black !default;
-$btn-close-white-filter: invert(1) grayscale(100%) brightness(200%) !default;
-// scss-docs-end close-variables
-
 // Tables
 //
 // Customizes the `.table` component with basic values, each used across all table variations.
@@ -960,10 +949,3 @@ $offcanvas-transition-duration: 0.3s !default;
 $offcanvas-color: $modal-content-color !default;
 $offcanvas-backdrop-bg: $modal-backdrop-bg !default;
 $offcanvas-backdrop-opacity: $modal-backdrop-opacity !default;
-// ============================================================
-
-// NEW VARIABLES
-
-// Global colors used inside sass loops and maps
-$color-primary: var(--#{$prefix}theme-primary);
-$color-secondary: var(--#{$prefix}color-background-secondary);
