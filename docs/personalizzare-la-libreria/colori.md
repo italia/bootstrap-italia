@@ -201,7 +201,7 @@ Basta sovrascrivere le principali variabili `primary` per categoria seguendo la 
   --bsi-color-text-primary: var(--my-custom-primary-color);
   --bsi-color-background-primary: var(--my-custom-primary-color);
   --bsi-color-border-primary: var(--my-custom-primary-color);
-  --bsi-color-icon-primary: var(--my-custom-primary-color);
+  --bsi-icon-primary: var(--my-custom-primary-color);
 }
 ```
 
