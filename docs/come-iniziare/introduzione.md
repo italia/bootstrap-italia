@@ -75,10 +75,10 @@ Per importare solo i componenti necessari e ridurre le dimensioni del bundle fin
 
 ```scss
 // 1. Import base (obbligatorio)
-@use 'bootstrap-italia/src/scss/functions' as *;
-@use 'bootstrap-italia/src/scss/variables' as *;
-@use 'bootstrap-italia/src/scss/maps' as *;
-@use 'bootstrap-italia/src/scss/mixins' as *;
+@use 'bootstrap-italia/src/scss/base/functions' as *;
+@use 'bootstrap-italia/src/scss/base/variables' as *;
+@use 'bootstrap-italia/src/scss/base/maps' as *;
+@use 'bootstrap-italia/src/scss/base/mixins' as *;
 
 // 2. Import moduli (esempi)
 @use 'bootstrap-italia/src/scss/base/root' as *;
@@ -93,30 +93,16 @@ Per importare solo i componenti necessari e ridurre le dimensioni del bundle fin
 
 Quando si importano i moduli selettivamente, è necessario usare `as *` per rendere disponibili variabili, funzioni e mixin nel contesto corrente. 
 
-**Alternative:** Puoi usare un namespace custom (ad esempio, `as bsi`) per maggiore chiarezza, o omettere `as` per usare il namespace completo `bootstrap-italia.*`.
+**Alternative:** Puoi usare un namespace custom (ad esempio, `as bsi`) per maggiore chiarezza, o omettere `as` per usare come namespace il nome del file (per esempio `variables.$primary`).
 {% endcapture %}{% include callout.html content=callout type="warning" %}
 
 #### Metodo legacy (deprecato)
 
-##### Import completo:
 ```scss
 @import 'bootstrap-italia/src/scss/bootstrap-italia.scss';
 ```
 
-##### Import selettivo (ottimizzazione bundle):
-```scss
-// funzioni e variabili colore
-@import 'bootstrap-italia/src/scss/functions';
-@import 'bootstrap-italia/src/scss/utilities/colors_vars';
-
-//variables
-@import 'bootstrap-italia/src/scss/variables';
-
-//classi colore
-@import 'bootstrap-italia/src/scss/utilities/colors';
-
-// ...
-```
+Per l'import selettivo usa `@use`. Con `@import` non vanno importati insieme ai moduli i file di base che definiscono variabili (`base/config`, `base/variables`): i moduli li caricano già da soli con `@use`, e Sass si ferma sulle variabili definite due volte.
 
 {% capture callout %}
 **⚠️ Metodo deprecato**
