@@ -15,7 +15,6 @@
 // Variables
 //
 
-$_modal-icon-color: hsl(210, 100%, 40%); // was $primary
 $_modal-icon-distance: 16px; // was $v-gap * 2
 
 // Properties
@@ -269,7 +268,7 @@ $_modal-icon-distance: 16px; // was $v-gap * 2
           .icon {
             flex-shrink: 0;
             margin-right: $_modal-icon-distance;
-            fill: $_modal-icon-color;
+            fill: var(--#{$prefix}icon-primary);
           }
         }
       }
