@@ -15,8 +15,6 @@
 // Variables
 //
 
-$_modal-icon-distance: 16px; // was $v-gap * 2
-
 // Properties
 //
 
@@ -32,6 +30,7 @@ $_modal-icon-distance: 16px; // was $v-gap * 2
   --#{$prefix}modal-footer-gap: var(--#{$prefix}spacing-s); // Controls the footer gap for the modal, using spacing tokens.
   --#{$prefix}modal-header-border-color: var(--#{$prefix}color-border-subtle); // Controls the header border color for the modal, using color tokens.
   --#{$prefix}modal-header-border-width: 0; // Controls the header border width for the modal.
+  --#{$prefix}modal-icon-gap: var(--#{$prefix}spacing-s); // Controls the space between the icon and the title of the alert modal, using spacing tokens.
   --#{$prefix}modal-inner-border-radius: var(--#{$prefix}radius-smooth); // Controls the inner border radius for the modal, using radius tokens.
   --#{$prefix}modal-margin: auto; // Controls the margin for the modal.
   --#{$prefix}modal-padding: var(--#{$prefix}spacing-m); // Controls the padding for the modal, using spacing tokens.
@@ -267,7 +266,7 @@ $_modal-icon-distance: 16px; // was $v-gap * 2
           justify-content: left;
           .icon {
             flex-shrink: 0;
-            margin-right: $_modal-icon-distance;
+            margin-right: var(--#{$prefix}modal-icon-gap);
             fill: var(--#{$prefix}icon-primary);
           }
         }
