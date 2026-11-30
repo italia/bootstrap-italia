@@ -732,19 +732,12 @@ $table-cell-padding-y: 0.5rem !default;
 
 $table-th-font-weight: null !default;
 
-$table-striped-order: odd !default;
-$table-striped-columns-order: even !default;
-
-$table-group-separator-color: currentcolor !default;
-
 $table-caption-color: $text-muted !default;
 
 // scss-docs-end table-variables
 
 // Progress
 $progress-height: 16px;
-
-$progress-bar-animation-timing: 1s linear infinite !default;
 
 // z-index
 // scss-docs-start zindex-stack
@@ -770,10 +763,6 @@ $stretched-link-z-index: 1 !default;
 // Image thumbnails
 
 // scss-docs-start thumbnail-variables
-$thumbnail-padding: 0.25rem !default;
-$thumbnail-bg: $body-bg !default;
-$thumbnail-border-width: $border-width !default;
-$thumbnail-border-color: var(--#{$prefix}border-color) !default;
 $thumbnail-border-radius: $border-radius !default;
 $thumbnail-box-shadow: $box-shadow-sm !default;
 // scss-docs-end thumbnail-variables
@@ -782,7 +771,6 @@ $thumbnail-box-shadow: $box-shadow-sm !default;
 
 // scss-docs-start figure-variables
 $figure-caption-font-size: $small-font-size !default;
-$figure-caption-color: $gray-600 !default;
 // scss-docs-end figure-variables
 
 // Breadcrumbs
@@ -841,13 +829,6 @@ $pagination-transition:
 
 // scss-docs-end pagination-variables
 
-// Placeholders
-
-// scss-docs-start placeholders
-$placeholder-opacity-max: 0.5 !default;
-$placeholder-opacity-min: 0.2 !default;
-// scss-docs-end placeholders
-
 // scss-docs-start accordion-variables
 $accordion-color: $body-color !default; // Sass variable because of $accordion-button-icon
 
@@ -904,15 +885,6 @@ $card-shadow: 0 2px 20px 0 rgba(0, 0, 0, 0.1) !default;
 // Carousel
 $crs-dots-dimension: $v-gap * 2;
 
-// Gridlist **************
-$grid-item-df-proportion: 66.81222707423581%;
-$grid-item-df-double-proportion: 33.4061135371179%;
-$grid-item-text-size: 0.75rem;
-$grid-list-default-gap: 2px;
-$grid-list-text-gap: $v-gap;
-$grid-item-icon-size: 24px;
-$grid-item-overlay: hsla(210deg, 54%, 20%, 0.85);
-
 // transfer
 $transfer-border: 1px solid $neutral-1-a3 !default;
 $transfer-descr-color: $neutral-1-a8 !default;
@@ -928,10 +900,6 @@ $timeline-pin-circle-size: 48px;
 $timeline-pin-circle-border: $v-gap solid $white !default;
 $timeline-content-padding: 18px 18px 18px 40px;
 $timeline-content-padding-reverse: 18px 40px 18px 18px;
-
-//Sections
-$section-header-background-color: $primary-a7 !default; // Missing in the UI kit
-$section-user-header-background-color: $primary-a1 !default; // Missing in the UI kit
 
 // Grid breakpoints
 // Define the minimum dimensions at which your layout will change,
