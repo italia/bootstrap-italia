@@ -60,11 +60,11 @@ Alcuni esempi:
 
 - **Da variabili SCSS a CSS custom properties***
   - Versione 2: `$primary`, `$secondary`, `$font-size-base`
-  - Versione 3: `--bsi-color-primary`, `--bsi-color-secondary`, `--bsi-font-size-base`
+  - Versione 3: `--bsi-color-background-primary`, `--bsi-color-background-secondary`, `--bsi-body-font-size`. Il colore primario ha una custom property per ogni uso (`--bsi-color-text-primary`, `--bsi-color-border-primary`, `--bsi-icon-primary`, …), vedi [Colori]({{ site.baseurl }}/docs/personalizzare-la-libreria/colori/).
 
 - **Tipografia**
   - Versione 2: `$font-family-sans-serif`, `$headings-font-weight`
-  - Versione 3: `--bsi-font-family-*`, `--bsi-font-weight-*`, `--bsi-font-size-*`
+  - Versione 3: `--bsi-font-sans`, `--bsi-font-serif`, `--bsi-font-mono`, `--bsi-font-weight-*`, `--bsi-font-size-*`
 
 - **Ombreggiature**
   - Versione 2: `$box-shadow`, `$box-shadow-sm`, `$box-shadow-lg`
@@ -94,10 +94,7 @@ Bootstrap Italia 3 adotta convenzioni chiare per distinguere classi CSS e variab
 - Classi specifiche Bootstrap Italia: prefisso **`it-*`** (es. `.it-header`, `.it-card`)
 
 **CSS custom properties (variabili CSS)**
-- Variabili Bootstrap Italia: prefisso **`--bsi-*`** (es. `--bsi-color-primary`)
-- Variabili Bootstrap 5 native: prefisso **`--bs-*`** (es. `--bs-primary`)
-
-Questa distinzione garantisce compatibilità con Bootstrap 5 ed evita conflitti di naming.
+- Prefisso **`--bsi-*`** per tutte (es. `--bsi-color-text-primary`). Le custom properties `--bs-*` della versione 2 non esistono più.
 
 ### Font loading JS
 
@@ -133,29 +130,38 @@ npm install bootstrap-italia@^3.0.0
 
 ### Aggiornamento SCSS
 
-```bash
-// Nel tuo main.scss, sostituisci:
+La versione 3 si carica con `@use` al posto di `@import`, deprecato in Dart Sass:
+
+```scss
+// ❌ Versione 2
 @import "~bootstrap-italia/src/scss/bootstrap-italia.scss";
 
-// Con (se usi variabili personalizzate):
-// Importa i tuoi token personalizzati DOPO
-@import "~bootstrap-italia/src/scss/bootstrap-italia.scss";
-@import "custom-tokens";
+// ✅ Versione 3
+@use "bootstrap-italia/src/scss/bootstrap-italia.scss";
 ```
+
+Per l'import selettivo dei moduli vedi [Con SASS]({{ site.baseurl }}/docs/come-iniziare/introduzione/#con-sass) nell'introduzione.
+
+Le personalizzazioni passano dalle CSS custom properties, dichiarate dopo gli stili di Bootstrap Italia.
 
 ### Da variabili personalizzate a CSS custom properties
 
-```bash
+```scss
 // ❌ Versione 2
 $primary: #0066cc;
 $font-size-base: 1rem;
 
 // ✅ Versione 3
 :root {
-  --bsi-color-primary: #0066cc;
-  --bsi-font-size-base: 1rem;
+  --bsi-color-text-primary: #0066cc;
+  --bsi-color-background-primary: #0066cc;
+  --bsi-color-border-primary: #0066cc;
+  --bsi-icon-primary: #0066cc;
+  --bsi-body-font-size: 1rem;
 }
 ```
+
+In versione 2 il primario e le sue tonalità si calcolavano in Sass da `$primary-h`, `$primary-s` e `$primary-b`. In versione 3 ogni variante, compresi gli stati hover e active, è una custom property a sé, con il suo valore: vedi [Colori]({{ site.baseurl }}/docs/personalizzare-la-libreria/colori/).
 
 ### _Altri passaggi da definire_
 _Paragrafo da definire_
