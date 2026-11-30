@@ -1,7 +1,6 @@
 @use '../base/config' as *;
 @use '../base/variables' as *;
 @use '../base/mixins/border-radius' as *;
-@use '../base/mixins/deprecate' as *;
 @use '../base/mixins/reset-text' as *;
 @use '../base/mixins/breakpoints' as *;
 @use '../base/vendor/rfs' as *;
@@ -46,7 +45,6 @@
   font-size: var(--#{$prefix}tooltip-font-size);
   // Allow breaking very long words so they don't overflow the tooltip's bounds
   word-wrap: break-word;
-  @include deprecate('`$tooltip-margin`', 'v5', 'v5.x', true);
   // Our parent element can be arbitrary since tooltips are by default inserted as a sibling of their target element.
   // So reset our font and text properties to avoid inheriting weird values.
   @include reset-text();
