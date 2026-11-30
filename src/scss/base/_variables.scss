@@ -843,31 +843,10 @@ $dropdown-padding-y: 0.5rem !default;
 
 // scss-docs-end navbar-variables
 
-// navigation dark theme (mobile)
-$navigation-dark-text-color: $white !default; // missing in UI kit
-
-// navigation light theme (desktop)
-$navigation-light-bg-color: $white !default;
-$navigation-light-text-color: $primary !default;
-$navigation-light-megamenu-separator-color: $gray-border !default; // UI kit
-
 //navscroll dark theme mobile
 $navscroll-dark-bg-color: $neutral-1-a8 !default; // Missing in the new UI kit
 $navscroll-dark-text-color: $white !default;
 $navscroll-dark-separator-color: rgba(229, 229, 229, 0.3) !default; // Missing in the new UI kit
-
-// ##### HEADER #####
-
-// Header Slim theme light
-$header-slim-theme-light-bg-color: $white !default;
-$header-slim-theme-light-text-color: $primary !default;
-$header-slim-theme-light-button-color: $primary !default;
-$header-slim-theme-light-button-hover-color: $primary !default;
-
-// Header Center
-// Header Center theme light
-$header-center-theme-light-bg-color: $white !default;
-$header-center-theme-light-text-color: $primary !default;
 
 //cards
 $card-shadow: 0 2px 20px 0 rgba(0, 0, 0, 0.1) !default;
