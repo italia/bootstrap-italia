@@ -15,7 +15,6 @@
 //
 
 $_figure-caption-color: hsl(0, 0%, 32%); // was $gray-600
-$_thumbnail-bg: hsl(0, 0%, 100%); // was $body-bg
 $_thumbnail-border-color: var(--#{$prefix}border-color);
 $_thumbnail-border-width: 1px; // was $border-width
 $_thumbnail-padding: 0.25rem;
@@ -40,7 +39,7 @@ $_thumbnail-padding: 0.25rem;
 // Image thumbnails
 .img-thumbnail {
   padding: $_thumbnail-padding;
-  background-color: $_thumbnail-bg;
+  background-color: var(--#{$prefix}color-background-inverse);
   border: $_thumbnail-border-width solid $_thumbnail-border-color;
   @include border-radius($thumbnail-border-radius);
   @include box-shadow($thumbnail-box-shadow);
