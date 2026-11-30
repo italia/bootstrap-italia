@@ -364,7 +364,6 @@ $enable-button-pointers: true !default;
 $enable-rfs: true !default;
 $enable-validation-icons: true !default;
 $enable-negative-margins: false !default;
-$enable-deprecation-messages: true !default;
 $enable-important-utilities: true !default;
 
 // Spacing
@@ -801,7 +800,6 @@ $tooltip-padding-x: 1rem !default;
 $tooltip-font-size: $font-size-sm !default;
 $tooltip-color: $white !default;
 $tooltip-border-radius: $border-radius !default;
-$tooltip-margin: null !default;
 
 // Form tooltips must come after regular tooltips
 // scss-docs-start tooltip-feedback-variables
@@ -1011,12 +1009,6 @@ $popover-body-padding-x: $spacer !default;
 $popover-arrow-width: 1rem !default;
 $popover-arrow-height: 0.5rem !default;
 // scss-docs-end popover-variables
-
-// fusv-disable
-// Deprecated in Bootstrap 5.2.0 for CSS variables
-$popover-arrow-color: $popover-bg !default;
-$popover-arrow-outer-color: var(--#{$prefix}border-color-translucent) !default;
-// fusv-enable
 
 // Offcanvas
 

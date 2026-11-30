@@ -5,9 +5,6 @@
 // Vendor
 @forward 'vendor/rfs' hide divide, $enable-rfs;
 
-// Deprecate
-@forward 'mixins/deprecate';
-
 // Helpers
 @forward 'mixins/breakpoints';
 @forward 'mixins/image';
