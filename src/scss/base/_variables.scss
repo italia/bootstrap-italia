@@ -555,10 +555,8 @@ $input-btn-focus-color: rgba($component-active-bg, $input-btn-focus-color-opacit
 $input-btn-focus-blur: 0 !default;
 $input-btn-focus-box-shadow: 0 0 $input-btn-focus-blur $input-btn-focus-width $input-btn-focus-color !default;
 
-$input-btn-padding-y-sm: 0.25rem !default;
 $input-btn-font-size-sm: $font-size-sm !default;
 
-$input-btn-padding-y-lg: 0.5rem !default;
 $input-btn-font-size-lg: $font-size-lg !default;
 
 $input-btn-line-height: 1.5 !default;
@@ -578,23 +576,13 @@ $form-text-font-size: $small-font-size !default;
 $form-text-font-style: null !default;
 // scss-docs-end form-text-variables
 
-// scss-docs-start form-label-variables
-$form-label-margin-bottom: 0.5rem !default;
-$form-label-font-size: null !default;
-$form-label-font-style: null !default;
-$form-label-font-weight: null !default;
-$form-label-color: null !default;
-// scss-docs-end form-label-variables
-
 // scss-docs-start form-input-variables
 $input-padding-y: $input-btn-padding-y !default;
 $input-padding-x: $input-btn-padding-x !default;
 $input-line-height: $input-btn-line-height !default;
 
-$input-padding-y-sm: $input-btn-padding-y-sm !default;
 $input-font-size-sm: $input-btn-font-size-sm !default;
 
-$input-padding-y-lg: $input-btn-padding-y-lg !default;
 $input-font-size-lg: $input-btn-font-size-lg !default;
 
 $input-disabled-border-color: null !default;
@@ -603,9 +591,6 @@ $input-border-radius-sm: $border-radius-sm !default;
 $input-border-radius-lg: $border-radius-lg !default;
 
 $input-focus-width: $input-btn-focus-width !default;
-$input-focus-box-shadow: $input-btn-focus-box-shadow !default;
-
-$input-height-border: $input-border-width * 2 !default;
 
 $input-height-inner: add($input-line-height * 1em, $input-padding-y * 2) !default;
 $input-height-inner-half: add($input-line-height * 0.5em, $input-padding-y) !default;
@@ -643,46 +628,6 @@ $form-select-font-size-lg: $input-font-size-lg !default;
 $form-select-border-radius-lg: $input-border-radius-lg !default;
 
 // scss-docs-end form-select-variables
-
-// scss-docs-start form-range-variables
-$form-range-track-width: 100% !default;
-$form-range-track-height: 0.5rem !default;
-$form-range-track-cursor: pointer !default;
-$form-range-track-bg: $gray-300 !default;
-$form-range-track-border-radius: 1rem !default;
-$form-range-track-box-shadow: $box-shadow-inset !default;
-
-$form-range-thumb-width: 1rem !default;
-$form-range-thumb-height: $form-range-thumb-width !default;
-$form-range-thumb-bg: $component-active-bg !default;
-$form-range-thumb-border: 0 !default;
-$form-range-thumb-border-radius: 1rem !default;
-$form-range-thumb-box-shadow: 0 0.1rem 0.25rem rgba($black, 0.1) !default;
-$form-range-thumb-focus-box-shadow:
-  0 0 0 1px $body-bg,
-  $input-focus-box-shadow !default;
-$form-range-thumb-focus-box-shadow-width: $input-focus-width !default; // For focus box shadow issue in Edge
-$form-range-thumb-active-bg: tint-color($component-active-bg, 70%) !default;
-$form-range-thumb-disabled-bg: $gray-500 !default;
-$form-range-thumb-transition:
-  background-color 0.15s ease-in-out,
-  border-color 0.15s ease-in-out,
-  box-shadow 0.15s ease-in-out !default;
-// scss-docs-end form-range-variables
-
-// scss-docs-start form-floating-variables
-$form-floating-height: add(3.5rem, $input-height-border) !default;
-$form-floating-line-height: 1.25 !default;
-$form-floating-padding-x: $input-padding-x !default;
-$form-floating-padding-y: 1rem !default;
-$form-floating-input-padding-t: 1.625rem !default;
-$form-floating-input-padding-b: 0.625rem !default;
-$form-floating-label-opacity: 0.65 !default;
-$form-floating-label-transform: scale(0.85) translateY(-0.5rem) translateX(0.15rem) !default;
-$form-floating-transition:
-  opacity 0.1s ease-in-out,
-  transform 0.1s ease-in-out !default;
-// scss-docs-end form-floating-variables
 
 // Form validation
 
