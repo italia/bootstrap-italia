@@ -85,7 +85,7 @@ Alcuni esempi:
 
 Le CSS custom properties di ogni componente sono documentate nella tabella Properties delle relative schede di dettaglio. 
 
-### Variabili Sass, mixin e funzioni rimossi
+### Variabili Sass, mixin, funzioni e file rimossi
 
 La versione 3 non usa più le variabili Sass come superficie di personalizzazione: colori, tipografia, spaziature e stati dei componenti si cambiano con le CSS custom properties. Le variabili Sass della versione 2 che non hanno più effetto sul CSS compilato sono state rimosse da `base/_variables.scss` e `base/_config.scss`. Se il tuo progetto ne ridefinisce una, sostituiscila con la custom property corrispondente: con `@use … with (…)` una variabile rimossa dà errore di compilazione, con `@import` resta senza effetto.
 
@@ -102,10 +102,29 @@ Alcune corrispondenze frequenti:
 
 Sono stati rimossi anche mixin e funzioni che non venivano più usati:
 
-- mixin: `alert-variant`, `button-variant`, `button-outline-variant`, `button-size`, `color-scheme`, `gradient-x`, `gradient-y`, `gradient-directional`, `gradient-x-three-colors`, `gradient-y-three-colors`, `gradient-radial`, `pagination-size`, `resizable`, `text-emphasis-variant`, `deprecate`;
+- mixin: `alert-variant`, `button-variant`, `button-outline-variant`, `button-size`, `color-scheme`, `gradient-x`, `gradient-y`, `gradient-directional`, `gradient-x-three-colors`, `gradient-y-three-colors`, `gradient-radial`, `pagination-size`, `resizable`, `text-emphasis-variant`, `table-variant`, `deprecate`, `form-validation-state`, `form-validation-state-selector`;
 - funzioni: `color-hover`, `hsb-with-brightness-modifier`, `map-get-multiple`, `map-merge-multiple`, `url-friendly-color`, `varify`.
 
 Restano i mixin documentati in [Organizzare gli spazi]({{ site.baseurl }}/docs/organizzare-gli-spazi/introduzione/) e [Display]({{ site.baseurl }}/docs/organizzare-gli-spazi/display/): `media-breakpoint-only`, `media-breakpoint-between`, `visually-hidden-focusable`.
+
+Alcuni file Sass della versione 2 non ci sono più nella versione 3. Se il tuo progetto ne importava uno singolarmente, per esempio con `@import 'bootstrap-italia/src/scss/forms/form-range';`, togli l'import: per caricare i moduli della versione 3 vedi [Con SASS]({{ site.baseurl }}/docs/come-iniziare/introduzione/#con-sass).
+
+| File della versione 2 | Nella versione 3 |
+|---|---|
+| `components/_headerslimtheme.scss`, `_headercentertheme.scss`, `_headernavbar.scss`, `_headernavbartheme.scss` | Stili in `components/_header.scss` e `_headerslim.scss` |
+| `components/_navigationtheme.scss` | Stili in `components/_navbar.scss` |
+| `components/_navscrolltheme.scss` | Stili in `components/_navscroll.scss` |
+| `components/_sidebarthemes.scss` | Stili in `components/_sidebar.scss` |
+| `components/_point-list.scss` | Stili in `components/_timeline.scss` |
+| `components/_calendar.scss` | Stili in `components/_carousel.scss` |
+| `forms/_form-text.scss`, `forms/_form-check.scss` | Stili in `forms/_forms.scss` |
+| `forms/_validation.scss`, `forms/_just-validate.scss` | Stili in `forms/_form-validation.scss` |
+| `components/_card-old.scss` | Componente rimosso: usa la [card]({{ site.baseurl }}/docs/componenti/card/) |
+| `components/_toasts.scss` | Componente rimosso: usa [Notification]({{ site.baseurl }}/docs/componenti/notification/) |
+| `components/_pager.scss`, `forms/_labels.scss`, `forms/_form-range.scss`, `forms/_floating-labels.scss` | Nessun file corrispondente |
+| `base/mixins/_alert.scss`, `_buttons.scss`, `_color-scheme.scss`, `_deprecate.scss`, `_forms.scss`, `_pagination.scss`, `_resize.scss`, `_table-variants.scss`, `_text-emphasis.scss` | Mixin rimossi, elencati sopra |
+
+Le classi definite solo nei file senza corrispondente, come `.form-range` e `.col-form-label`, nella versione 3 non hanno stili.
 
 ### Convenzioni di naming
 
