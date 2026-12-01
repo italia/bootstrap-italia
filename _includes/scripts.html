@@ -96,34 +96,41 @@
     });
   }
 </script>
-{%- if page.layout == "default" or page.layout == "docs" -%}
+{%- if page.layout == "docs" -%}
 <script src="{{ site.baseurl }}/docs/assets/dist/js/docs.min.js?{{ buildTime }}"></script>
 <script src="{{ site.baseurl }}/docs/assets/src/js/vendor/anchor.min.js"></script>
 <script src="{{ site.baseurl }}/docs/assets/src/js/vendor/clipboard.min.js"></script>
-<script src="{{ site.baseurl }}/docs/assets/src/js/vendor/tsparticles.min.js"></script>
 
 <script src="{{ site.baseurl }}/docs/assets/src/js/docs.js?{{ buildTime }}"></script>
-
-<script src="{{ site.baseurl }}/docs/assets/src/js/vendor/tweenjs.min.js"></script>
-<script src="{{ site.baseurl }}/docs/assets/src/js/vendor/easeljs.min.js"></script>
-<script src="{{ site.baseurl }}/docs/assets/src/js/vendor/preloadjs.min.js"></script>
 
 <script>
   window.SITE_BASEURL = '{{ site.baseurl }}';
 </script>
 
+{%- if page.url == '/' -%}
 <script>
-  var manifest = [
-    { src: '{{ site.baseurl }}/docs/assets/img/cover/cover-animation-1.png', id: 'cover-1' },
-    { src: '{{ site.baseurl }}/docs/assets/img/cover/cover-animation-2.png', id: 'cover-2' },
-    { src: '{{ site.baseurl }}/docs/assets/img/cover/cover-animation-3.png', id: 'cover-3' },
-    { src: '{{ site.baseurl }}/docs/assets/img/cover/cover-animation-4.png', id: 'cover-4' },
-    { src: '{{ site.baseurl }}/docs/assets/img/cover/cover-animation-5.png', id: 'cover-5' },
-    { src: '{{ site.baseurl }}/docs/assets/img/cover/cover-animation-6.png', id: 'cover-6' },
-    { src: '{{ site.baseurl }}/docs/assets/img/cover/cover-animation-7.png', id: 'cover-7' },
-  ]
+  // Animazione della pagina iniziale: si carica solo qui e solo se chi legge
+  // non ha chiesto di ridurre il movimento. Altrimenti resta l'immagine statica.
+  (function () {
+    if (!document.querySelector('.bd-cover')) return
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    var img = '{{ site.baseurl }}/docs/assets/img/cover/cover-animation-'
+    window.manifest = [1, 2, 3, 4, 5, 6, 7].map(function (n) {
+      return { src: img + n + '.webp', id: 'cover-' + n, type: 'image' }
+    })
+    var js = '{{ site.baseurl }}/docs/assets/src/js/'
+    var files = ['vendor/easeljs.min.js', 'vendor/tweenjs.min.js', 'vendor/preloadjs.min.js', 'cover-animation.js?{{ buildTime }}']
+    ;(function load(i) {
+      if (i === files.length) return initCoverAnimation()
+      var s = document.createElement('script')
+      s.src = js + files[i]
+      s.onload = function () { load(i + 1) }
+      document.body.appendChild(s)
+    })(0)
+  })()
 </script>
-<script src="{{ site.baseurl }}/docs/assets/src/js/cover-animation.js?{{ buildTime }}"></script>
+{%- endif -%}
+
 {%- endif -%} {%- if page.layout == "docs" -%} {% comment %}La ricerca è gestita con Algolia DocSearch
 https://github.com/algolia/docsearch{% endcomment %}
 <script src="https://cdn.jsdelivr.net/npm/@docsearch/js@4"></script>

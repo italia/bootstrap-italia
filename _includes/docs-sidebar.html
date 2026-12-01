@@ -51,9 +51,11 @@
               id="collapse-{{ forloop.index }}">
               {%- for doc in group.pages -%}
               {%- assign doc_slug = doc.title | slugify -%}
+              {%- assign doc_url = doc.url -%}
+              {%- if doc_url == nil -%}{%- assign doc_url = '/docs/' | append: group_slug | append: '/' | append: doc_slug | append: '/' -%}{%- endif -%}
               <li>
-                <a class="list-item {% if page.group == group_slug and page_slug == doc_slug %}active{% endif %}"
-                  href="{{ site.baseurl }}/docs/{{ group_slug }}/{{ doc_slug }}/">
+                <a class="list-item {% if page.url == doc_url %}active{% endif %}"
+                  href="{{ site.baseurl }}{{ doc_url }}"{% if page.url == doc_url %} aria-current="page"{% endif %}>
                   <span>{{ doc.title }}</span>
                   {%- if doc.status %}<span class="badge bg-secondary text-white">{{ doc.status }}</span>{%- endif -%}
                 </a>

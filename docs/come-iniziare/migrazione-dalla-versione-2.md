@@ -198,7 +198,7 @@ La versione 3 si carica con `@use` al posto di `@import`, deprecato in Dart Sass
 @use "bootstrap-italia/src/scss/bootstrap-italia.scss";
 ```
 
-Per l'import selettivo dei moduli vedi [Con SASS]({{ site.baseurl }}/docs/come-iniziare/introduzione/#con-sass) nell'introduzione.
+Per l'import selettivo dei moduli vedi [Con SASS]({{ site.baseurl }}/docs/come-iniziare/installazione/#con-sass) nella pagina Installazione.
 
 Le personalizzazioni passano dalle CSS custom properties, dichiarate dopo gli stili di Bootstrap Italia.
 

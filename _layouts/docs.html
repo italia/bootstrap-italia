@@ -21,7 +21,13 @@
         {% if page.toc %} {% include docs-toc.html %} {% endif %}
 
         <main class="col-12 col-lg-9 col-xl-8 py-lg-3 px-lg-3 bd-content">
+          {%- if page.url == '/' %}
+          <h1 class="bd-title bd-title-brand" id="content">
+            <span class="bd-title-logo" aria-hidden="true">{%- include icons/it-logo.svg -%}</span>{{ page.title | smartify }}
+          </h1>
+          {%- else %}
           <h1 class="bd-title" id="content">{{ page.title | smartify }}</h1>
+          {%- endif %}
           <p class="lead">{{ page.description | smartify }}</p>
           {{ content }}
         </main>
