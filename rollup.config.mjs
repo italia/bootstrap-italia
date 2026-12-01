@@ -3,7 +3,6 @@ import copy from 'rollup-plugin-copy'
 import svgSprite from 'rollup-plugin-svg-sprite-deterministic'
 import sass from 'rollup-plugin-sass'
 import terser from '@rollup/plugin-terser';
-import legacy from '@rollup/plugin-legacy'
 import nodeResolve from '@rollup/plugin-node-resolve'
 import injectProcessEnv from 'rollup-plugin-inject-process-env'
 import commonjs from 'rollup-plugin-commonjs'
@@ -150,11 +149,6 @@ export default [
       babel({
         babelHelpers: 'bundled',
         exclude: 'node_modules/**',
-      }),
-      legacy({
-        './cover-animation.js': {
-          initCoverAnimation: 'animation.initCoverAnimation',
-        },
       }),
       sass({
         api: 'modern',
