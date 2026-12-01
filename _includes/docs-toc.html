@@ -1,6 +1,14 @@
+{%- comment -%}
+Indice della pagina con la sidebar di BSI (linea a sinistra): solo i titoli h2, come
+l'indice di Dev Kit Italia. La voce attiva la segna docs.js.
+{%- endcomment -%}
 <div class="d-none d-xl-block col-xl-2 bd-toc">
-  <div class="sidebar-wrapper">
-    <h3>{{ page.title | smartify }}</h3>
-    {{ content | toc_only }}
-  </div>
+  <nav class="sidebar-wrapper it-line-left-side" aria-labelledby="bd-toc-title">
+    <h3 id="bd-toc-title">Indice</h3>
+    <div class="sidebar-linklist-wrapper">
+      <div class="link-list-wrapper">
+        {{ content | toc_only | replace: 'class="section-nav"', 'class="section-nav link-list"' | replace: '<a href="', '<a class="list-item" href="' }}
+      </div>
+    </div>
+  </nav>
 </div>
