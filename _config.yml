@@ -40,7 +40,7 @@ plugins:
   - jekyll-toc
 
 toc:
-  max_level: 3
+  max_level: 2
 
 # Social
 title: 'Bootstrap Italia'
