@@ -7,7 +7,7 @@
 <meta name="generator" content="Jekyll v{{ jekyll.version }}" />
 
 <title>
-  {%- if page.title -%} {{ page.title | smartify }} · {{ site.title | smartify }} {%- else -%} {{ site.title | smartify }} · {{ site.description | smartify }}
+  {%- if page.title == site.title -%} {{ site.title | smartify }} {%- elsif page.title -%} {{ page.title | smartify }} · {{ site.title | smartify }} {%- else -%} {{ site.title | smartify }} · {{ site.description | smartify }}
   {%- endif -%}
 </title>
 <!-- Bootstrap core CSS -->

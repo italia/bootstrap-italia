@@ -3,6 +3,8 @@
 - title: Come iniziare
   pages:
     - title: Introduzione
+      url: /
+    - title: Installazione
     - title: Font
     - title: Migrazione dalla versione 2
     - title: Strumenti di compilazione

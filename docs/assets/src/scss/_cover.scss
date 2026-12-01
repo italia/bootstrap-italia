@@ -1,0 +1,64 @@
+@use 'src/scss/base/config' as *;
+
+// Titolo della pagina iniziale: logo e nome, come l'Introduzione di Dev Kit Italia
+.bd-title-brand {
+  display: flex;
+  gap: var(--#{$prefix}spacing-m);
+  align-items: center;
+}
+
+.bd-title-logo {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 1.5em;
+  height: 1.5em;
+  background-color: var(--#{$prefix}color-background-primary);
+
+  svg {
+    width: 70%;
+    height: auto;
+  }
+}
+
+// Illustrazione animata della pagina iniziale (vedi cover-animation.js).
+// L'immagine statica è il poster durante il caricamento e resta l'unica
+// immagine con prefers-reduced-motion; il canvas la sostituisce quando parte.
+
+.bd-cover {
+  max-width: 600px;
+  margin: 1.5rem auto;
+}
+
+.bd-cover-media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+
+  img,
+  canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  canvas {
+    visibility: hidden;
+  }
+}
+
+.bd-cover.is-playing .bd-cover-media {
+  canvas {
+    visibility: visible;
+  }
+
+  img {
+    visibility: hidden;
+  }
+}
+
+.bd-cover-toggle:not([hidden]) {
+  display: block;
+  margin-left: auto;
+}
