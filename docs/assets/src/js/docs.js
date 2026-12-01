@@ -82,4 +82,50 @@
   makeArray(document.querySelectorAll('.bd-content > h2, .bd-content > h3, .bd-content > h4, .bd-content > h5')).forEach(function (hEl) {
     hEl.innerHTML = '<span class="bd-content-title">' + hEl.innerHTML + '</span>'
   })
+
+  // Indice di pagina: segna il titolo h2 che si sta leggendo, come l'indice di Dev Kit Italia.
+  // Attivo l'ultimo titolo salito sopra il 30% della finestra; in cima alla pagina il primo,
+  // in fondo l'ultimo (sulle pagine corte gli ultimi titoli non arrivano mai in alto).
+  var tocLinks = makeArray(document.querySelectorAll('#toc a[href^="#"]'))
+  if (tocLinks.length) {
+    var tocTargets = tocLinks.map(function (link) {
+      return document.getElementById(decodeURIComponent(link.hash.slice(1)))
+    })
+    var updateToc = function () {
+      var line = window.innerHeight * 0.3
+      var current = 0
+      tocTargets.forEach(function (target, i) {
+        if (target && target.getBoundingClientRect().top <= line) {
+          current = i
+        }
+      })
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) {
+        current = tocTargets.length - 1
+      }
+      tocLinks.forEach(function (link, i) {
+        link.classList.toggle('active', i === current)
+        if (i === current) {
+          link.setAttribute('aria-current', 'location')
+        } else {
+          link.removeAttribute('aria-current')
+        }
+      })
+    }
+    var tocTicking = false
+    window.addEventListener(
+      'scroll',
+      function () {
+        if (!tocTicking) {
+          tocTicking = true
+          window.requestAnimationFrame(function () {
+            updateToc()
+            tocTicking = false
+          })
+        }
+      },
+      { passive: true }
+    )
+    window.addEventListener('resize', updateToc)
+    updateToc()
+  }
 })()
