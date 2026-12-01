@@ -1,119 +1,117 @@
 @use 'src/scss/base/config' as *;
 @use 'src/scss/base/variables' as *;
 @use 'src/scss/base/mixins/breakpoints' as *;
-@use 'colors' as *;
 
-.bd-navbar {
-  background-color: $primary;
-  padding: 0.75rem 0 !important;
+// Header della documentazione: usa header slim e header centrale di Bootstrap Italia.
+// Qui solo gli aggiustamenti propri della doc.
 
-  @include media-breakpoint-down(md) {
-    .navbar-nav-scroll {
-      max-width: 100%;
-      height: 2.5rem;
-      margin-top: 0.25rem;
-      overflow: hidden;
-      font-size: 0.875rem;
+// Menu della documentazione su mobile: barra fissa in basso che apre la sidebar
+// in un pannello navbarcollapsible (come navscroll con .it-bottom-navscroll).
+// Da lg la sidebar torna una colonna e la barra sparisce.
+$bd-docs-nav-toggle-height: 3.5rem;
 
-      .navbar-nav {
-        padding-bottom: 2rem;
-        overflow-x: auto;
-        white-space: nowrap;
-        -webkit-overflow-scrolling: touch;
-      }
-    }
+.bd-docs-nav-toggle {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 1030; // sotto il pannello aperto (navbar-collapsable-zindex)
+  display: flex;
+  gap: var(--#{$prefix}spacing-xs);
+  align-items: center;
+  width: 100%;
+  min-height: $bd-docs-nav-toggle-height;
+  padding: var(--#{$prefix}spacing-s) var(--#{$prefix}spacing-m);
+  padding-bottom: calc(var(--#{$prefix}spacing-s) + env(safe-area-inset-bottom));
+  border: 0;
+  background: var(--#{$prefix}page-background);
+  box-shadow: var(--#{$prefix}navscroll-bottom-box-shadow, 0 -2px 8px rgba(0, 0, 0, 0.15));
+  color: var(--#{$prefix}color-text-primary);
+  font-weight: var(--#{$prefix}font-weight-solid);
+  text-align: left;
+
+  .bd-docs-nav-toggle-current {
+    overflow: hidden;
+    color: var(--#{$prefix}color-text-base);
+    font-weight: var(--#{$prefix}font-weight-base);
+    text-overflow: ellipsis;
+    white-space: nowrap;
   }
 
-  &.bd-navbar--slim {
-    min-height: 5rem;
-    @include media-breakpoint-up(md) {
-      @supports (position: sticky) {
-        position: sticky;
-        top: 0;
-        z-index: 9;
-      }
-    }
-  }
-
-  .navbar-nav {
-    .nav-link {
-      padding-right: 0.5rem;
-      padding-left: 0.5rem;
-      color: #fff;
-
-      &.active,
-      &:hover {
-        color: #fff;
-        background-color: transparent;
-      }
-
-      &.active {
-        font-weight: 500;
-      }
-    }
-  }
-
-  .navbar-nav-svg {
-    display: inline-block;
-    width: 1rem;
-    height: 1rem;
-    vertical-align: text-top;
-  }
-
-  .dropdown-menu {
-    font-size: 0.875rem;
-  }
-
-  .dropdown-item.active {
-    font-weight: 500;
-    color: $gray-900;
-    background-color: transparent;
-    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath fill='%23292b2c' d='M2.3 6.73L.6 4.53c-.4-1.04.46-1.4 1.1-.8l1.1 1.4 3.4-3.8c.6-.63 1.6-.27 1.2.7l-4 4.6c-.43.5-.8.4-1.1.1z'/%3E%3C/svg%3E");
-    background-repeat: no-repeat;
-    background-position: 0.4rem 0.6rem;
-    background-size: 0.75rem 0.75rem;
-  }
-}
-
-.bd-search {
-  background-color: $white;
-  position: relative; // To contain the Algolia search
   @include media-breakpoint-up(lg) {
-    max-width: 20rem;
-  }
-
-  .form-control:focus {
-    border-color: $primary-bright;
-    box-shadow: 0 0 0 3px rgba($primary-bright, 0.25);
+    display: none;
   }
 }
 
-.bd-menu-docs-toggle {
-  line-height: 1;
-  color: $gray-900;
+@include media-breakpoint-down(lg) {
+  body {
+    padding-bottom: calc(#{$bd-docs-nav-toggle-height} + env(safe-area-inset-bottom));
+  }
+
+  html {
+    scroll-padding-bottom: calc(#{$bd-docs-nav-toggle-height} + 1rem);
+  }
 }
 
-.bd-logo-title {
-  font-size: clamp(24px, 3vw, 32px);
-  font-weight: 600;
-  line-height: 1.2;
-  letter-spacing: unset;
-  margin-bottom: 0;
+// La sidebar usa il pannello della navbar (navbarcollapsible), ma non il suo sfondo
+.bd-docs-nav.navbar {
+  --#{$prefix}navbar-background: transparent;
+  padding: 0;
 }
 
-.bd-logo-mark {
-  svg {
+// Da lg il pannello è la colonna della sidebar: niente flex di .menu-wrapper
+@include media-breakpoint-up(lg) {
+  .bd-links .menu-wrapper {
     display: block;
-    height: clamp(32px, 5vw, 48px);
-    width: auto;
   }
 }
 
-.bd-logo-subtitle {
-  padding-top: 0 !important;
-  margin-bottom: 0 !important;
-  font-size: 14px;
-  line-height: 1;
-  font-weight: 300;
-  letter-spacing: normal;
+.it-header-slim-wrapper .bd-header-owners {
+  display: flex;
+  gap: var(--#{$prefix}spacing-s);
+
+  abbr {
+    text-decoration: none;
+    cursor: inherit;
+  }
+}
+
+// Link dello slim header a destra: l'allineamento di _headerslim.scss vale solo per
+// .link-list-wrapper.collapse. Sotto lg i link sono nascosti e finiscono nel menu.
+.it-header-slim-wrapper .nav-mobile {
+  .link-list-wrapper {
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  .link-list {
+    display: flex;
+    gap: var(--#{$prefix}spacing-s);
+  }
+}
+
+.it-brand-wrapper .bd-logo-mark svg {
+  display: block;
+  width: auto;
+  height: var(--#{$prefix}header-brand-size);
+  margin-right: var(--#{$prefix}spacing-s);
+}
+
+.it-header-center-wrapper .it-socials .bd-header-version {
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+  color: var(--#{$prefix}header-center-text-color);
+  text-decoration: none;
+}
+
+.it-search-wrapper .search-link {
+  border: 0;
+  padding: 0;
+}
+
+// Menu del sito su mobile: la lista principale è vuota e nascosta (vedi docs-navbar.html),
+// quindi niente separatore prima dei link dello slim header.
+#bd-site-nav .navbar-nav[hidden] + .navbar-nav::before {
+  display: none;
 }
