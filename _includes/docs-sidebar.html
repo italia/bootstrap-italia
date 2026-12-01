@@ -1,5 +1,24 @@
-<nav class="collapse bd-links" id="bd-docs-nav">
-  {%- assign page_slug = page.url | split: '/' | last -%}
+{%- assign page_slug = page.url | split: '/' | last -%}
+{%- assign current_group = nil -%}
+{%- for g in site.data.nav -%}{%- assign g_slug = g.title | slugify -%}{%- if g_slug == page.group -%}{%- assign current_group = g -%}{%- endif -%}{%- endfor -%}
+{%- comment -%}Etichetta della pagina corrente come nel menu (può differire dal titolo, es. la pagina iniziale){%- endcomment -%}
+{%- assign current_label = page.title -%}
+{%- for doc in current_group.pages -%}{%- assign d_slug = doc.title | slugify -%}{%- if doc.url == page.url or d_slug == page_slug -%}{%- assign current_label = doc.title -%}{%- endif -%}{%- endfor -%}
+<nav class="bd-docs-nav navbar navbar-expand-lg" aria-label="Documentazione">
+  <button class="bd-docs-nav-toggle" type="button" aria-controls="bd-docs-nav"
+    data-bs-toggle="navbarcollapsible" data-bs-target="#bd-docs-nav">
+    <svg class="icon icon-sm icon-primary" aria-hidden="true"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-list"></use></svg>
+    <span class="bd-docs-nav-toggle-label">Documentazione</span>
+    <span class="bd-docs-nav-toggle-current">{% if current_group.pages %}{{ current_group.title }} · {% endif %}{{ current_label }}</span>
+  </button>
+  <div class="navbar-collapsable bd-links" id="bd-docs-nav" tabindex="-1">
+    <div class="close-div">
+      <button class="btn close-menu" type="button">
+        <span class="visually-hidden">Chiudi il menu della documentazione</span>
+        <svg class="icon" aria-hidden="true"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-close-big"></use></svg>
+      </button>
+    </div>
+    <div class="menu-wrapper">
 
   <div class="sidebar-wrapper it-line-right-side">
     <h3 class="no_toc">Documentazione</h3>
@@ -70,6 +89,8 @@
           </div>
         </div>
       </div>
+    </div>
+  </div>
     </div>
   </div>
 </nav>

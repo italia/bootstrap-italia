@@ -16,8 +16,8 @@
 
   @supports (position: sticky) {
     position: sticky;
-    top: 5rem;
-    height: calc(100vh - 5rem);
+    top: 0;
+    height: 100vh;
     overflow-y: auto;
   }
 
@@ -71,15 +71,10 @@
   .bd-links {
     padding: 0;
 
-    @include media-breakpoint-up(md) {
+    @include media-breakpoint-up(lg) {
       @supports (position: sticky) {
-        max-height: calc(100vh - 5rem);
+        max-height: 100vh;
       }
-    }
-
-    // Override collapse behaviors
-    @include media-breakpoint-up(md) {
-      display: block !important;
     }
   }
 
@@ -104,14 +99,14 @@
     }
   }
 
-  @include media-breakpoint-up(md) {
+  @include media-breakpoint-up(lg) {
     padding: 1.5rem 0;
     border-right: 1px solid rgba(0, 0, 0, 0.1);
 
     @supports (position: sticky) {
       position: sticky;
-      top: 5rem;
-      height: calc(100vh - 5rem);
+      top: 0;
+      height: 100vh;
       overflow-y: auto;
     }
   }
