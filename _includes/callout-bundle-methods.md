@@ -7,5 +7,5 @@ Nel caso in cui si desidera importare e inizializzare autonomamente il component
 l'attributo {{toggle-specific}} *non* deve essere incluso così da evitare 
 inizializzazioni automatiche che possono portare a comportamenti inaspettati.
 
-Per maggiori informazioni consulta la [sezione JavaScript di Bootstrap Italia]({{ site.baseurl }}/docs/come-iniziare/introduzione/#javascript).
+Per maggiori informazioni consulta la [sezione JavaScript di Bootstrap Italia]({{ site.baseurl }}/docs/come-iniziare/installazione/#javascript).
 {% endcapture %}{% include callout.html content=callout type="warning" %}

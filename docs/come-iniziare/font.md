@@ -64,7 +64,7 @@ loadFonts(percorso, opzioni)
 
 ### Esempi con moduli ES
 
-Se usi un bundler (come mostrato nella [pagina Introduzione]({{ site.baseurl }}/docs/come-iniziare/introduzione/#moduli)):
+Se usi un bundler (come mostrato nella [pagina Installazione]({{ site.baseurl }}/docs/come-iniziare/installazione/#moduli)):
 ```js
 import { loadFonts } from 'bootstrap-italia'
 
