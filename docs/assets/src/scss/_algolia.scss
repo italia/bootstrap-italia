@@ -50,36 +50,6 @@
   display: none;
 }
 
-.search-in-docs {
-  & > a {
-    height: 48px;
-    min-width: 48px;
-    background: #fff;
-    align-items: center;
-    cursor: pointer;
-  }
-
-  @include media-breakpoint-up(md) {
-    background-color: $primary;
-    width: auto;
-    padding: 0rem;
-
-    &--label {
-      display: none;
-    }
-    & > a {
-      border-radius: 24px;
-      display: flex;
-      justify-content: center;
-      margin-left: 16px;
-      transition: all 0.3s;
-      &:hover {
-        background: shade-color(white, 5%);
-      }
-    }
-  }
-}
-
 .DocSearch-Commands {
   display: none;
 }
