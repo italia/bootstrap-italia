@@ -14,7 +14,7 @@ description: Il framework CSS e JavaScript del Design system .italia per svilupp
 
 <div class="bd-cover">
   <div class="bd-cover-media" aria-hidden="true">
-    <img src="{{ site.baseurl }}/docs/assets/img/cover/cover.webp" alt="" width="600" height="450">
+    <img src="{{ site.baseurl }}/docs/assets/img/cover/cover.webp" alt="" aria-hidden="true" width="600" height="450">
     <canvas width="800" height="600"></canvas>
   </div>
   <button type="button" class="btn btn-outline-primary btn-xs bd-cover-toggle" hidden>Metti in pausa l'animazione</button>
