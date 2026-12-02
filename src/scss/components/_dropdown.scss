@@ -472,18 +472,20 @@
   }
 }
 
-// Dropdown button
+// Dropdown button: the link variant of the UI Kit Italia trigger, underlined
+// in every state and without padding, so its height is the text line.
 .btn-dropdown {
   --#{$prefix}dropdown-button-color: var(--#{$prefix}color-text-primary);
+  padding: 0;
   border-radius: 0;
   box-shadow: none;
   color: var(--#{$prefix}dropdown-button-color);
+  text-decoration: underline;
   @include media-breakpoint-up(lg) {
     font-size: var(--#{$prefix}label-font-size-l);
   }
   &:hover {
     --#{$prefix}dropdown-button-color: var(--#{$prefix}color-link-hover);
-    text-decoration: underline;
   }
   &:not(:disabled):active {
     box-shadow: none;
