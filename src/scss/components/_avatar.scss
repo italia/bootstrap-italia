@@ -259,6 +259,7 @@ a .avatar:hover p {
   .btn-dropdown {
     padding: 0;
     color: inherit;
+    text-decoration: none;
     font-size: var(--#{$prefix}avatar-font-size);
     line-height: 0;
 
