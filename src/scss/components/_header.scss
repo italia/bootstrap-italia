@@ -199,6 +199,12 @@
       display: block;
     }
   }
+
+  // With the compact center header, the mobile navbar strip takes the same height
+  // (same value as .it-small-header in _headercenter.scss)
+  .it-small-header + .it-header-navbar-wrapper {
+    --#{$prefix}header-center-height: 4rem;
+  }
 }
 
 // Add border bottom to the navbar on light theme

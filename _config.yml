@@ -40,7 +40,7 @@ plugins:
   - jekyll-toc
 
 toc:
-  max_level: 3
+  max_level: 2
 
 # Social
 title: 'Bootstrap Italia'
@@ -60,6 +60,8 @@ twitter_handle: '@designersITA'
 # Versions
 current_version:		3.0.0-beta.9
 bootstrap_version: 5.2.3
+# URL della documentazione v2 (ramo 2.x su Vercel): vuoto finché non è online
+v2_docs_url: ''
 bootstrap_minor: 5.1
 
 # Analytics

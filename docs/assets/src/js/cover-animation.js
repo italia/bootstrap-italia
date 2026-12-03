@@ -10118,7 +10118,7 @@ var canvas, stage, exportRoot, fnStartAnimation
 
 /* eslint-disable no-unused-vars */
 function initCoverAnimation() {
-  canvas = document.querySelector('.cover-canvas')
+  canvas = document.querySelector('.bd-cover canvas')
   var comp = AdobeAn.getComposition('6AA7D013FBED434FAC8063F90B749067')
   var lib = comp.getLibrary()
   var loader = new createjs.LoadQueue(false)
@@ -10152,7 +10152,15 @@ function handleComplete(evt, comp) {
     })
   }
   exportRoot = new lib.bootstrapanimation()
+  // Canvas a risoluzione doppia sugli schermi ad alta densità
+  if (window.devicePixelRatio > 1) {
+    canvas.width = lib.properties.width * 2
+    canvas.height = lib.properties.height * 2
+  }
   stage = new lib.Stage(canvas)
+  if (window.devicePixelRatio > 1) {
+    stage.scaleX = stage.scaleY = 2
+  }
   //Registers the "tick" event listener.
   fnStartAnimation = function () {
     stage.addChild(exportRoot)
@@ -10252,4 +10260,25 @@ function handleComplete(evt, comp) {
 
   AdobeAn.compositionLoaded(lib.properties.id)
   fnStartAnimation()
+  stage.update() // primo fotogramma subito, prima di nascondere il poster
+  canvas.closest('.bd-cover').classList.add('is-playing')
+  setupCoverToggle()
+}
+
+// Pulsante per mettere in pausa e riprendere l'animazione, che gira in loop
+// (WCAG 2.2.2). Compare solo quando l'animazione parte.
+function setupCoverToggle() {
+  var button = document.querySelector('.bd-cover-toggle')
+  if (!button) return
+  var playing = true
+  button.hidden = false
+  button.addEventListener('click', function () {
+    playing = !playing
+    if (playing) {
+      createjs.Ticker.addEventListener('tick', stage)
+    } else {
+      createjs.Ticker.removeEventListener('tick', stage)
+    }
+    button.textContent = playing ? "Metti in pausa l'animazione" : "Riprendi l'animazione"
+  })
 }

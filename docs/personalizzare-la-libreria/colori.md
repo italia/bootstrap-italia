@@ -171,7 +171,7 @@ Puoi personalizzare i colori creando un foglio di stile dedicato e caricarlo **d
 <link rel="stylesheet" href="my-custom-colors.css">
 ```
 
-In alternativa, puoi creare un file SCSS dedicato e importarlo nel file sorgente della libreria, inserendolo dopo il parziale `_root.scss` seguendo la nuova [logica di importazione]({{ site.baseurl }}/docs/come-iniziare/introduzione/#con-sass):
+In alternativa, puoi creare un file SCSS dedicato e importarlo nel file sorgente della libreria, inserendolo dopo il parziale `_root.scss` seguendo la nuova [logica di importazione]({{ site.baseurl }}/docs/come-iniziare/installazione/#con-sass):
 
 ```scss
 // my-bootstrap-italia.scss
