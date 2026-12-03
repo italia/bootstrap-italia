@@ -1,7 +1,7 @@
 @use '../config' as *;
 @use '../variables' as *;
 
-// Shared between modals and offcanvases
+// Shared between the modal and the mobile navbar
 @mixin overlay-backdrop($zindex, $backdrop-bg, $backdrop-opacity) {
   position: fixed;
   top: 0;

@@ -593,32 +593,6 @@
         .navbar-toggler {
           display: none;
         }
-
-        .offcanvas {
-          // stylelint-disable declaration-no-important
-          position: static;
-          z-index: auto;
-          visibility: visible !important;
-          flex-grow: 1;
-          width: auto !important;
-          height: auto !important;
-          border: 0 !important;
-          background-color: transparent !important;
-          transform: none !important;
-          transition: none;
-          // stylelint-enable declaration-no-important
-
-          .offcanvas-header {
-            display: none;
-          }
-
-          .offcanvas-body {
-            display: flex;
-            flex-grow: 0;
-            padding: 0;
-            overflow-y: visible;
-          }
-        }
       }
     }
   }
