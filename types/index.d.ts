@@ -23,7 +23,6 @@ import { Modal } from './plugins/modal'
 import { NavBarCollapsible } from './plugins/navbar-collapsible'
 import { NavScroll } from './plugins/navscroll'
 import { Notification } from './plugins/notification'
-import { Offcanvas } from './plugins/offcanvas'
 import { Popover } from './plugins/popover'
 import { ProgressDonut } from './plugins/progress-donut'
 import { ScrollSpy } from './plugins/scrollspy'
@@ -65,7 +64,6 @@ export {
   NavBarCollapsible,
   NavScroll,
   Notification,
-  Offcanvas,
   Popover,
   ProgressDonut,
   ScrollSpy,
