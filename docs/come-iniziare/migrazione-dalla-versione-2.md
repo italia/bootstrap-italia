@@ -130,6 +130,7 @@ Alcuni file Sass della versione 2 non ci sono più nella versione 3. Se il tuo p
 | `forms/_form-text.scss`, `forms/_form-check.scss` | Stili in `forms/_forms.scss` |
 | `forms/_validation.scss`, `forms/_just-validate.scss` | Stili in `forms/_form-validation.scss` |
 | `components/_card-old.scss` | Componente rimosso: usa la [card]({{ site.baseurl }}/docs/componenti/card/) |
+| `components/_offcanvas.scss` | Componente rimosso, con le variabili `$offcanvas-transition-duration`, `$offcanvas-color`, `$offcanvas-backdrop-bg`, `$offcanvas-backdrop-opacity`, `$zindex-offcanvas-backdrop`, `$modal-content-color`, `$modal-backdrop-bg` e `$modal-backdrop-opacity`: usa la [modale laterale]({{ site.baseurl }}/docs/componenti/modale/#allineamento-a-sinistra). Lo sfondo della modale si personalizza con `--bsi-backdrop-bg` e `--bsi-backdrop-opacity` |
 | `components/_toasts.scss` | Componente rimosso: usa [Notification]({{ site.baseurl }}/docs/componenti/notification/) |
 | `components/_pager.scss`, `forms/_labels.scss`, `forms/_form-range.scss`, `forms/_floating-labels.scss` | Nessun file corrispondente |
 | `base/mixins/_alert.scss`, `_buttons.scss`, `_color-scheme.scss`, `_deprecate.scss`, `_forms.scss`, `_pagination.scss`, `_resize.scss`, `_table-variants.scss`, `_text-emphasis.scss` | Mixin rimossi, elencati sopra |
@@ -156,10 +157,12 @@ Bootstrap Italia 3 adotta convenzioni chiare per distinguere classi CSS e variab
 ### Plugin JavaScript rimossi
 
 - **Toast**: il plugin `Toast` non è più incluso né esportato (`bootstrap.Toast`, `import { Toast } from 'bootstrap-italia'`). Gli stili del componente erano già stati rimossi. Per i messaggi a comparsa usa il componente [Notification]({{ site.baseurl }}/docs/componenti/notification/).
+- **Offcanvas**: il plugin `Offcanvas` non è più incluso né esportato (`bootstrap.Offcanvas`, `import { Offcanvas } from 'bootstrap-italia'`) e non ha più types. Vedi [Stili rimossi](#stili-rimossi).
 
 ### Stili rimossi
 
 - **Select personalizzata (bootstrap-select)**: non ci sono più gli stili di `.bootstrap-select-wrapper` e `.bootstrap-select`, con le regole collegate su `.btn-light`. Il plugin e il suo markup non facevano parte della libreria già dalla versione 2 e questi stili non erano documentati. Usa la [select]({{ site.baseurl }}/docs/form/select/) nativa o l'[autocompletamento]({{ site.baseurl }}/docs/form/autocompletamento/).
+- **Offcanvas**: non ci sono più gli stili di `.offcanvas` e delle classi collegate (`.offcanvas-start`, `-end`, `-top`, `-bottom`, `-header`, `-body`, `-title`, `-backdrop` e le varianti responsive `.offcanvas-sm`…`-xxl`), comprese le regole di `.offcanvas` dentro `.navbar-expand-*`. Il componente veniva da Bootstrap, non era documentato e non fa parte del Design system .italia. Per un pannello laterale usa la [modale laterale]({{ site.baseurl }}/docs/componenti/modale/#allineamento-a-sinistra) (`.modal-dialog-left` o `.modal-dialog-right` in `.modal.it-dialog-scrollable`) o, con Dev Kit Italia, `it-modal` con `position="left"` o `"right"`. Per il menu dell'header usa la [navbar]({{ site.baseurl }}/docs/menu-di-navigazione/header/) con il menu mobile.
 
 ## Breaking change componenti
 Il markup e i css di molti componenti sono cambiati. Consulta le schede di documentazione dettagliata di ogni componente e fai riferimento al paragrafo "Breaking changes" per approfondire i cambiamenti al markup.
