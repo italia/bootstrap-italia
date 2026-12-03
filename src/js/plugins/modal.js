@@ -79,7 +79,7 @@ const DefaultType = {
 // entirely (`position: fixed`) removes any scrollable overflow for WebKit's accessibility code to
 // act on, which the plain `overflow: hidden` above cannot do.
 //
-// This is scoped to modal.js only (offcanvas/navbar-collapsible keep using `ScrollBarHelper`
+// This is scoped to modal.js only (navbar-collapsible keeps using `ScrollBarHelper`
 // as-is) and is reference-counted like `inert` above, for the same reason: the data-api handler
 // below can swap an already-open modal for another one, and the first modal's deferred
 // `_hideModal` (it runs after the backdrop transition, i.e. potentially after the next modal's

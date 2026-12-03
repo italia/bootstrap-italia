@@ -653,7 +653,6 @@ $zindex-cookiebar: 1100;
 $zindex-dropdown: 1000 !default;
 $zindex-sticky: 1020 !default;
 $zindex-fixed: 1030 !default;
-$zindex-offcanvas-backdrop: 1040 !default;
 $zindex-modal-backdrop: 1050 !default;
 $zindex-modal: 1055 !default;
 $zindex-popover: 1070 !default;
@@ -684,25 +683,6 @@ $figure-caption-font-size: $small-font-size !default;
 // Breadcrumbs
 $breadcrumb-divider: '/' !default;
 $breadcrumb-divider-flipped: $breadcrumb-divider !default;
-
-//Modals
-
-$modal-content-color: null !default;
-
-$modal-backdrop-opacity: 0.8 !default;
-// $modal-inner-padding: 1.5rem !default;
-
-// $modal-header-border-color: var(--#{$prefix}border-color) !default;
-// $modal-header-border-width: 0 !default;
-// $modal-header-padding-y: $modal-inner-padding !default;
-// $modal-header-padding-x: $modal-inner-padding !default;
-// $modal-header-padding: 1.5rem !default;
-
-// $modal-footer-bg: null !default;
-// $modal-footer-border-color: $modal-header-border-color !default;
-// $modal-footer-border-width: 0 !default;
-
-$modal-backdrop-bg: $black !default;
 
 // Pagination
 
@@ -820,10 +800,3 @@ $popover-body-padding-x: $spacer !default;
 $popover-arrow-width: 1rem !default;
 $popover-arrow-height: 0.5rem !default;
 // scss-docs-end popover-variables
-
-// Offcanvas
-
-$offcanvas-transition-duration: 0.3s !default;
-$offcanvas-color: $modal-content-color !default;
-$offcanvas-backdrop-bg: $modal-backdrop-bg !default;
-$offcanvas-backdrop-opacity: $modal-backdrop-opacity !default;
