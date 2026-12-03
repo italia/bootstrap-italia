@@ -83,6 +83,10 @@ Alcuni esempi:
   - Versione 2: `$input-height`
   - Versione 3: `--bsi-form-control-height`
 
+- **Grigi**
+  - Versione 2: `--bs-gray-100`…`--bs-gray-900` (nelle beta della versione 3 `--bsi-gray-100`…`--bsi-gray-900`)
+  - Versione 3: `--bsi-100`…`--bsi-900`, con gli stessi valori, oppure i token `--bsi-color-*`, vedi [Colori]({{ site.baseurl }}/docs/personalizzare-la-libreria/colori/).
+
 Le CSS custom properties di ogni componente sono documentate nella tabella Properties delle relative schede di dettaglio. 
 
 ### Classi di utility dei colori
