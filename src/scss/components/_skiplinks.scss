@@ -9,27 +9,30 @@
 // Variables
 //
 
-$_skiplink-padding-x: 0.5rem;
-$_skiplink-padding-y: 0.5rem;
-$_skiplinks-bg: hsl(210, 62%, 97%); // was $color-background-primary-lighter
-$_skiplinks-color: hsl(210, 100%, 40%); // was $primary
-
 // Properties
 //
+
+.skiplinks {
+  --#{$prefix}skiplinks-background: var(--#{$prefix}color-background-primary-lighter); // Background of the skiplinks bar.
+  --#{$prefix}skiplinks-link-color: var(--#{$prefix}color-link); // Text color of the skip links.
+  --#{$prefix}skiplinks-link-padding-y: 0.5rem; // Vertical padding of the skip links.
+  --#{$prefix}skiplinks-link-padding-x: 0.5rem; // Horizontal padding of the skip links.
+}
 
 // Styles
 //
 
 //mobile
+/* stylelint-disable-next-line no-duplicate-selectors */
 .skiplinks {
-  background-color: $_skiplinks-bg;
+  background-color: var(--#{$prefix}skiplinks-background);
   text-align: center;
 
   a {
-    padding: $_skiplink-padding-y $_skiplink-padding-x;
+    padding: var(--#{$prefix}skiplinks-link-padding-y) var(--#{$prefix}skiplinks-link-padding-x);
     display: block;
     font-weight: 600;
-    color: $_skiplinks-color;
+    color: var(--#{$prefix}skiplinks-link-color);
     text-decoration: underline;
   }
 

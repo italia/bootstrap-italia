@@ -84,3 +84,5 @@ Per attivare questa modalità è necessario modificare le preferenze di sistema 
 Una volta selezionata questa opzione gli skiplinks saranno attivabili su Firefox con il pulsante **TAB**.
 
 Vedi anche la [guida ufficiale di Apple](https://support.apple.com/it-it/HT204434).
+
+{% include properties.md properties=site.data.cprops.skiplinks selector=".skiplinks" title="Skiplinks" %}
