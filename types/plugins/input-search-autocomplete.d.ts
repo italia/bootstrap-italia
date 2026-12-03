@@ -3,22 +3,22 @@ import { InputLabel } from './input-label'
 import { type GetInstanceFactory, type GetOrCreateInstanceFactory } from 'bootstrap/js/dist/base-component';
 
 
-declare class InputSearch extends BaseComponent {
+declare class InputSearchAutocomplete extends BaseComponent {
   static get NAME(): string
   /**
    * Static method which allows you to get the instance associated
    * with a DOM element.
    */
-  static getInstance: GetInstanceFactory<InputSearch>;
+  static getInstance: GetInstanceFactory<InputSearchAutocomplete>;
   /**
    * Static method which allows you to get the modal instance associated with
    * a DOM element, or create a new one in case it wasn’t initialised
    */
   static getOrCreateInstance: GetOrCreateInstanceFactory<
-    InputSearch, Partial<InputSearch.Options>
+    InputSearchAutocomplete, Partial<InputSearchAutocomplete.Options>
   >;
 
-  constructor(element: HTMLElement, config?: Partial<InputSearch.Options>)
+  constructor(element: HTMLElement, config?: Partial<InputSearchAutocomplete.Options>)
 
   _config: any
   _items: any[]
@@ -38,7 +38,7 @@ declare class InputSearch extends BaseComponent {
   _createOption(link: any, text: any, label: any, icon: any): HTMLLIElement
 }
 
-declare namespace InputSearch {
+declare namespace InputSearchAutocomplete {
 
   interface Options {
     /**
@@ -70,4 +70,4 @@ declare namespace InputSearch {
 
 }
 
-export { InputSearch }
+export { InputSearchAutocomplete }
