@@ -85,6 +85,12 @@ Alcuni esempi:
 
 Le CSS custom properties di ogni componente sono documentate nella tabella Properties delle relative schede di dettaglio. 
 
+### Classi di utility dei colori
+
+Le classi di utility legate alla palette dei colori della versione 2 sono state rimosse: `.primary-bg`, `.primary-color`, `.primary-border-color`, `.white-*`, le famiglie `analogue-*`, `complementary-*`, `neutral-*`, `lightgrey-*` e le varianti numerate (ad esempio `.primary-bg-a6`). Al loro posto si usano le classi `.text-*`, `.bg-*`, `.border-*` e le variabili CSS dei colori.
+
+[Vai alla tabella delle classi rimosse e dei sostituti]({{ site.baseurl }}/docs/personalizzare-la-libreria/colori/#classi-rimosse)
+
 ### Variabili Sass, mixin, funzioni e file rimossi
 
 La versione 3 non usa più le variabili Sass come superficie di personalizzazione: colori, tipografia, spaziature e stati dei componenti si cambiano con le CSS custom properties. Le variabili Sass della versione 2 che non hanno più effetto sul CSS compilato sono state rimosse da `base/_variables.scss` e `base/_config.scss`. Se il tuo progetto ne ridefinisce una, sostituiscila con la custom property corrispondente: con `@use … with (…)` una variabile rimossa dà errore di compilazione, con `@import` resta senza effetto.
