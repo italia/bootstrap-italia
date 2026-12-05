@@ -151,14 +151,14 @@ Se la barra indica il caricamento di una regione della pagina, imposta `aria-bus
 Esempio di regione in caricamento: il nome della progress bar è associato a un testo visibile e il valore è accompagnato da una descrizione testuale.
 
 ```html
-<section aria-busy="true" aria-describedby="progressbar-profilo" aria-labelledby="heading-profilo">
-  <h2 id="heading-profilo">Profilo</h2>
+<section aria-busy="true" aria-describedby="progressbar-profile" aria-labelledby="heading-profile">
+  <h2 id="heading-profile">Profilo</h2>
 </section>
-<p id="progressbar-profilo-label">Caricamento profilo</p>
+<p id="progressbar-profile-label">Caricamento profilo</p>
 <div
-  id="progressbar-profilo"
+  id="progressbar-profile"
   role="progressbar"
-  aria-labelledby="progressbar-profilo-label"
+  aria-labelledby="progressbar-profile-label"
   aria-valuenow="75"
   aria-valuemin="0"
   aria-valuemax="100"
@@ -240,7 +240,7 @@ La Progress Bar può essere integrata in un pulsante Primario o Secondario con c
       <button type="button" class="btn btn-primary btn-progress disabled" disabled>
         Label pulsante <svg class="icon icon-inverse"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-github"></use></svg>
         <span class="progress">
-        <span class="progress-bar" role="progressbar" style="width: 50%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100" aria-label="Avanzamento del pulsante primario"></span>
+        <span class="progress-bar" role="progressbar" style="width: 50%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100" aria-label="Caricamento"></span>
       </span>
       </button>
     </div>
@@ -249,7 +249,7 @@ La Progress Bar può essere integrata in un pulsante Primario o Secondario con c
       <button type="button" class="btn btn-secondary btn-progress disabled" disabled>
         Label pulsante <svg class="icon icon-inverse"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-github"></use></svg>
         <span class="progress">
-        <span class="progress-bar" role="progressbar" style="width: 50%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100" aria-label="Avanzamento del pulsante secondario"></span>
+        <span class="progress-bar" role="progressbar" style="width: 50%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100" aria-label="Caricamento"></span>
       </span>
       </button>
     </div>
