@@ -52,6 +52,7 @@ class Dimmer extends BaseComponent {
     }
 
     this._showElement()
+    this._inertBacgroundElements(true)
   }
 
   hide() {
@@ -69,6 +70,7 @@ class Dimmer extends BaseComponent {
     this._element.classList.remove(CLASS_NAME_SHOW)
 
     this._queueCallback(() => this._hideElement(), this._element, isAnimated)
+    this._inertBacgroundElements(false)
   }
 
   //Private
@@ -104,6 +106,16 @@ class Dimmer extends BaseComponent {
     //this._element.removeAttribute('aria-modal')
     //this._element.removeAttribute('role')
     this._isTransitioning = false
+  }
+
+  _inertBacgroundElements(force = undefined) {
+
+    const siblings = [...this._element.parentElement.children]
+      .filter(element => element !== this._element)
+
+    siblings.forEach(element => {
+      element.toggleAttribute('inert', force)
+    })
   }
 }
 
