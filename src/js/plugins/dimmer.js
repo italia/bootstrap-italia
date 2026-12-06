@@ -57,7 +57,6 @@ class Dimmer extends BaseComponent {
   }
 
   hide() {
-    console.log("hide")
     if (!this._isShown || this._isTransitioning) {
       return
     }
@@ -82,7 +81,6 @@ class Dimmer extends BaseComponent {
   }
 
   _showElement() {
-    console.log("ddd")
     const isAnimated = this._isAnimated()
 
     //this._element.style.display = 'flex'
@@ -112,10 +110,9 @@ class Dimmer extends BaseComponent {
   }
 
   _inertBackgroundElements(force = undefined) {
-    const siblings = [...this._element.parentElement.children]
-      .filter(element => element !== this._element)
+    const siblings = [...this._element.parentElement.children].filter((element) => element !== this._element)
 
-    siblings.forEach(element => {
+    siblings.forEach((element) => {
       element.toggleAttribute('inert', force)
     })
   }
@@ -131,7 +128,7 @@ if (typeof window !== 'undefined' && typeof document !== 'undefined') {
   onDOMContentLoaded(() => {
     document
       .querySelectorAll(`${SELECTOR_DIMMER}.${CLASS_NAME_SHOW}:not(${SELECTOR_DATA_ARIAHIDDEN})`)
-      .forEach(dimmerElement => Dimmer.getOrCreateInstance(dimmerElement))
+      .forEach((dimmerElement) => Dimmer.getOrCreateInstance(dimmerElement))
   })
 
   EventHandler.on(document, EVENT_CLICK_DATA_API, SELECTOR_DATA_TOGGLE, function () {
