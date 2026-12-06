@@ -8,7 +8,7 @@
 
 import BaseComponent from './base-component.js'
 
-import { reflow, getElementFromSelector } from './util/index'
+import { onDOMContentLoaded, reflow, getElementFromSelector } from './util/index'
 import EventHandler from './dom/event-handler'
 
 const NAME = 'dimmer'
@@ -22,14 +22,15 @@ const CLASS_NAME_FADE = 'fade'
 const CLASS_NAME_SHOW = 'show'
 
 const SELECTOR_DATA_TOGGLE = '[data-bs-toggle="dimmer"]'
+const SELECTOR_DIMMER = '.dimmer'
 const SELECTOR_DATA_ARIAHIDDEN = '[aria-hidden=true]'
 
 class Dimmer extends BaseComponent {
   constructor(element) {
     super(element)
-
     this._isShown = !element.matches(SELECTOR_DATA_ARIAHIDDEN)
     this._isTransitioning = false
+    this._inertBackgroundElements(this._isShown)
   }
 
   // Getters
@@ -52,10 +53,11 @@ class Dimmer extends BaseComponent {
     }
 
     this._showElement()
-    this._inertBacgroundElements(true)
+    this._inertBackgroundElements(true)
   }
 
   hide() {
+    console.log("hide")
     if (!this._isShown || this._isTransitioning) {
       return
     }
@@ -70,7 +72,7 @@ class Dimmer extends BaseComponent {
     this._element.classList.remove(CLASS_NAME_SHOW)
 
     this._queueCallback(() => this._hideElement(), this._element, isAnimated)
-    this._inertBacgroundElements(false)
+    this._inertBackgroundElements(false)
   }
 
   //Private
@@ -80,6 +82,7 @@ class Dimmer extends BaseComponent {
   }
 
   _showElement() {
+    console.log("ddd")
     const isAnimated = this._isAnimated()
 
     //this._element.style.display = 'flex'
@@ -108,8 +111,7 @@ class Dimmer extends BaseComponent {
     this._isTransitioning = false
   }
 
-  _inertBacgroundElements(force = undefined) {
-
+  _inertBackgroundElements(force = undefined) {
     const siblings = [...this._element.parentElement.children]
       .filter(element => element !== this._element)
 
@@ -126,6 +128,12 @@ class Dimmer extends BaseComponent {
  */
 
 if (typeof window !== 'undefined' && typeof document !== 'undefined') {
+  onDOMContentLoaded(() => {
+    document
+      .querySelectorAll(`${SELECTOR_DIMMER}.${CLASS_NAME_SHOW}:not(${SELECTOR_DATA_ARIAHIDDEN})`)
+      .forEach(dimmerElement => Dimmer.getOrCreateInstance(dimmerElement))
+  })
+
   EventHandler.on(document, EVENT_CLICK_DATA_API, SELECTOR_DATA_TOGGLE, function () {
     const dimmerElement = getElementFromSelector(this)
     const dimmer = Dimmer.getOrCreateInstance(dimmerElement)
