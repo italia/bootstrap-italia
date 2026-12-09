@@ -135,20 +135,13 @@ select {
   background-position: right var(--#{$prefix}form-control-spacing) center;
   background-size: 16px 12px;
   // @include border-radius($form-select-border-radius, 0);
-  // @include box-shadow($form-select-box-shadow);
   // @include transition($form-select-transition);
   appearance: none;
 
   &:focus {
     border-color: $form-select-focus-border-color;
     outline: 0;
-
-    @if $enable-shadows {
-      @include box-shadow($form-select-box-shadow, $form-select-focus-box-shadow);
-    } @else {
-      // Avoid using mixin so we can pass custom focus shadow properly
-      box-shadow: $form-select-focus-box-shadow;
-    }
+    box-shadow: $form-select-focus-box-shadow;
   }
 
   &[multiple],

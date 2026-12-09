@@ -1,7 +1,6 @@
 @use '../base/config' as *;
 @use '../base/variables' as *;
 @use '../base/mixins/border-radius' as *;
-@use '../base/mixins/box-shadow' as *;
 @use '../base/mixins/image' as *;
 @use '../base/mixins/breakpoints' as *;
 @use '../base/vendor/rfs' as *;
@@ -42,7 +41,6 @@ $_thumbnail-padding: 0.25rem;
   background-color: var(--#{$prefix}color-background-inverse);
   border: $_thumbnail-border-width solid $_thumbnail-border-color;
   @include border-radius($thumbnail-border-radius);
-  @include box-shadow($thumbnail-box-shadow);
 
   // Keep them at most 100% wide
   @include img-fluid();

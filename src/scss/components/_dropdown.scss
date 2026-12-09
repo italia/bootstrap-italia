@@ -2,7 +2,6 @@
 @use '../base/config' as *;
 @use '../base/variables' as *;
 @use '../base/mixins/border-radius' as *;
-@use '../base/mixins/box-shadow' as *;
 @use '../base/mixins/caret' as *;
 @use '../base/mixins/breakpoints' as *;
 @use '../base/vendor/rfs' as *;
@@ -91,7 +90,6 @@
   text-align: left; // Ensures proper alignment if parent has it changed (e.g., modal footer)
   background-clip: padding-box;
   @include font-size(var(--#{$prefix}dropdown-font-size));
-  @include box-shadow(var(--#{$prefix}dropdown-box-shadow));
   box-shadow: var(--#{$prefix}dropdown-box-shadow);
 
   @if $dropdown-padding-y == 0 {
