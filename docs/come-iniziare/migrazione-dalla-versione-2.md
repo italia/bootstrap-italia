@@ -112,8 +112,8 @@ Alcune corrispondenze frequenti:
 
 Sono stati rimossi anche mixin e funzioni che non venivano più usati:
 
-- mixin: `alert-variant`, `button-variant`, `button-outline-variant`, `button-size`, `color-scheme`, `gradient-x`, `gradient-y`, `gradient-directional`, `gradient-x-three-colors`, `gradient-y-three-colors`, `gradient-radial`, `pagination-size`, `resizable`, `text-emphasis-variant`, `table-variant`, `deprecate`, `form-validation-state`, `form-validation-state-selector`, `box-shadow`, `gradient-bg`;
-- funzioni: `color-hover`, `hsb-with-brightness-modifier`, `map-get-multiple`, `map-merge-multiple`, `url-friendly-color`, `varify`.
+- mixin: `alert-variant`, `button-variant`, `button-outline-variant`, `button-size`, `color-scheme`, `gradient-x`, `gradient-y`, `gradient-directional`, `gradient-x-three-colors`, `gradient-y-three-colors`, `gradient-radial`, `pagination-size`, `resizable`, `text-emphasis-variant`, `table-variant`, `deprecate`, `form-validation-state`, `form-validation-state-selector`, `box-shadow`, `gradient-bg`, `border-radius`, `border-top-radius`, `border-end-radius`, `border-bottom-radius`, `border-start-radius`, `border-top-start-radius`, `border-top-end-radius`, `border-bottom-end-radius`, `border-bottom-start-radius` (scrivi le proprietà `border-*-radius` con le custom properties `--bsi-radius-*`);
+- funzioni: `color-hover`, `hsb-with-brightness-modifier`, `map-get-multiple`, `map-merge-multiple`, `url-friendly-color`, `varify`, `valid-radius`.
 
 Restano i mixin documentati in [Organizzare gli spazi]({{ site.baseurl }}/docs/organizzare-gli-spazi/introduzione/) e [Display]({{ site.baseurl }}/docs/organizzare-gli-spazi/display/): `media-breakpoint-only`, `media-breakpoint-between`, `visually-hidden-focusable`.
 
@@ -133,7 +133,7 @@ Alcuni file Sass della versione 2 non ci sono più nella versione 3. Se il tuo p
 | `components/_offcanvas.scss` | Componente rimosso, con le variabili `$offcanvas-transition-duration`, `$offcanvas-color`, `$offcanvas-backdrop-bg`, `$offcanvas-backdrop-opacity`, `$zindex-offcanvas-backdrop`, `$modal-content-color`, `$modal-backdrop-bg` e `$modal-backdrop-opacity`: usa la [modale laterale]({{ site.baseurl }}/docs/componenti/modale/#allineamento-a-sinistra). Lo sfondo della modale si personalizza con `--bsi-backdrop-bg` e `--bsi-backdrop-opacity` |
 | `components/_toasts.scss` | Componente rimosso: usa [Notification]({{ site.baseurl }}/docs/componenti/notification/) |
 | `components/_pager.scss`, `forms/_labels.scss`, `forms/_form-range.scss`, `forms/_floating-labels.scss` | Nessun file corrispondente |
-| `base/mixins/_alert.scss`, `_box-shadow.scss`, `_buttons.scss`, `_color-scheme.scss`, `_deprecate.scss`, `_forms.scss`, `_pagination.scss`, `_resize.scss`, `_table-variants.scss`, `_text-emphasis.scss` | Mixin rimossi, elencati sopra |
+| `base/mixins/_alert.scss`, `_border-radius.scss`, `_box-shadow.scss`, `_buttons.scss`, `_color-scheme.scss`, `_deprecate.scss`, `_forms.scss`, `_pagination.scss`, `_resize.scss`, `_table-variants.scss`, `_text-emphasis.scss` | Mixin rimossi, elencati sopra |
 
 Le classi definite solo nei file senza corrispondente, come `.form-range` e `.col-form-label`, nella versione 3 non hanno stili.
 
