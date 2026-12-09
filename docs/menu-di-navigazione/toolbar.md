@@ -420,7 +420,7 @@ All'interno della Toolbar è possibile implementare dei pulsanti dropdown con re
   <ul>
     <li>
       <div class="dropdown">
-        <button class="btn btn-dropdown dropdown-toggle" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false" title="Azione">
+        <button class="btn btn-dropdown dropdown-toggle" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown" aria-expanded="false" title="Azione">
           <div class="d-flex align-items-center">
             <div>
               <div class="badge-wrapper"><span class="toolbar-badge">2</span></div>
@@ -445,7 +445,7 @@ All'interno della Toolbar è possibile implementare dei pulsanti dropdown con re
     </li>
     <li>
       <div class="dropdown">
-        <button class="btn btn-dropdown dropdown-toggle" type="button" id="dropdownMenuButton2" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false" title="Azione">
+        <button class="btn btn-dropdown dropdown-toggle" type="button" id="dropdownMenuButton2" data-bs-toggle="dropdown" aria-expanded="false" title="Azione">
           <div class="d-flex align-items-center">
             <div>
               <div class="badge-wrapper"><span class="toolbar-badge">42</span></div>
@@ -470,7 +470,7 @@ All'interno della Toolbar è possibile implementare dei pulsanti dropdown con re
     </li>
     <li>
       <div class="dropdown">
-        <button class="btn btn-dropdown dropdown-toggle" type="button" id="dropdownMenuButton3" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false" title="Azione">
+        <button class="btn btn-dropdown dropdown-toggle" type="button" id="dropdownMenuButton3" data-bs-toggle="dropdown" aria-expanded="false" title="Azione">
           <div class="d-flex align-items-center">
             <div>
               <svg class="icon"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-file"></use></svg>
@@ -494,7 +494,7 @@ All'interno della Toolbar è possibile implementare dei pulsanti dropdown con re
     </li>
     <li>
       <div class="dropdown">
-        <button class="btn btn-dropdown dropdown-toggle" type="button" id="dropdownMenuButton4" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-disabled="true" title="Azione">
+        <button class="btn btn-dropdown dropdown-toggle" type="button" id="dropdownMenuButton4" data-bs-toggle="dropdown" aria-expanded="false" aria-disabled="true" title="Azione">
           <div class="d-flex align-items-center">
             <div>
               <svg class="icon"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-locked"></use></svg>
@@ -518,7 +518,7 @@ All'interno della Toolbar è possibile implementare dei pulsanti dropdown con re
     </li>
     <li>
       <div class="dropdown">
-        <button class="btn btn-dropdown dropdown-toggle disabled" type="button" id="dropdownMenuButton5" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-disabled="true" title="Azione">
+        <button class="btn btn-dropdown dropdown-toggle disabled" type="button" id="dropdownMenuButton5" data-bs-toggle="dropdown" aria-expanded="false" aria-disabled="true" title="Azione">
           <div class="d-flex align-items-center">
             <div>
               <svg class="icon"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-star-outline"></use></svg>
@@ -553,7 +553,7 @@ All'interno della Toolbar è possibile implementare dei pulsanti dropdown con re
   <ul>
     <li>
       <div class="dropdown">
-        <button class="btn btn-dropdown dropdown-toggle active" type="button" id="dropdownMenuButton-med" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false" title="Azione">
+        <button class="btn btn-dropdown dropdown-toggle active" type="button" id="dropdownMenuButton-med" data-bs-toggle="dropdown" aria-expanded="false" title="Azione">
           <span class="visually-hidden">Messaggi</span>
           <div class="d-flex align-items-center">
             <div>
@@ -580,7 +580,7 @@ All'interno della Toolbar è possibile implementare dei pulsanti dropdown con re
     <li>
       <div class="dropdown">
         <span class="visually-hidden">Immagini</span>
-        <button class="btn btn-dropdown dropdown-toggle" type="button" id="dropdownMenuButton2-med" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false" title="Azione">
+        <button class="btn btn-dropdown dropdown-toggle" type="button" id="dropdownMenuButton2-med" data-bs-toggle="dropdown" aria-expanded="false" title="Azione">
           <div class="d-flex align-items-center">
             <div>
               <div class="badge-wrapper"><span class="toolbar-badge"></span></div>
@@ -606,7 +606,7 @@ All'interno della Toolbar è possibile implementare dei pulsanti dropdown con re
     <li>
       <div class="dropdown">
         <span class="visually-hidden">Documenti</span>
-        <button class="btn btn-dropdown dropdown-toggle" type="button" id="dropdownMenuButton3-med" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false" title="Azione">
+        <button class="btn btn-dropdown dropdown-toggle" type="button" id="dropdownMenuButton3-med" data-bs-toggle="dropdown" aria-expanded="false" title="Azione">
           <div class="d-flex align-items-center">
             <div>
               <svg class="icon"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-file"></use></svg>
@@ -630,7 +630,7 @@ All'interno della Toolbar è possibile implementare dei pulsanti dropdown con re
     <li>
       <div class="dropdown">
         <span class="visually-hidden">Privacy</span>
-        <button class="btn btn-dropdown dropdown-toggle" type="button" id="dropdownMenuButton4-med" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false" title="Azione">
+        <button class="btn btn-dropdown dropdown-toggle" type="button" id="dropdownMenuButton4-med" data-bs-toggle="dropdown" aria-expanded="false" title="Azione">
           <div class="d-flex align-items-center">
             <div>
               <svg class="icon"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-locked"></use></svg>
@@ -654,7 +654,7 @@ All'interno della Toolbar è possibile implementare dei pulsanti dropdown con re
     <li>
       <div class="dropdown">
         <span class="visually-hidden">Preferiti</span>
-        <button class="btn btn-dropdown dropdown-toggle disabled" type="button" id="dropdownMenuButton5-med" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-disabled="true" title="Azione">
+        <button class="btn btn-dropdown dropdown-toggle disabled" type="button" id="dropdownMenuButton5-med" data-bs-toggle="dropdown" aria-expanded="false" aria-disabled="true" title="Azione">
           <div class="d-flex align-items-center">
             <div>
               <svg class="icon"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-star-outline"></use></svg>
@@ -689,7 +689,7 @@ All'interno della Toolbar è possibile implementare dei pulsanti dropdown con re
     <li>
       <div class="dropdown">
         <span class="visually-hidden">Messaggi</span>
-        <button class="btn btn-dropdown dropdown-toggle active" type="button" id="dropdownMenuButton-sml" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false" title="Azione">
+        <button class="btn btn-dropdown dropdown-toggle active" type="button" id="dropdownMenuButton-sml" data-bs-toggle="dropdown" aria-expanded="false" title="Azione">
           <span class="visually-hidden">Messaggi</span>
           <div class="d-flex align-items-center">
             <div>
@@ -716,7 +716,7 @@ All'interno della Toolbar è possibile implementare dei pulsanti dropdown con re
     <li>
       <div class="dropdown">
         <span class="visually-hidden">Immagini</span>
-        <button class="btn btn-dropdown dropdown-toggle" type="button" id="dropdownMenuButton2-sml" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false" title="Azione">
+        <button class="btn btn-dropdown dropdown-toggle" type="button" id="dropdownMenuButton2-sml" data-bs-toggle="dropdown" aria-expanded="false" title="Azione">
           <div class="d-flex align-items-center">
             <div>
               <div class="badge-wrapper"><span class="toolbar-badge"></span></div>
@@ -742,7 +742,7 @@ All'interno della Toolbar è possibile implementare dei pulsanti dropdown con re
     <li>
       <div class="dropdown">
         <span class="visually-hidden">Documenti</span>
-        <button class="btn btn-dropdown dropdown-toggle" type="button" id="dropdownMenuButton3-sml" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false" title="Azione">
+        <button class="btn btn-dropdown dropdown-toggle" type="button" id="dropdownMenuButton3-sml" data-bs-toggle="dropdown" aria-expanded="false" title="Azione">
           <div class="d-flex align-items-center">
             <div>
               <svg class="icon icon-sm"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-file"></use></svg>
@@ -766,7 +766,7 @@ All'interno della Toolbar è possibile implementare dei pulsanti dropdown con re
     <li>
       <div class="dropdown">
         <span class="visually-hidden">Privacy</span>
-        <button class="btn btn-dropdown dropdown-toggle" type="button" id="dropdownMenuButton4-sml" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false" title="Azione">
+        <button class="btn btn-dropdown dropdown-toggle" type="button" id="dropdownMenuButton4-sml" data-bs-toggle="dropdown" aria-expanded="false" title="Azione">
           <div class="d-flex align-items-center">
             <div>
               <svg class="icon icon-sm"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-locked"></use></svg>
@@ -790,7 +790,7 @@ All'interno della Toolbar è possibile implementare dei pulsanti dropdown con re
     <li>
       <div class="dropdown">
         <span class="visually-hidden">preferiti</span>
-        <button class="btn btn-dropdown dropdown-toggle disabled" type="button" id="dropdownMenuButton5-sml" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false" aria-disabled="true" title="Azione">
+        <button class="btn btn-dropdown dropdown-toggle disabled" type="button" id="dropdownMenuButton5-sml" data-bs-toggle="dropdown" aria-expanded="false" aria-disabled="true" title="Azione">
           <div class="d-flex align-items-center">
             <div>
               <svg class="icon icon-sm"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-star-outline"></use></svg>
@@ -957,4 +957,5 @@ sezione [attivazione Dropdown tramite codice]({{ site.baseurl }}/docs/componenti
 - Il contenuto di ogni voce è racchiuso in un contenitore dedicato nel caso di versione con dropdown.
 - Modificata la gestione dell'ombreggiatura, altezza e posizione della toolbar.
 - Aggiunto `role="group"` al contenitore `.dropdown-menu` dei dropdown, che ha già `aria-labelledby` riferito al pulsante di apertura. Corretto l'`id` duplicato del quinto pulsante del primo esempio, ora `dropdownMenuButton5`.
+- Tolto `aria-haspopup="true"` dai pulsanti di apertura dei dropdown: il menu è una lista di link, non un `role="menu"`. Vedi l'accessibilità del [Dropdown]({{ site.baseurl }}/docs/componenti/dropdown/).
 {% endcapture %}{% include callout-breaking.html content=callout version="3.0.0" type="danger" %}
