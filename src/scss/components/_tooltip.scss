@@ -1,6 +1,5 @@
 @use '../base/config' as *;
 @use '../base/variables' as *;
-@use '../base/mixins/border-radius' as *;
 @use '../base/mixins/reset-text' as *;
 @use '../base/mixins/breakpoints' as *;
 @use '../base/vendor/rfs' as *;
@@ -155,5 +154,5 @@
   background-color: var(--#{$prefix}tooltip-bg);
   color: var(--#{$prefix}tooltip-color);
   text-align: center;
-  @include border-radius(var(--#{$prefix}tooltip-border-radius));
+  border-radius: var(--#{$prefix}tooltip-border-radius);
 }

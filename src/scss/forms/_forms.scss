@@ -134,7 +134,6 @@ select {
   background-repeat: no-repeat;
   background-position: right var(--#{$prefix}form-control-spacing) center;
   background-size: 16px 12px;
-  // @include border-radius($form-select-border-radius, 0);
   // @include transition($form-select-transition);
   appearance: none;
 

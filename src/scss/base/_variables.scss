@@ -350,7 +350,6 @@ $icon-secondary: $secondary;
 // Quickly modify global styling by enabling or disabling optional features.
 
 $enable-caret: true;
-$enable-rounded: true;
 $enable-transitions: true !default;
 $enable-reduced-motion: true !default;
 $enable-smooth-scroll: true !default;
@@ -483,8 +482,6 @@ $headings-color: null;
 // scss-docs-end headings-variables
 
 // Border Radius - using pixels instead or rems as it has to be consistent across devices
-$border-radius: 4px;
-$border-radius-sm: 2px;
 $border-radius-lg: 8px;
 
 // =======
@@ -571,9 +568,6 @@ $input-font-size-lg: $input-btn-font-size-lg;
 
 $input-disabled-border-color: null;
 
-$input-border-radius-sm: $border-radius-sm;
-$input-border-radius-lg: $border-radius-lg;
-
 $input-focus-width: $input-btn-focus-width;
 
 $input-focus-border-color: $gray-secondary;
@@ -592,10 +586,8 @@ $form-select-focus-width: $input-focus-width;
 $form-select-focus-box-shadow: 0 0 0 $form-select-focus-width $input-btn-focus-color;
 
 $form-select-font-size-sm: $input-font-size-sm;
-$form-select-border-radius-sm: $input-border-radius-sm;
 
 $form-select-font-size-lg: $input-font-size-lg;
-$form-select-border-radius-lg: $input-border-radius-lg;
 
 // scss-docs-end form-select-variables
 
@@ -663,7 +655,6 @@ $stretched-link-z-index: 1;
 // Image thumbnails
 
 // scss-docs-start thumbnail-variables
-$thumbnail-border-radius: $border-radius;
 // scss-docs-end thumbnail-variables
 
 // Figures
