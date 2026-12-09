@@ -46,23 +46,17 @@
     }
 
     updateUI() {
-      const currentFontElement = document.getElementById('current-font');
-      if (currentFontElement) {
-        currentFontElement.textContent = this.fontNames[this.currentFont];
+      const select = document.getElementById('fontSwitcher');
+      if (select) {
+        select.value = this.currentFont;
       }
-      document.querySelectorAll('[data-font]').forEach(item => {
-        item.classList.toggle('active', item.dataset.font === this.currentFont);
-      });
     }
 
     setupEventListeners() {
-      document.addEventListener('click', (e) => {
-        if (e.target.matches('[data-font]')) {
-          e.preventDefault();
-          const newFont = e.target.dataset.font;
-          this.switchFont(newFont);
-        }
-      });
+      const select = document.getElementById('fontSwitcher');
+      if (select) {
+        select.addEventListener('change', () => this.switchFont(select.value));
+      }
     }
 
     switchFont(variant) {
