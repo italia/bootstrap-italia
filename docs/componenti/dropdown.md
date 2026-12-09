@@ -40,7 +40,7 @@ Il design di default dei dropdown richiede l'applicazione della classe `.btn-dro
 {% capture example %}
 
 <div class="dropdown text-center">
-  <button class="btn btn-dropdown btn-icon dropdown-toggle" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+  <button class="btn btn-dropdown btn-icon dropdown-toggle" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown" aria-expanded="false">
     Apri dropdown
     <svg class="icon-expand icon icon-sm icon-primary"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-expand"></use></svg>
   </button>
@@ -64,7 +64,7 @@ Ovviamente sono disponibili [tutte le varianti]({{ site.baseurl }}/docs/componen
 {% capture example %}
 
 <div class="btn-group">
-  <button type="button" class="btn btn-primary btn-icon dropdown-toggle" id="dropdownMenuPrimary" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+  <button type="button" class="btn btn-primary btn-icon dropdown-toggle" id="dropdownMenuPrimary" data-bs-toggle="dropdown" aria-expanded="false">
     Apri dropdown
     <svg class="icon-expand icon icon-sm icon-inverse"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-expand"></use></svg>
   </button>
@@ -79,7 +79,7 @@ Ovviamente sono disponibili [tutte le varianti]({{ site.baseurl }}/docs/componen
   </div>
 </div>
 <div class="btn-group">
-  <button type="button" class="btn btn-secondary btn-icon dropdown-toggle" id="dropdownMenuSecondary" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+  <button type="button" class="btn btn-secondary btn-icon dropdown-toggle" id="dropdownMenuSecondary" data-bs-toggle="dropdown" aria-expanded="false">
     Apri dropdown
     <svg class="icon-expand icon icon-sm icon-inverse"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-expand"></use></svg>
   </button>
@@ -94,7 +94,7 @@ Ovviamente sono disponibili [tutte le varianti]({{ site.baseurl }}/docs/componen
   </div>
 </div>
 <div class="btn-group">
-  <button type="button" class="btn btn-danger btn-icon dropdown-toggle" id="dropdownMenuDanger" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+  <button type="button" class="btn btn-danger btn-icon dropdown-toggle" id="dropdownMenuDanger" data-bs-toggle="dropdown" aria-expanded="false">
     Apri dropdown
     <svg class="icon-expand icon icon-sm icon-inverse"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-expand"></use></svg>
   </button>
@@ -118,7 +118,7 @@ Lo stesso vale per gli elementi `<a>`:
 {% capture example %}
 
 <div class="dropdown text-center">
-  <a class="btn btn-dropdown btn-icon dropdown-toggle" href="#" role="button" id="dropdownMenuLink" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+  <a class="btn btn-dropdown btn-icon dropdown-toggle" href="#" role="button" id="dropdownMenuLink" data-bs-toggle="dropdown" aria-expanded="false">
     Apri dropdown
     <svg class="icon-expand icon icon-sm icon-primary"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-expand"></use></svg>
   </a>
@@ -142,7 +142,7 @@ Per aprire le voci di menu verso l'alto aggiungere la classe `.dropup` all'eleme
 {% capture example %}
 
 <div class="dropdown dropup text-center">
-  <a class="btn btn-dropdown btn-icon dropdown-toggle" href="#" role="button" id="dropdownMenuDropup" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+  <a class="btn btn-dropdown btn-icon dropdown-toggle" href="#" role="button" id="dropdownMenuDropup" data-bs-toggle="dropdown" aria-expanded="false">
     Apri dropup
     <svg class="icon-expand icon icon-sm icon-primary"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-expand"></use></svg>
   </a>
@@ -166,7 +166,7 @@ Per aprire le voci di menu verso destra aggiungere la classe `.dropend` all'elem
 {% capture example %}
 
 <div class="dropdown dropend text-center">
-  <a class="btn btn-dropdown btn-icon dropdown-toggle" href="#" role="button" id="dropdownMenuDropright" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+  <a class="btn btn-dropdown btn-icon dropdown-toggle" href="#" role="button" id="dropdownMenuDropright" data-bs-toggle="dropdown" aria-expanded="false">
     Apri dropend
     <svg class="icon-expand icon icon-sm icon-primary"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-expand"></use></svg>
   </a>
@@ -190,7 +190,7 @@ Per aprire le voci di menu verso sinistra aggiungere la classe `.dropstart` all'
 {% capture example %}
 
 <div class="dropdown dropstart text-center">
-  <a class="btn btn-dropdown btn-icon dropdown-toggle" href="#" role="button" id="dropdownMenuDropleft" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+  <a class="btn btn-dropdown btn-icon dropdown-toggle" href="#" role="button" id="dropdownMenuDropleft" data-bs-toggle="dropdown" aria-expanded="false">
     <svg class="icon-expand icon icon-sm icon-primary"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-expand"></use></svg>
     Apri dropstart
   </a>
@@ -571,4 +571,5 @@ Le opzioni possono essere passate tramite gli attributi data o tramite JavaScrip
 - Corretto markup dell'intestazione nel Menu con intestazioni e separatori, `<div>` diventa `<h4>`. Sarà da far attenzione alla corretta gerarchia in pagina di questa intestazione scegliendone il livello a seconda del contesto. 
 - Aggiunta la classe `.btn-icon` al pulsante di apertura con icona (`.dropdown-toggle`), per allineare icona e testo e avere la stessa altezza degli altri pulsanti con icona.
 - Aggiunto `role="group"` al contenitore `.dropdown-menu` degli esempi, insieme ad `aria-labelledby` riferito al pulsante di apertura. Nelle varianti di colore sono stati aggiunti anche l'`id` al pulsante e `aria-labelledby` al menu.
+- Tolto `aria-haspopup="true"` dai pulsanti di apertura degli esempi: il menu è una lista di link, non un `role="menu"`. L'attributo va usato solo con `role="menu"` e voci `role="menuitem"`, come spiegato nel paragrafo sull'accessibilità.
 {% endcapture %}{% include callout-breaking.html content=callout version="3.0.0" type="danger" %}
