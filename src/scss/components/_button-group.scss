@@ -1,7 +1,6 @@
 @use '../base/config' as *;
 @use '../base/variables' as *;
 @use '../base/mixins/border-radius' as *;
-@use '../base/mixins/box-shadow' as *;
 
 // Component: button group
 //
@@ -121,17 +120,6 @@
 .btn-lg + .dropdown-toggle-split {
   padding-right: var(--#{$prefix}spacing-xs);
   padding-left: var(--#{$prefix}spacing-xs);
-}
-
-// The clickable button for toggling the menu
-// Set the same inset shadow as the :active state
-.btn-group.show .dropdown-toggle {
-  @include box-shadow($btn-active-box-shadow);
-
-  // Show no shadow for `.btn-link` since it has no other button styles.
-  &.btn-link {
-    @include box-shadow(none);
-  }
 }
 
 //

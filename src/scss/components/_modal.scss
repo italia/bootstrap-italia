@@ -2,7 +2,6 @@
 @use '../base/config' as *;
 @use '../base/variables' as *;
 @use '../base/mixins/border-radius' as *;
-@use '../base/mixins/box-shadow' as *;
 @use '../base/mixins/breakpoints' as *;
 @use '../base/mixins/transition' as *;
 @use '../base/mixins/backdrop' as *;
@@ -114,7 +113,6 @@
   pointer-events: auto; // counteract the pointer-events: none; in the .modal-dialog
   background-clip: padding-box;
   @include border-radius(var(--#{$prefix}modal-border-radius));
-  @include box-shadow(var(--#{$prefix}modal-box-shadow));
 }
 
 // Modal background
