@@ -1,7 +1,6 @@
 @use '../base/config' as *;
 @use '../base/variables' as *;
 @use '../base/mixins/breakpoints' as *;
-@use '../base/mixins/border-radius' as *;
 
 // Component: card
 //
@@ -186,7 +185,7 @@
     line-height: var(--#{$prefix}label-leading);
 
     &:last-child {
-      @include border-radius(0 0 var(--#{$prefix}card-border-radius-inner) var(--#{$prefix}card-border-radius-inner));
+      border-radius: 0 0 var(--#{$prefix}card-border-radius-inner) var(--#{$prefix}card-border-radius-inner);
     }
   }
 
@@ -320,12 +319,14 @@
 
     &:first-child {
       border-top-width: 0;
-      @include border-top-radius(var(--#{$prefix}card-border-radius-inner));
+      border-top-left-radius: var(--#{$prefix}card-border-radius-inner);
+      border-top-right-radius: var(--#{$prefix}card-border-radius-inner);
     }
 
     &:last-child {
       border-bottom-width: 0;
-      @include border-bottom-radius(var(--#{$prefix}card-border-radius-inner));
+      border-bottom-right-radius: var(--#{$prefix}card-border-radius-inner);
+      border-bottom-left-radius: var(--#{$prefix}card-border-radius-inner);
     }
   }
 
@@ -337,8 +338,10 @@
   // Card image responsive wrapper and a11y DOM order hack
   /* stylelint-disable-next-line no-duplicate-selectors */
   &.it-card-image {
-    @include border-top-radius(var(--#{$prefix}card-border-radius-inner));
-    @include border-bottom-radius(var(--#{$prefix}card-border-radius-inner));
+    border-top-left-radius: var(--#{$prefix}card-border-radius-inner);
+    border-top-right-radius: var(--#{$prefix}card-border-radius-inner);
+    border-bottom-right-radius: var(--#{$prefix}card-border-radius-inner);
+    border-bottom-left-radius: var(--#{$prefix}card-border-radius-inner);
 
     // Reset margin because of '.ratio' positioning
     figure {

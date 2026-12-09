@@ -1,6 +1,5 @@
 @use '../base/config' as *;
 @use '../base/variables' as *;
-@use '../base/mixins/border-radius' as *;
 @use '../base/mixins/gradients' as *;
 @use '../base/maps' as *;
 
@@ -42,7 +41,7 @@
     background-color var(--#{$prefix}transition-instant) ease-in-out,
     border-color var(--#{$prefix}transition-instant) ease-in-out,
     box-shadow var(--#{$prefix}transition-instant) ease-in-out;
-  @include border-radius(var(--#{$prefix}badge-border-radius));
+  border-radius: var(--#{$prefix}badge-border-radius);
 
   // Empty badges collapse automatically
   &:empty {

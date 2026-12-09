@@ -1,6 +1,5 @@
 @use '../base/config' as *;
 @use '../base/variables' as *;
-@use '../base/mixins/border-radius' as *;
 
 // Component: button group
 //
@@ -68,7 +67,8 @@
   > .btn:not(:last-child):not(.dropdown-toggle),
   > .btn.dropdown-toggle-split:first-child,
   > .btn-group:not(:last-child) > .btn {
-    @include border-end-radius(0);
+    border-top-right-radius: 0;
+    border-bottom-right-radius: 0;
   }
 
   // The left radius should be 0 if the button is:
@@ -78,7 +78,8 @@
   > .btn:nth-child(n + 3),
   > :not(.btn-check) + .btn,
   > .btn-group:not(:first-child) > .btn {
-    @include border-start-radius(0);
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
   }
 }
 
@@ -148,11 +149,13 @@
   // Reset rounded corners
   > .btn:not(:last-child):not(.dropdown-toggle),
   > .btn-group:not(:last-child) > .btn {
-    @include border-bottom-radius(0);
+    border-bottom-right-radius: 0;
+    border-bottom-left-radius: 0;
   }
 
   > .btn ~ .btn,
   > .btn-group:not(:first-child) > .btn {
-    @include border-top-radius(0);
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
   }
 }
