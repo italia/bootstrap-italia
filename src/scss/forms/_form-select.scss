@@ -1,5 +1,4 @@
 @use '../base/variables' as *;
-@use '../base/vendor/rfs' as *;
 
 // Variables
 //
@@ -17,7 +16,7 @@ $_form-select-padding-y-sm: 0.25rem; // was $input-padding-y-sm
   padding-top: $_form-select-padding-y-sm;
   padding-bottom: $_form-select-padding-y-sm;
   padding-left: $_form-select-padding-x-sm;
-  @include font-size($form-select-font-size-sm);
+  font-size: $form-select-font-size-sm;
   border-radius: $_form-select-border-radius-sm;
 }
 
@@ -25,7 +24,7 @@ $_form-select-padding-y-sm: 0.25rem; // was $input-padding-y-sm
   padding-top: $_form-select-padding-y-lg;
   padding-bottom: $_form-select-padding-y-lg;
   padding-left: $_form-select-padding-x-lg;
-  @include font-size($form-select-font-size-lg);
+  font-size: $form-select-font-size-lg;
   border-radius: $_form-select-border-radius-lg;
 }
 

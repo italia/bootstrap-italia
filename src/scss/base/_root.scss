@@ -4,7 +4,6 @@
 @use 'functions' as *;
 @use 'maps' as *;
 @use 'mixins/breakpoints' as *;
-@use 'vendor/rfs' as *;
 
 // Design Tokens Italia tokens - Design Tokens Italia is a collection of design tokens
 // that can be used in any project. It includes a wide range of tokens for colors,
@@ -46,7 +45,6 @@
   //   --#{$prefix}root-font-size: #{$font-size-root};
   // }
   // --#{$prefix}body-font-family: #{$font-family-base};
-  // @include rfs($font-size-base, --#{$prefix}body-font-size);
   // --#{$prefix}body-font-weight: #{$font-weight-base};
   // --#{$prefix}body-line-height: #{$line-height-base};
   // --#{$prefix}body-color: #{$body-color};

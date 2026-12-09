@@ -3,7 +3,6 @@
 @use '../base/variables' as *;
 @use '../base/mixins/caret' as *;
 @use '../base/mixins/breakpoints' as *;
-@use '../base/vendor/rfs' as *;
 
 // The dropdown wrapper (`<div>`)
 // Component: dropdown
@@ -88,7 +87,7 @@
   list-style: none;
   text-align: left; // Ensures proper alignment if parent has it changed (e.g., modal footer)
   background-clip: padding-box;
-  @include font-size(var(--#{$prefix}dropdown-font-size));
+  font-size: var(--#{$prefix}dropdown-font-size);
   box-shadow: var(--#{$prefix}dropdown-box-shadow);
 
   @if $dropdown-padding-y == 0 {

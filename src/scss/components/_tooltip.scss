@@ -2,7 +2,6 @@
 @use '../base/variables' as *;
 @use '../base/mixins/reset-text' as *;
 @use '../base/mixins/breakpoints' as *;
-@use '../base/vendor/rfs' as *;
 
 // Base class
 // Component: tooltip
@@ -41,13 +40,15 @@
   padding: var(--#{$prefix}tooltip-arrow-height);
   border-radius: var(--#{$prefix}tooltip-border-radius);
   opacity: 0;
+  // Repeated after reset-text() below, which does not set font-size
+  // stylelint-disable-next-line declaration-block-no-duplicate-properties
   font-size: var(--#{$prefix}tooltip-font-size);
   // Allow breaking very long words so they don't overflow the tooltip's bounds
   word-wrap: break-word;
   // Our parent element can be arbitrary since tooltips are by default inserted as a sibling of their target element.
   // So reset our font and text properties to avoid inheriting weird values.
   @include reset-text();
-  @include font-size(var(--#{$prefix}tooltip-font-size));
+  font-size: var(--#{$prefix}tooltip-font-size);
 
   &.show {
     opacity: var(--#{$prefix}tooltip-opacity);
