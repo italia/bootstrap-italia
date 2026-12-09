@@ -1,5 +1,7 @@
 // base/_variables.scss
+@use 'sass:list';
 @use 'sass:map';
+@use 'sass:math';
 @use 'config' as *; // Variabili primitive
 @use 'functions' as *; // Funzioni custom (hsb, etc.)
 
@@ -762,6 +764,46 @@ $container-max-widths: (
   xl: 1176px,
   xxl: 1320px,
 ) !default;
+
+// Build configuration checks: warn when a configured map can't be used.
+// Copied from Bootstrap, which calls them in the same place.
+
+// Ascending
+// Used to evaluate Sass maps like the grid breakpoints.
+@mixin _assert-ascending($map, $map-name) {
+  $prev-key: null;
+  $prev-num: null;
+
+  @each $key, $num in $map {
+    @if $prev-num == null or math.unit($num) == '%' or math.unit($prev-num) == '%' {
+      // Do nothing
+    } @else if not math.compatible($prev-num, $num) {
+      @warn "Potentially invalid value for #{$map-name}: This map must be in ascending order, but key '#{$key}' has value #{$num} whose unit makes it incomparable to #{$prev-num}, the value of the previous key '#{$prev-key}' !";
+    } @else if $prev-num >= $num {
+      @warn "Invalid value for #{$map-name}: This map must be in ascending order, but key '#{$key}' has value #{$num} which isn't greater than #{$prev-num}, the value of the previous key '#{$prev-key}' !";
+    }
+
+    $prev-key: $key;
+    $prev-num: $num;
+  }
+}
+
+// Starts at zero
+// Used to ensure the min-width of the lowest breakpoint starts at 0.
+@mixin _assert-starts-at-zero($map, $map-name: '$grid-breakpoints') {
+  @if list.length($map) > 0 {
+    $values: map.values($map);
+    $first-value: list.nth($values, 1);
+
+    @if $first-value != 0 {
+      @warn "First breakpoint in #{$map-name} must start at 0, but starts at #{$first-value}.";
+    }
+  }
+}
+
+@include _assert-ascending($grid-breakpoints, '$grid-breakpoints');
+@include _assert-starts-at-zero($grid-breakpoints, '$grid-breakpoints');
+@include _assert-ascending($container-max-widths, '$container-max-widths');
 
 $container-padding-x: $grid-gutter-width;
 
