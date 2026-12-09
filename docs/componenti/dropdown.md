@@ -23,6 +23,10 @@ I dropdown del framework Bootstrap sono progettati per essere invece generici e 
 
 Negli esempi il contenitore `.dropdown-menu` ha `role="group"` e `aria-labelledby` riferito all'`id` del pulsante di apertura: così, entrando nella lista, i lettori di schermo annunciano il nome del dropdown. Per lo standard WAI-ARIA `aria-labelledby` non è valido su un elemento senza ruolo, per questo va usato insieme a `role="group"`.
 
+Il pulsante di apertura degli esempi non ha `aria-haspopup`. L'attributo annuncia ai lettori di schermo un menu applicativo e va usato solo quando il contenitore ha `role="menu"` e le voci hanno `role="menuitem"`. Su una lista di link è fuorviante: con `aria-haspopup` VoiceOver non annuncia più se il dropdown è aperto o chiuso, e JAWS si aspetta la navigazione di un menu applicativo, che la lista di link non offre.
+
+Nei dropdown più semplici `role="group"` e `aria-labelledby` sul contenitore `.dropdown-menu` si possono omettere: vale solo per un pulsante che apre una sola lista breve di link (3–4 voci) all'interno di un elemento `<nav>`. Qui il confine del menu è già dato dalla lista e il nome del gruppo ripeterebbe quello del pulsante. Serve il `<nav>` perché Safari non legge come lista una `<ul>` con `list-style: none` che non sta in un `<nav>`. In tutti gli altri casi (più liste, titoli o testo nel menu, più di 3–4 link, dropdown fuori da un `<nav>`) usa `role="group"` con `aria-labelledby`, come negli esempi.
+
 Tuttavia, Bootstrap comprende di base il supporto per la maggior parte delle interazioni standard del menu della tastiera, come la possibilità di spostarsi tra i singoli elementi `.list-item` usando i tasti freccia, e chiude il menu con il tasto ESC.
 
 Si ricorda che link di navigazione semanticamente sono tag `<a>`, mentre link che attivano azioni in pagina sono tag `<button>`, seppur questi ultimi è possibile implementarli in casi molto particolari come tag `<a>` con proprietà `role="button"`.
