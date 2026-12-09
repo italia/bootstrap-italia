@@ -349,7 +349,6 @@ $icon-secondary: $secondary;
 
 $enable-caret: true;
 $enable-rounded: true;
-$enable-gradients: false !default;
 $enable-transitions: true !default;
 $enable-reduced-motion: true !default;
 $enable-smooth-scroll: true !default;
@@ -390,8 +389,7 @@ $caret-spacing: $caret-width * 0.85;
 
 // Gradient
 //
-// The gradient which is added to components if `$enable-gradients` is `true`
-// This gradient is also added to elements with `.bg-gradient`
+// The gradient added to elements with `.bg-gradient`
 // scss-docs-start variable-gradient
 $gradient: linear-gradient(180deg, rgba($white, 0.15), rgba($white, 0));
 // scss-docs-end variable-gradient
