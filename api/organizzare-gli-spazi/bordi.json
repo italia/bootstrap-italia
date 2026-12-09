@@ -12,6 +12,10 @@
         "content": "\n\n<span class=\"border border-primary\"></span>\n<span class=\"border border-secondary\"></span>\n<span class=\"border border-success\"></span>\n<span class=\"border border-danger\"></span>\n<span class=\"border border-warning\"></span>\n<span class=\"border border-white\"></span>\n"
     },
     {
+        "name": "Opacit\u00e0",
+        "content": "\n<span class=\"border border-primary\"></span>\n<span class=\"border border-primary border-opacity-75\"></span>\n<span class=\"border border-primary border-opacity-50\"></span>\n<span class=\"border border-primary border-opacity-25\"></span>\n<span class=\"border border-primary border-opacity-10\"></span>\n"
+    },
+    {
         "name": "Arrotondati",
         "content": "\n  <img src=\"https://placehold.co/75x75/ebebeb/808080/?text=Immagine\" class=\"rounded\" alt=\"Esempio di immagine arrotondata\">\n  <img src=\"https://placehold.co/75x75/ebebeb/808080/?text=Immagine\" class=\"rounded-top\" alt=\"Esempio di immagine arrotondata in alto\">\n  <img src=\"https://placehold.co/75x75/ebebeb/808080/?text=Immagine\" class=\"rounded-end\" alt=\"Esempio di immagine arrotondata a destra\">\n  <img src=\"https://placehold.co/75x75/ebebeb/808080/?text=Immagine\" class=\"rounded-bottom\" alt=\"Esempio di immagine arrotondata in basso\">\n  <img src=\"https://placehold.co/75x75/ebebeb/808080/?text=Immagine\" class=\"rounded-start\" alt=\"Esempio di immagine arrotondata a sinistra\">\n  <img src=\"https://placehold.co/75x75/ebebeb/808080/?text=Immagine\" class=\"rounded-circle\" alt=\"Esempio di immagine arrotondata a cerchio\">\n  <img src=\"https://placehold.co/75x75/ebebeb/808080/?text=Immagine\" class=\"rounded-0\" alt=\"Esempio di immagine non arrotondata (sovrascrive l'eventuale arrotondamento applicato precedentemente)\">\n  <img src=\"https://placehold.co/150x75/ebebeb/808080/?text=Immagine\" class=\"rounded-pill\" alt=\"Esempio di immagine arrotondata a pillola\">\n"
     }

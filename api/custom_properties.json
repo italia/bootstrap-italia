@@ -3560,6 +3560,15 @@
             "variable-name": "--bsi-modal-header-border-width"
         },
         {
+            "description": "Controls the space between the icon and the title of the alert modal, using spacing tokens.",
+            "files": [
+                "_modal.scss"
+            ],
+            "other_values": [],
+            "value": "var(--bsi-spacing-s)",
+            "variable-name": "--bsi-modal-icon-gap"
+        },
+        {
             "description": "Controls the inner border radius for the modal, using radius tokens.",
             "files": [
                 "_modal.scss"
@@ -4316,7 +4325,7 @@
     ],
     "popover": [
         {
-            "description": "",
+            "description": "Controls the popover arrow border color.",
             "files": [
                 "_popover.scss"
             ],
@@ -4325,156 +4334,174 @@
             "variable-name": "--bsi-popover-arrow-border"
         },
         {
-            "description": "",
+            "description": "Controls the popover arrow height.",
             "files": [
                 "_popover.scss"
             ],
             "other_values": [],
-            "value": "#{$popover-arrow-height}",
+            "value": "0.75rem",
             "variable-name": "--bsi-popover-arrow-height"
         },
         {
-            "description": "",
+            "description": "Controls the popover arrow width.",
             "files": [
                 "_popover.scss"
             ],
             "other_values": [],
-            "value": "#{$popover-arrow-width}",
+            "value": "1.5rem",
             "variable-name": "--bsi-popover-arrow-width"
         },
         {
-            "description": "",
+            "description": "Controls the popover body text color, using color tokens.",
             "files": [
                 "_popover.scss"
             ],
             "other_values": [],
-            "value": "#{$popover-body-color}",
+            "value": "var(--bsi-color-text-secondary)",
             "variable-name": "--bsi-popover-body-color"
         },
         {
-            "description": "",
+            "description": "Controls the popover body horizontal padding, using spacing tokens.",
             "files": [
                 "_popover.scss"
             ],
             "other_values": [],
-            "value": "#{$popover-body-padding-x}",
+            "value": "var(--bsi-spacing-s)",
             "variable-name": "--bsi-popover-body-padding-x"
         },
         {
-            "description": "",
+            "description": "Controls the popover body vertical padding, using spacing tokens.",
             "files": [
                 "_popover.scss"
             ],
             "other_values": [],
-            "value": "#{$popover-body-padding-y}",
+            "value": "var(--bsi-spacing-s)",
             "variable-name": "--bsi-popover-body-padding-y"
         },
         {
-            "description": "",
+            "description": "Controls the popover background color, using color tokens.",
             "files": [
                 "_popover.scss"
             ],
             "other_values": [],
-            "value": "#{$popover-bg}",
+            "value": "var(--bsi-color-background-inverse)",
             "variable-name": "--bsi-popover-bg"
         },
         {
-            "description": "",
+            "description": "Controls the popover box shadow, using elevation tokens.",
             "files": [
                 "_popover.scss"
             ],
             "other_values": [],
-            "value": "#{$popover-box-shadow}",
+            "value": "var(--bsi-elevation-medium)",
             "variable-name": "--bsi-popover-box-shadow"
         },
         {
-            "description": "",
+            "description": "Controls the popover border color, using color tokens.",
             "files": [
                 "_popover.scss"
             ],
             "other_values": [],
-            "value": "#{$popover-border-color}",
+            "value": "var(--bsi-color-border-subtle)",
             "variable-name": "--bsi-popover-border-color"
         },
         {
-            "description": "",
+            "description": "Controls the popover border radius, using radius tokens.",
             "files": [
                 "_popover.scss"
             ],
             "other_values": [],
-            "value": "#{$popover-border-radius}",
+            "value": "var(--bsi-radius-smooth)",
             "variable-name": "--bsi-popover-border-radius"
         },
         {
-            "description": "",
+            "description": "Controls the popover border width.",
             "files": [
                 "_popover.scss"
             ],
             "other_values": [],
-            "value": "#{$popover-border-width}",
+            "value": "var(--bsi-border-width)",
             "variable-name": "--bsi-popover-border-width"
         },
         {
-            "description": "",
+            "description": "Controls the popover font size, using typography tokens.",
             "files": [
                 "_popover.scss"
             ],
             "other_values": [],
-            "value": "#{$popover-header-bg}",
+            "value": "var(--bsi-label-font-size)",
+            "variable-name": "--bsi-popover-font-size"
+        },
+        {
+            "description": "Controls the popover header background color.",
+            "files": [
+                "_popover.scss"
+            ],
+            "other_values": [],
+            "value": "transparent",
             "variable-name": "--bsi-popover-header-bg"
         },
         {
-            "description": "",
+            "description": "Controls the popover header text color, using color tokens.",
             "files": [
                 "_popover.scss"
             ],
             "other_values": [],
-            "value": "#{$popover-header-color}",
+            "value": "var(--bsi-color-text-base)",
             "variable-name": "--bsi-popover-header-color"
         },
         {
-            "description": "",
+            "description": "Controls the popover header font size, using typography tokens.",
             "files": [
                 "_popover.scss"
             ],
             "other_values": [],
-            "value": "#{$popover-header-padding-x}",
+            "value": "var(--bsi-heading-6-font-size)",
+            "variable-name": "--bsi-popover-header-font-size"
+        },
+        {
+            "description": "Controls the popover header horizontal padding, using spacing tokens.",
+            "files": [
+                "_popover.scss"
+            ],
+            "other_values": [],
+            "value": "var(--bsi-spacing-s)",
             "variable-name": "--bsi-popover-header-padding-x"
         },
         {
-            "description": "",
+            "description": "Controls the popover header top padding, using spacing tokens.",
             "files": [
                 "_popover.scss"
             ],
             "other_values": [],
-            "value": "#{$popover-header-padding-y}",
+            "value": "var(--bsi-spacing-s)",
             "variable-name": "--bsi-popover-header-padding-y"
         },
         {
-            "description": "",
+            "description": "Controls the inner radius.",
             "files": [
                 "_popover.scss"
             ],
             "other_values": [],
-            "value": "#{$popover-inner-border-radius}",
+            "value": "calc(var(--bsi-popover-border-radius) - var(--bsi-popover-border-width))",
             "variable-name": "--bsi-popover-inner-border-radius"
         },
         {
-            "description": "",
+            "description": "Controls the popover max width.",
             "files": [
                 "_popover.scss"
             ],
             "other_values": [],
-            "value": "#{$popover-max-width}",
+            "value": "276px",
             "variable-name": "--bsi-popover-max-width"
         },
         {
-            "description": "",
+            "description": "Controls the popover z-index.",
             "files": [
                 "_popover.scss"
             ],
             "other_values": [],
-            "value": "#{$zindex-popover}",
+            "value": "1070",
             "variable-name": "--bsi-popover-zindex"
         }
     ],
@@ -4673,87 +4700,6 @@
         }
     ],
     "root": [
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "hsl(0, 0%, 96%)",
-            "variable-name": "--bsi-gray-100"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "hsl(0, 0%, 90%)",
-            "variable-name": "--bsi-gray-200"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "hsl(0, 0%, 83%)",
-            "variable-name": "--bsi-gray-300"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "hsl(0, 0%, 64%)",
-            "variable-name": "--bsi-gray-400"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "hsl(0, 0%, 45%)",
-            "variable-name": "--bsi-gray-500"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "hsl(0, 0%, 32%)",
-            "variable-name": "--bsi-gray-600"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "hsl(0, 0%, 25%)",
-            "variable-name": "--bsi-gray-700"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "hsl(0, 0%, 15%)",
-            "variable-name": "--bsi-gray-800"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "hsl(0, 0%, 10%)",
-            "variable-name": "--bsi-gray-900"
-        },
         {
             "description": "",
             "files": [
@@ -6103,7 +6049,7 @@
                 "_root.scss"
             ],
             "other_values": [],
-            "value": "#5c6f82",
+            "value": "#929da9",
             "variable-name": "--bsi-color-text-disabled"
         },
         {
@@ -6409,7 +6355,7 @@
                 "_root.scss"
             ],
             "other_values": [],
-            "value": "#1a1a1a",
+            "value": "var(--bsi-focus-outer-color)",
             "variable-name": "--bsi-color-outline-focus"
         },
         {
@@ -6418,7 +6364,7 @@
                 "_root.scss"
             ],
             "other_values": [],
-            "value": "var(--bsi-color-border-inverse)",
+            "value": "#ffffff",
             "variable-name": "--bsi-focus-inner-color"
         },
         {
@@ -6436,7 +6382,7 @@
                 "_root.scss"
             ],
             "other_values": [],
-            "value": "var(--bsi-color-outline-focus)",
+            "value": "#1a1a1a",
             "variable-name": "--bsi-focus-outer-color"
         },
         {
@@ -7249,6 +7195,44 @@
             "other_values": [],
             "value": "none",
             "variable-name": "--bsi-sidebar-text-transform"
+        }
+    ],
+    "skiplinks": [
+        {
+            "description": "Background of the skiplinks bar.",
+            "files": [
+                "_skiplinks.scss"
+            ],
+            "other_values": [],
+            "value": "var(--bsi-color-background-primary-lighter)",
+            "variable-name": "--bsi-skiplinks-background"
+        },
+        {
+            "description": "Text color of the skip links.",
+            "files": [
+                "_skiplinks.scss"
+            ],
+            "other_values": [],
+            "value": "var(--bsi-color-link)",
+            "variable-name": "--bsi-skiplinks-link-color"
+        },
+        {
+            "description": "Vertical padding of the skip links.",
+            "files": [
+                "_skiplinks.scss"
+            ],
+            "other_values": [],
+            "value": "0.5rem",
+            "variable-name": "--bsi-skiplinks-link-padding-y"
+        },
+        {
+            "description": "Horizontal padding of the skip links.",
+            "files": [
+                "_skiplinks.scss"
+            ],
+            "other_values": [],
+            "value": "0.5rem",
+            "variable-name": "--bsi-skiplinks-link-padding-x"
         }
     ],
     "steppers": [
