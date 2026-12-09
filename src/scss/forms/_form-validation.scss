@@ -38,9 +38,14 @@
   display: none;
 }
 
+// Room for the validation icon. Not on checkbox and radio: their input is
+// invisible and must keep the box of the drawn control (screen readers draw
+// their focus outline on it).
 .is-valid,
 .is-invalid {
-  padding-right: calc(1.5em + 0.75rem) !important;
+  &:not([type='checkbox'], [type='radio']) {
+    padding-right: calc(1.5em + 0.75rem) !important;
+  }
 
   &[type='number'] {
     padding-right: calc(1.5em + 0.75rem + var(--#{$prefix}form-control-spacing) + 1rem) !important;
