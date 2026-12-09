@@ -452,30 +452,12 @@ $font-weight-semibold: 600;
 $font-weight-bold: 700;
 $font-weight-bolder: bolder;
 
-$h1-font-size: $font-size-base * 2.5;
-$h2-font-size: $font-size-base * 2;
-$h3-font-size: $font-size-base * 1.75;
-$h4-font-size: $font-size-base * 1.5;
-$h5-font-size: $font-size-base * 1.25;
-$h6-font-size: $font-size-base;
-
 $hr-margin-y: $spacer;
 $hr-color: inherit;
 
 $hr-border-color: null; // Allows for inherited colors
 $hr-border-width: $border-width;
 $hr-opacity: 0.25;
-
-// scss-docs-start font-sizes
-$font-sizes: (
-  1: $h1-font-size,
-  2: $h2-font-size,
-  3: $h3-font-size,
-  4: $h4-font-size,
-  5: $h5-font-size,
-  6: $h6-font-size,
-);
-// scss-docs-end font-sizes
 
 // scss-docs-start headings-variables
 $headings-color: null;

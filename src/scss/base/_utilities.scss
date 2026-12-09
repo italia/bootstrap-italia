@@ -517,12 +517,20 @@ $utilities: map.merge(
           monospace: var(--#{$prefix}font-mono),
         ),
       ),
+    // Font size only, from the heading tokens. .h1-.h6 also set line
+    // height, weight and margins.
     'font-size': (
-      rfs: true,
-      property: font-size,
-      class: fs,
-      values: $font-sizes,
-    ),
+        property: font-size,
+        class: fs,
+        values: (
+          1: var(--#{$prefix}heading-1-font-size),
+          2: var(--#{$prefix}heading-2-font-size),
+          3: var(--#{$prefix}heading-3-font-size),
+          4: var(--#{$prefix}heading-4-font-size),
+          5: var(--#{$prefix}heading-5-font-size),
+          6: var(--#{$prefix}heading-6-font-size),
+        ),
+      ),
     'font-style': (
       property: font-style,
       class: fst,
