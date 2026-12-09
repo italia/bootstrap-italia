@@ -1,3 +1,10 @@
+// Build configuration: the only Sass variables configurable with
+// @use 'bootstrap-italia' with (…). Forwarded first, so that no other
+// module loads them before the configuration reaches them.
+@forward 'base/config' show $prefix;
+@forward 'base/variables';
+// ------------------------------
+
 // Banner
 @forward 'base/banner';
 
@@ -9,8 +16,7 @@
 @forward 'base/functions';
 // ------------------------------
 
-// Variables
-@forward 'base/variables';
+// Root custom properties
 @forward 'base/root';
 // ------------------------------
 
