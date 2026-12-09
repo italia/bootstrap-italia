@@ -356,7 +356,7 @@ Gruppo di avatar sovrapposti di dimensione piccola con classe `.size-sm`.
   <li>
     <div class="avatar avatar-dropdown size-sm">
       <div class="dropdown">
-        <button class="btn btn-dropdown dropdown-toggle" type="button" id="dropdownMenuToggle1" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+        <button class="btn btn-dropdown dropdown-toggle" type="button" id="dropdownMenuToggle1" data-bs-toggle="dropdown" aria-expanded="false">
           <span class="visually-hidden">Visualizza altri 4 utenti</span>
           <span aria-hidden="true">+4</span>
         </button>
@@ -441,7 +441,7 @@ Gruppo di avatar sovrapposti di dimensione media con classe `.size-md`.
   <li>
     <div class="avatar avatar-dropdown size-md">
       <div class="dropdown">
-        <button class="btn btn-dropdown dropdown-toggle" type="button" id="dropdownMenuToggle2" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+        <button class="btn btn-dropdown dropdown-toggle" type="button" id="dropdownMenuToggle2" data-bs-toggle="dropdown" aria-expanded="false">
           <span class="visually-hidden">Visualizza altri 4 utenti</span>
           <span aria-hidden="true">+4</span>
         </button>
@@ -708,6 +708,7 @@ Per il nome è possibile utilizzare i tag `<h3>` o `<h4>`. Il testo esteso può 
 - Corretta l'icona nella variante Avatar con icona (`sprites.svg#it-user`).
 - Rimossi dagli esempi liste i colori di sfondo custom, ad esempio `.complementary-3-bg`.
 - Aggiunto `role="group"` al contenitore `.dropdown-menu` del dropdown, che ha già `aria-labelledby` riferito al pulsante di apertura.
+- Tolto `aria-haspopup="true"` dal pulsante di apertura del dropdown: il menu è una lista di link, non un `role="menu"`. Vedi l'accessibilità del [Dropdown]({{ site.baseurl }}/docs/componenti/dropdown/).
 {% endcapture %}{% include callout-breaking.html content=callout version="3.0.0" type="danger" %}
 
 {% capture callout %}
