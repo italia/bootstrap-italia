@@ -47,8 +47,6 @@ Allo stesso modo di quanto avviene per il testo, le classi `bg-*` permettono di 
 
 ### Colore di sfondo con gradiente
 
-Bootstrap Italia eredita da Bootstrap la possibilità di avere sfondi con gradiente. Tale funzionalità non è però attiva, e va esplicitamente impostata attraverso la variabile SASS `$enable-gradients`, e ricompilando i file sorgente.
-
-Si possono trovare maggiori informazioni a riguardo sul [sito di Bootstrap](https://getbootstrap.com/docs/{{ site.bootstrap_minor }}/utilities/colors/#background-gradient).
+La classe `.bg-gradient` aggiunge al colore di sfondo un gradiente leggero, dal bianco semitrasparente in alto al trasparente in basso. Nel tuo CSS puoi usare lo stesso gradiente con `background-image: var(--bsi-gradient);`.
 
 {% include callout-warning-color-assistive-technologies.md %}
