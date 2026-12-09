@@ -753,7 +753,7 @@ $input-border-width: 0;
 $input-border-radius: 0;
 $input-group-addon-bg: $white !default;
 $input-height: 2.5rem;
-$form-group-margin-bottom: 3rem;
+$form-group-margin-bottom: 3rem !default;
 $form-group-margin-top: 0;
 $avatar-base-size: 8px;
 
@@ -2100,8 +2100,8 @@ $toast-header-border-color: rgba($black, 0.05) !default;
 $badge-font-size: 0.75em !default;
 $badge-font-weight: $font-weight-bold !default;
 $badge-color: $white !default;
-$badge-padding-y: 0.25em;
-$badge-padding-x: 0.4em;
+$badge-padding-y: 0.25em !default;
+$badge-padding-x: 0.4em !default;
 $badge-border-radius: $border-radius !default;
 
 //Autocomplete
