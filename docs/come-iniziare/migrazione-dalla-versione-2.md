@@ -99,7 +99,7 @@ Le classi di utility legate alla palette dei colori della versione 2 sono state 
 
 La versione 3 non usa più le variabili Sass come superficie di personalizzazione: colori, tipografia, spaziature e stati dei componenti si cambiano con le CSS custom properties. Le variabili Sass della versione 2 che non hanno più effetto sul CSS compilato sono state rimosse da `base/_variables.scss` e `base/_config.scss`. Se il tuo progetto ne ridefinisce una, sostituiscila con la custom property corrispondente: con `@use … with (…)` una variabile rimossa dà errore di compilazione, con `@import` resta senza effetto.
 
-Per chi compila Bootstrap Italia dal sorgente o ne mantiene un fork resta un piccolo insieme di variabili Sass di configurazione con `!default`.
+Per chi compila Bootstrap Italia dal sorgente resta configurabile solo un piccolo insieme di [variabili Sass di configurazione](#variabili-sass-di-configurazione). Le altre variabili rimaste nei file non hanno più `!default` e non si possono ridefinire.
 
 Alcune corrispondenze frequenti:
 
@@ -112,7 +112,7 @@ Alcune corrispondenze frequenti:
 
 Sono stati rimossi anche mixin e funzioni che non venivano più usati:
 
-- mixin: `alert-variant`, `button-variant`, `button-outline-variant`, `button-size`, `color-scheme`, `gradient-x`, `gradient-y`, `gradient-directional`, `gradient-x-three-colors`, `gradient-y-three-colors`, `gradient-radial`, `pagination-size`, `resizable`, `text-emphasis-variant`, `table-variant`, `deprecate`, `form-validation-state`, `form-validation-state-selector`;
+- mixin: `alert-variant`, `button-variant`, `button-outline-variant`, `button-size`, `color-scheme`, `gradient-x`, `gradient-y`, `gradient-directional`, `gradient-x-three-colors`, `gradient-y-three-colors`, `gradient-radial`, `pagination-size`, `resizable`, `text-emphasis-variant`, `table-variant`, `deprecate`, `form-validation-state`, `form-validation-state-selector`, `box-shadow`, `gradient-bg`;
 - funzioni: `color-hover`, `hsb-with-brightness-modifier`, `map-get-multiple`, `map-merge-multiple`, `url-friendly-color`, `varify`.
 
 Restano i mixin documentati in [Organizzare gli spazi]({{ site.baseurl }}/docs/organizzare-gli-spazi/introduzione/) e [Display]({{ site.baseurl }}/docs/organizzare-gli-spazi/display/): `media-breakpoint-only`, `media-breakpoint-between`, `visually-hidden-focusable`.
@@ -133,7 +133,7 @@ Alcuni file Sass della versione 2 non ci sono più nella versione 3. Se il tuo p
 | `components/_offcanvas.scss` | Componente rimosso, con le variabili `$offcanvas-transition-duration`, `$offcanvas-color`, `$offcanvas-backdrop-bg`, `$offcanvas-backdrop-opacity`, `$zindex-offcanvas-backdrop`, `$modal-content-color`, `$modal-backdrop-bg` e `$modal-backdrop-opacity`: usa la [modale laterale]({{ site.baseurl }}/docs/componenti/modale/#allineamento-a-sinistra). Lo sfondo della modale si personalizza con `--bsi-backdrop-bg` e `--bsi-backdrop-opacity` |
 | `components/_toasts.scss` | Componente rimosso: usa [Notification]({{ site.baseurl }}/docs/componenti/notification/) |
 | `components/_pager.scss`, `forms/_labels.scss`, `forms/_form-range.scss`, `forms/_floating-labels.scss` | Nessun file corrispondente |
-| `base/mixins/_alert.scss`, `_buttons.scss`, `_color-scheme.scss`, `_deprecate.scss`, `_forms.scss`, `_pagination.scss`, `_resize.scss`, `_table-variants.scss`, `_text-emphasis.scss` | Mixin rimossi, elencati sopra |
+| `base/mixins/_alert.scss`, `_box-shadow.scss`, `_buttons.scss`, `_color-scheme.scss`, `_deprecate.scss`, `_forms.scss`, `_pagination.scss`, `_resize.scss`, `_table-variants.scss`, `_text-emphasis.scss` | Mixin rimossi, elencati sopra |
 
 Le classi definite solo nei file senza corrispondente, come `.form-range` e `.col-form-label`, nella versione 3 non hanno stili.
 
@@ -201,6 +201,25 @@ La versione 3 si carica con `@use` al posto di `@import`, deprecato in Dart Sass
 Per l'import selettivo dei moduli vedi [Con SASS]({{ site.baseurl }}/docs/come-iniziare/installazione/#con-sass) nella pagina Installazione.
 
 Le personalizzazioni passano dalle CSS custom properties, dichiarate dopo gli stili di Bootstrap Italia.
+
+#### Variabili Sass di configurazione
+
+Alcune variabili Sass decidono quali classi e media query vengono generate e non hanno un equivalente a runtime. Sono le uniche che si possono configurare, con `with`:
+
+- breakpoint e griglia: `$grid-breakpoints`, `$container-max-widths`, `$grid-gutter-widths`, `$grid-columns`, `$grid-row-columns`, `$grid-gutter-width`;
+- mappe da cui nascono le classi: `$spacer`, `$spacers`, `$form-validation-states`, `$utilities`;
+- prefisso delle custom properties: `$prefix` (predefinito `bsi-`);
+- opzioni: `$enable-grid-classes`, `$enable-cssgrid`, `$enable-container-classes`, `$enable-transitions`, `$enable-reduced-motion`, `$enable-smooth-scroll`, `$enable-button-pointers`, `$enable-negative-margins`, `$enable-important-utilities`.
+
+```scss
+@use "bootstrap-italia/src/scss/bootstrap-italia.scss" with (
+  $grid-breakpoints: (xs: 0, sm: 576px, md: 768px, lg: 992px, xl: 1200px, xxl: 1600px),
+  $container-max-widths: (sm: 540px, md: 720px, lg: 960px, xl: 1176px, xxl: 1520px),
+  $enable-cssgrid: true
+);
+```
+
+Queste variabili fanno parte dell'API pubblica della versione 3: un'eventuale rimozione passa da una deprecazione con avviso in compilazione e avviene solo in una versione major. Lo stesso vale per le chiavi delle mappe che generano classi. I valori predefiniti possono cambiare nelle versioni minor. Una mappa passata con `with` sostituisce quella predefinita, tranne `$utilities`, che si unisce a quella predefinita. Le altre variabili non sono configurabili: con `with` danno errore di compilazione. Colori, tipografia, spaziature e componenti si personalizzano con le CSS custom properties.
 
 ### Da variabili personalizzate a CSS custom properties
 
