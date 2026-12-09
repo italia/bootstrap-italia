@@ -1,5 +1,6 @@
 @use '../base/config' as *;
 @use '../base/variables' as *;
+@use '../base/maps' as *;
 @use '../base/mixins/breakpoints' as *;
 
 // Component: rating list
@@ -50,10 +51,10 @@
         align-items: flex-start;
       }
 
-      @each $color, $value in $theme-colors {
+      @each $color, $value in $utilities-text-colors {
         &.rating-list-#{$color} {
-          color: $value;
-          border-right: 1px solid $value;
+          color: #{$value};
+          border-right: 1px solid #{$value};
         }
       }
     }
