@@ -21,7 +21,7 @@ $utilities-text-colors: (
   'warning': var(--#{$prefix}color-text-warning),
   'danger': var(--#{$prefix}color-text-danger),
   'dark': var(--#{$prefix}color-background-emphasis),
-  'black': var(--#{$prefix}black),
+  'black': var(--#{$prefix}color-black),
   'white': var(--#{$prefix}color-text-inverse),
 );
 // scss-docs-end utilities-text-colors
@@ -36,7 +36,7 @@ $utilities-bg-colors: (
   'danger': var(--#{$prefix}color-background-danger),
   'light': var(--#{$prefix}color-background-muted),
   'dark': var(--#{$prefix}color-background-emphasis),
-  'black': var(--#{$prefix}black),
+  'black': var(--#{$prefix}color-black),
   'white': var(--#{$prefix}color-background-inverse),
 );
 // scss-docs-end utilities-bg-colors
