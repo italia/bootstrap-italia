@@ -1,6 +1,4 @@
 @use '../base/config' as *;
-@use '../base/variables' as *;
-@use '../base/functions' as *;
 
 // Component: breadcrumb
 //
@@ -16,14 +14,10 @@
 .breadcrumb {
   --#{$prefix}breadcrumb-background: transparent; // Controls the background for the breadcrumb.
   --#{$prefix}breadcrumb-border-radius: 0; // Controls the border radius for the breadcrumb.
-  --#{$prefix}breadcrumb-divider: '/'; // Controls the divider character for the breadcrumb.
-  --#{$prefix}breadcrumb-divider-color: var(--#{$prefix}color-border-secondary); // Controls the divider color for the breadcrumb, using color tokens.
-  --#{$prefix}breadcrumb-divider-flipped: var(--#{$prefix}breadcrumb-divider); // Controls the flipped divider for the breadcrumb.
   --#{$prefix}breadcrumb-font-size: var(--#{$prefix}label-font-size); // Controls the font size for the breadcrumb, using font tokens.
   --#{$prefix}breadcrumb-item-active-color: var(
     --#{$prefix}color-text-base
   ); // Controls the color of the active (current page) breadcrumb item, using color tokens.
-  --#{$prefix}breadcrumb-item-padding-x: var(--#{$prefix}spacing-xs); // Controls the horizontal padding for breadcrumb items, using spacing tokens.
   --#{$prefix}breadcrumb-link-color: var(--#{$prefix}color-text-secondary); // Controls the link color for the breadcrumb, using color tokens.
   --#{$prefix}breadcrumb-link-font-weight: var(--#{$prefix}font-weight-solid); // Controls the link font weight for the breadcrumb, using font tokens.
   --#{$prefix}breadcrumb-margin: var(--#{$prefix}spacing-s); // Controls the margin for the breadcrumb, using spacing tokens.
@@ -51,7 +45,6 @@
     --#{$prefix}breadcrumb-background: var(--#{$prefix}color-background-emphasis);
     --#{$prefix}breadcrumb-link-color: var(--#{$prefix}color-text-inverse);
     --#{$prefix}breadcrumb-item-active-color: var(--#{$prefix}color-text-inverse);
-    --#{$prefix}breadcrumb-divider-color: var(--#{$prefix}color-text-inverse);
 
     .breadcrumb-item {
       a:hover {
@@ -67,21 +60,6 @@
 
 .breadcrumb-item {
   padding-left: 0;
-
-  // The separator between breadcrumbs (by default, a forward-slash: "/")
-  + .breadcrumb-item {
-    &::before {
-      content: var(--#{$prefix}breadcrumb-divider, escape-svg($breadcrumb-divider)) #{'/* rtl:'}
-        var(--#{$prefix}breadcrumb-divider-flipped, escape-svg($breadcrumb-divider-flipped)) #{'*/'};
-      padding-right: var(--#{$prefix}breadcrumb-item-padding-x);
-      float: left; // Suppress inline spacings and underlining of the separator
-      color: var(--#{$prefix}breadcrumb-divider-color);
-    }
-  }
-
-  & + .breadcrumb-item:before {
-    display: none;
-  }
 
   // The breadcrumb item link
   a {

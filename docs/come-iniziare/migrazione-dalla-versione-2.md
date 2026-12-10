@@ -105,6 +105,7 @@ Alcune corrispondenze frequenti:
 
 | Versione 2 | Versione 3 |
 |---|---|
+| `$breadcrumb-divider`, `$breadcrumb-divider-flipped` | Nessuna: il separatore delle breadcrumb si scrive nel markup, vedi la scheda [Breadcrumbs]({{ site.baseurl }}/docs/menu-di-navigazione/breadcrumbs/) |
 | `$header-center-bg-color` | `--bsi-header-center-background` |
 | `$header-slim-bg-color` | `--bsi-header-slim-background` |
 | `$card-link-color` | `--bsi-card-link-color` |
