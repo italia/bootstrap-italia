@@ -2318,7 +2318,7 @@ Qui puoi esplorare come lo stesso gruppo di card "container-aware" si adatta a d
 {% capture example %}
   <div class="row">
     <div class="col-12 col-lg-8 mb-4">
-      <div class="p-3 bg-light">
+      <div class="p-3 bg-light border">
         <div class="it-card-group it-card-group-container-aware">
           <article class="it-card rounded shadow-sm border">
             <h3 class="it-card-title no_toc">
@@ -2348,7 +2348,7 @@ Qui puoi esplorare come lo stesso gruppo di card "container-aware" si adatta a d
       </div>
     </div>
     <div class="col-12 col-lg-4 mb-4">
-      <div class="p-3 bg-light">
+      <div class="p-3 bg-light border">
         <div class="it-card-group it-card-group-container-aware">
           <article class="it-card rounded shadow-sm border">
             <h3 class="it-card-title no_toc">
