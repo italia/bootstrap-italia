@@ -1,7 +1,6 @@
 @use 'sass:map';
 @use '../base/config' as *;
 @use '../base/variables' as *;
-@use '../base/mixins/caret' as *;
 @use '../base/mixins/breakpoints' as *;
 
 // The dropdown wrapper (`<div>`)
@@ -61,9 +60,6 @@
 
 .dropdown-toggle {
   white-space: nowrap;
-
-  // Generate the caret automatically
-  @include caret();
 }
 
 // Dropdown menu
@@ -282,10 +278,6 @@
     margin-top: 0;
     margin-bottom: var(--#{$prefix}dropdown-spacer);
   }
-
-  .dropdown-toggle {
-    @include caret(up);
-  }
 }
 
 .dropend {
@@ -296,13 +288,6 @@
     margin-top: 0;
     margin-left: var(--#{$prefix}dropdown-spacer);
   }
-
-  .dropdown-toggle {
-    @include caret(end);
-    &::after {
-      vertical-align: 0;
-    }
-  }
 }
 
 .dropstart {
@@ -312,13 +297,6 @@
     left: auto;
     margin-top: 0;
     margin-right: var(--#{$prefix}dropdown-spacer);
-  }
-
-  .dropdown-toggle {
-    @include caret(start);
-    &::before {
-      vertical-align: 0;
-    }
   }
 }
 
@@ -425,9 +403,6 @@
 .btn-group {
   &.dropup {
     .dropdown-toggle {
-      &:after {
-        display: none;
-      }
       &[aria-expanded='true'] {
         .icon-expand {
           transform: scaleY(1);
@@ -440,9 +415,6 @@
   }
   &.dropend {
     .dropdown-toggle {
-      &:after {
-        display: none;
-      }
       &[aria-expanded='true'] {
         .icon-expand {
           transform: rotate(90deg);
@@ -455,9 +427,6 @@
   }
   &.dropstart {
     .dropdown-toggle {
-      &:before {
-        display: none;
-      }
       &[aria-expanded='true'] {
         .icon-expand {
           transform: rotate(-90deg);
@@ -490,15 +459,6 @@
 
 .btn-dropdown,
 .dropdown-toggle {
-  &:after {
-    content: '';
-    display: inline;
-    width: auto;
-    height: auto;
-    margin: 0;
-    border: none;
-    vertical-align: bottom;
-  }
   .icon-expand {
     transition: transform var(--#{$prefix}dropdown-animation-speed);
   }
@@ -508,14 +468,5 @@
   }
   &[aria-expanded='true'] .icon-expand {
     transform: scaleY(-1);
-  }
-}
-
-// Toggle with icon (.btn-icon is inline-flex): the empty caret pseudo-elements
-// would become flex items and add an extra gap after the icon
-.btn-icon.dropdown-toggle {
-  &::before,
-  &::after {
-    display: none;
   }
 }

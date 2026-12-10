@@ -349,7 +349,6 @@ $icon-secondary: $secondary;
 //
 // Quickly modify global styling by enabling or disabling optional features.
 
-$enable-caret: true;
 $enable-transitions: true !default;
 $enable-reduced-motion: true !default;
 $enable-smooth-scroll: true !default;
@@ -383,10 +382,6 @@ $box-shadow: 0 0.5rem 1rem rgba($black, 0.15);
 // scss-docs-end box-shadow-variables
 
 $component-active-bg: $primary;
-
-$caret-width: 0.3em;
-$caret-vertical-align: $caret-width * 0.85;
-$caret-spacing: $caret-width * 0.85;
 
 // Gradient
 //
