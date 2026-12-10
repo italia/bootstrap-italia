@@ -22,15 +22,6 @@
     --#{$prefix}#{$color}: #{$value};
   }
 
-  @each $color, $value in $theme-colors-rgb {
-    --#{$prefix}#{$color}-rgb: #{$value};
-  }
-
-  // --#{$prefix}white-rgb: #{to-rgb($white)};
-  // --#{$prefix}black-rgb: #{to-rgb($black)};
-  // --#{$prefix}body-color-rgb: #{to-rgb($body-color)};
-  // --#{$prefix}body-bg-rgb: #{to-rgb($body-bg)};
-
   // Fonts
 
   // Note: Use `inspect` for lists so that quoted items keep the quotes.
