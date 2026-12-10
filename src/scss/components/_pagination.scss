@@ -42,15 +42,19 @@
   flex-wrap: wrap;
   justify-content: center;
 
+  // Page changer: the link variant of the dropdown, without horizontal
+  // padding. The vertical padding keeps it as tall as the page links, so it
+  // stays aligned with them.
+  .dropdown .btn-dropdown {
+    padding-block: var(--#{$prefix}btn-padding-y);
+  }
+
   //Tablet vertical
   @include media-breakpoint-up(md) {
-    nav.pagination-wrapper {
-      justify-content: flex-start;
-      //page changer
-      .dropdown {
-        margin-left: var(--#{$prefix}spacing-l);
-      }
-    }
+    // Page changer on the same row as the page links: keep it off the last
+    // one, now that the trigger has no horizontal padding. A column gap, so a
+    // page changer that wraps to its own row stays centered.
+    column-gap: var(--#{$prefix}spacing-l);
   }
 
   &.pagination-total {

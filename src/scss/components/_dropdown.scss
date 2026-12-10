@@ -472,22 +472,35 @@
   }
 }
 
-// Dropdown button
+// Dropdown button: the link variant of the UI Kit Italia trigger, underlined
+// in every state and without padding, so its height is the text line.
 .btn-dropdown {
   --#{$prefix}dropdown-button-color: var(--#{$prefix}color-text-primary);
+  padding: 0;
   border-radius: 0;
   box-shadow: none;
   color: var(--#{$prefix}dropdown-button-color);
+  text-decoration: underline;
   @include media-breakpoint-up(lg) {
     font-size: var(--#{$prefix}label-font-size-l);
   }
   &:hover {
     --#{$prefix}dropdown-button-color: var(--#{$prefix}color-link-hover);
-    text-decoration: underline;
   }
   &:not(:disabled):active {
     box-shadow: none;
   }
+}
+
+// Side placements: the panel is aligned to the top of the trigger and its open
+// animation ends raised by --bsi-dropdown-vertical-shift. The link trigger is
+// only one line tall (24px with its icon), so the panel rises until the notch,
+// left at its usual place, points at the middle of the label.
+.dropend > .btn-dropdown ~ .dropdown-menu,
+.dropstart > .btn-dropdown ~ .dropdown-menu {
+  --#{$prefix}dropdown-vertical-shift: calc(
+    var(--#{$prefix}dropdown-border-width) + var(--#{$prefix}dropdown-notch-inset) + var(--#{$prefix}dropdown-notch-base-size) / 2 - 12px
+  );
 }
 
 .btn-dropdown,

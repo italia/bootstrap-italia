@@ -116,6 +116,7 @@
   .btn-dropdown {
     display: block;
     color: var(--#{$prefix}toolbar-link-color);
+    text-decoration: none; // Underlined on hover only, below
 
     .icon {
       fill: var(--#{$prefix}toolbar-icon-color);
