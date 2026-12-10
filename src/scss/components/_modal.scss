@@ -117,7 +117,7 @@
 // Modal background
 .modal-backdrop {
   --#{$prefix}backdrop-zindex: 1050;
-  --#{$prefix}backdrop-bg: var(--#{$prefix}black);
+  --#{$prefix}backdrop-bg: var(--#{$prefix}color-black);
   --#{$prefix}backdrop-opacity: 0.8;
 
   @include overlay-backdrop(var(--#{$prefix}backdrop-zindex), var(--#{$prefix}backdrop-bg), var(--#{$prefix}backdrop-opacity));
