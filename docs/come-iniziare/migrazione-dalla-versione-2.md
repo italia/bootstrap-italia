@@ -85,7 +85,7 @@ Alcuni esempi:
 
 - **Grigi**
   - Versione 2: `--bs-gray-100`…`--bs-gray-900` (nelle beta della versione 3 `--bsi-gray-100`…`--bsi-gray-900`)
-  - Versione 3: `--bsi-100`…`--bsi-900`, con gli stessi valori, oppure i token `--bsi-color-*`, vedi [Colori]({{ site.baseurl }}/docs/personalizzare-la-libreria/colori/).
+  - Versione 3: i token `--bsi-color-*`, ad esempio `--bsi-color-background-muted` (il grigio 100), `--bsi-color-background-subtle` (300) e `--bsi-color-text-base` (900), vedi [Colori]({{ site.baseurl }}/docs/personalizzare-la-libreria/colori/).
 
 Le CSS custom properties di ogni componente sono documentate nella tabella Properties delle relative schede di dettaglio. 
 
@@ -94,6 +94,24 @@ Le CSS custom properties di ogni componente sono documentate nella tabella Prope
 Le classi di utility legate alla palette dei colori della versione 2 sono state rimosse: `.primary-bg`, `.primary-color`, `.primary-border-color`, `.white-*`, le famiglie `analogue-*`, `complementary-*`, `neutral-*`, `lightgrey-*` e le varianti numerate (ad esempio `.primary-bg-a6`). Al loro posto si usano le classi `.text-*`, `.bg-*`, `.border-*` e le variabili CSS dei colori.
 
 [Vai alla tabella delle classi rimosse e dei sostituti]({{ site.baseurl }}/docs/personalizzare-la-libreria/colori/#classi-rimosse)
+
+Le classi `.text-*` e `.bg-*` leggono le variabili CSS semantiche `--bsi-color-*`: se sovrascrivi un token su `:root`, cambiano insieme ai componenti. Restano le classi che hanno un token, elencate in [Utility colori]({{ site.baseurl }}/docs/utilities/colori/); le altre sono state rimosse.
+
+| Versione 2 | Versione 3 |
+|---|---|
+| `.text-info`, `.bg-info` | Invariate, alias di `.text-secondary` e `.bg-secondary` (stesso colore) |
+| `.text-light` | `.text-white` |
+| `.bg-light` | Invariata nel nome, ora legge `--bsi-color-background-muted` (grigio chiaro) |
+| `.text-100`…`.text-900`, `.bg-100`…`.bg-900` | Rimosse. Usa i token, ad esempio `--bsi-color-background-muted`, `--bsi-color-background-subtle`, `--bsi-color-text-base` |
+| `.bg-body` | `.bg-white` |
+| `.text-black-50`, `.text-white-50` | Rimosse. Ad esempio `color: color-mix(in srgb, var(--bsi-color-black) 50%, transparent);` |
+| `.text-opacity-*`, `.bg-opacity-*` | Rimosse. Usa `color-mix()` con il token, ad esempio `background-color: color-mix(in srgb, var(--bsi-color-background-primary) 50%, transparent);` |
+| `.text-bg-*` | `.text-*` insieme a `.bg-*`, ad esempio `.text-white.bg-primary` |
+| `.list-group-item-primary` e le altre varianti di colore della list group | Rimosse, nessun sostituto diretto |
+| `.link-*`, `.point-aside-*`, `.rating-list-*` per i colori rimossi | Rimosse. Al posto di `.point-aside-info` usa `.point-aside-secondary` |
+| `--bs-primary`…`--bs-white`, `--bs-100`…`--bs-900` (nelle beta della versione 3 `--bsi-primary`…`--bsi-900`) | Rimosse. Usa i token `--bsi-color-text-*` e `--bsi-color-background-*`. Restano `--bsi-black` e `--bsi-white`, alias di `--bsi-color-black` e `--bsi-color-white` |
+| `--bs-primary-rgb` e le altre `--bs-*-rgb` (nelle beta della versione 3 `--bsi-*-rgb`) | Rimosse. Per un colore con trasparenza usa `color-mix()` con il token |
+{: .table .mb-4}
 
 ### Variabili Sass, mixin, funzioni e file rimossi
 

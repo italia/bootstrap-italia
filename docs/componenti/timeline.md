@@ -326,7 +326,7 @@ Questi elementi sono racchiusi in `.point-visual` con `aria-hidden="true"` perch
 
 ### Varianti colore
 
-Modificando la classe `.point-aside-{suffisso}` è possibile personalizzare il colore della sezione laterale utilizzando i colori del tema. Ad esempio: `.point-aside-primary`, `.point-aside-success`, `.point-aside-danger`.
+Modificando la classe `.point-aside-{suffisso}` è possibile personalizzare il colore della sezione laterale utilizzando i colori del tema. I suffissi sono quelli delle [utility di sfondo]({{ site.baseurl }}/docs/utilities/colori/#colore-di-sfondo): `primary`, `secondary`, `success`, `info`, `warning`, `danger`, `light`, `dark`, `black`, `white`. Ad esempio: `.point-aside-primary`, `.point-aside-success`, `.point-aside-danger`.
 
 {% comment %}Example name: Timeline point list, varianti colore{% endcomment %}
 {% capture example %}
@@ -362,7 +362,7 @@ Modificando la classe `.point-aside-{suffisso}` è possibile personalizzare il c
     </div>
   </li>
   <li class="timeline-point">
-    <div class="point-aside point-aside-info">
+    <div class="point-aside point-aside-secondary">
       <time datetime="2025-10-14">
         <span class="visually-hidden">14 ottobre 2025</span>
         <div class="point-visual" aria-hidden="true">
@@ -883,6 +883,10 @@ Per fissare verticalmente il punto dell'elenco all'inizio del contenuto usa la c
 {% include properties.md properties=site.data.cprops.it-timeline-wrapper selector=".it-timeline-wrapper" %}
 
 ## Breaking change
+
+{% capture callout %}
+Il colore della sezione laterale legge i token di sfondo `--bsi-color-background-*`, come le utility `.bg-*`. Le classi `.point-aside-100`…`.point-aside-900` sono state rimosse. `.point-aside-info` resta, alias di `.point-aside-secondary`.
+{% endcapture %}{% include callout-breaking.html content=callout version="3.0.0" type="danger" %}
 
 {% capture callout %}
 Implementato nell'esempio il nuovo componente card definito dalle classi `.it-card` e relativi modificatori.  

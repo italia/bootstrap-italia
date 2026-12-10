@@ -212,6 +212,8 @@ Questo approccio è valido per tutte le [variabili disponibili nella libreria]({
 
 Le variabili CSS di Bootstrap Italia coprono i colori usati dai componenti. Gli altri colori della palette del Design system .italia, ad esempio le scale `orange`, `emerald` o `teal`, si usano direttamente da [Design Tokens Italia](https://github.com/italia/design-tokens-italia), con il prefisso `--it-` (CSS) o `$it-` (Sass).
 
+Fanno eccezione il nero e il bianco, disponibili anche in Bootstrap Italia come `--bsi-color-black` e `--bsi-color-white`. Gli alias `--bsi-black` e `--bsi-white` hanno lo stesso valore.
+
 Il pacchetto `design-tokens-italia` è una dipendenza di Bootstrap Italia; se lo usi direttamente, aggiungilo anche alle dipendenze del tuo progetto, per controllarne la versione:
 
 ```bash
