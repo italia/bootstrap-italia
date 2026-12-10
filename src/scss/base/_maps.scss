@@ -7,41 +7,38 @@
 //
 // Placed here so that others can override the default Sass maps and see automatic updates to utilities and more.
 
-// scss-docs-start theme-colors-rgb
-$theme-colors-rgb: map-loop($theme-colors, to-rgb, '$value');
-// scss-docs-end theme-colors-rgb
-
 // Utilities maps
 //
-// Extends the default `$theme-colors` maps to help create our utilities.
-
-// Come v6, we'll de-dupe these variables. Until then, for backward compatibility, we keep them to reassign.
-// scss-docs-start utilities-colors
-$utilities-colors: $theme-colors-rgb;
-// scss-docs-end utilities-colors
+// Each color utility reads a semantic token of the root. Overriding a token on `:root`
+// changes the components and the utilities together. Only the keys with a token exist.
 
 // scss-docs-start utilities-text-colors
-$utilities-text: map.merge(
-  $utilities-colors,
-  (
-    'black': to-rgb($black),
-    'white': to-rgb($white),
-    'body': to-rgb($body-color),
-  )
+$utilities-text-colors: (
+  'primary': var(--#{$prefix}color-text-primary),
+  'secondary': var(--#{$prefix}color-text-secondary),
+  'success': var(--#{$prefix}color-text-success),
+  'info': var(--#{$prefix}color-text-secondary),
+  'warning': var(--#{$prefix}color-text-warning),
+  'danger': var(--#{$prefix}color-text-danger),
+  'dark': var(--#{$prefix}color-background-emphasis),
+  'black': var(--#{$prefix}black),
+  'white': var(--#{$prefix}color-text-inverse),
 );
-$utilities-text-colors: map-loop($utilities-text, rgba-css-var, '$key', 'text');
 // scss-docs-end utilities-text-colors
 
 // scss-docs-start utilities-bg-colors
-$utilities-bg: map.merge(
-  $utilities-colors,
-  (
-    'black': to-rgb($black),
-    'white': to-rgb($white),
-    'body': to-rgb($body-bg),
-  )
+$utilities-bg-colors: (
+  'primary': var(--#{$prefix}color-background-primary),
+  'secondary': var(--#{$prefix}color-background-secondary),
+  'success': var(--#{$prefix}color-background-success),
+  'info': var(--#{$prefix}color-background-secondary),
+  'warning': var(--#{$prefix}color-background-warning),
+  'danger': var(--#{$prefix}color-background-danger),
+  'light': var(--#{$prefix}color-background-muted),
+  'dark': var(--#{$prefix}color-background-emphasis),
+  'black': var(--#{$prefix}black),
+  'white': var(--#{$prefix}color-background-inverse),
 );
-$utilities-bg-colors: map-loop($utilities-bg, rgba-css-var, '$key', 'bg');
 // scss-docs-end utilities-bg-colors
 
 // scss-docs-start utilities-border-colors
