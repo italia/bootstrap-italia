@@ -23,15 +23,8 @@
 }
 
 // Root
-//
-// Ability to the value of the root font sizes, affecting the value of `rem`.
-// null by default, thus nothing is generated.
 
 :root {
-  @if $font-size-root != null {
-    font-size: var(--#{$prefix}root-font-size);
-  }
-
   @if $enable-smooth-scroll {
     @media (prefers-reduced-motion: no-preference) {
       scroll-behavior: smooth;

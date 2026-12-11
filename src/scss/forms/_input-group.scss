@@ -116,7 +116,7 @@
   }
 
   > :not(:first-child):not(.dropdown-menu)#{$validation-messages} {
-    margin-left: -$input-border-width;
+    margin-left: 0;
     border-top-left-radius: 0;
     border-bottom-left-radius: 0;
   }

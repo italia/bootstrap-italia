@@ -53,10 +53,11 @@
 .btn-group {
   border-radius: var(--#{$prefix}radius-smooth);
 
-  // Prevent double borders when buttons are next to each other
+  // Bootstrap overlaps adjacent borders with a negative margin; the
+  // buttons here have no border width, so the margin is just reset
   > :not(.btn-check:first-child) + .btn,
   > .btn-group:not(:first-child) {
-    margin-left: -$btn-border-width;
+    margin-left: 0;
   }
 
   > :not(.btn-check:first-child) + .btn[class*='btn-outline-'] {
@@ -139,7 +140,7 @@
 
   > .btn:not(:first-child),
   > .btn-group:not(:first-child) {
-    margin-top: -$btn-border-width;
+    margin-top: 0;
   }
 
   > :not(.btn-check:first-child) + .btn[class*='btn-outline-'] {
