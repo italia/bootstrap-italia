@@ -132,6 +132,10 @@ Alcune corrispondenze frequenti:
 | `$card-link-color` | `--bsi-card-link-color` |
 | `$color-text-primary-hover` | `--bsi-color-link-hover` |
 | `$font-sizes`, `$h1-font-size`…`$h6-font-size` | `--bsi-heading-1-font-size`…`--bsi-heading-6-font-size` |
+| `$white`, `$black` | `--bsi-color-white`, `--bsi-color-black` (per il testo su fondo scuro `--bsi-color-text-inverse`) |
+| `$text-muted` | `--bsi-color-text-muted` |
+| `$border-width` | `--bsi-border-width` |
+| `$small-font-size` | `--bsi-caption-font-size` (didascalie e testi di aiuto), `--bsi-label-font-size-s` (etichette piccole) |
 
 Le mappe `$theme-colors`, `$colors` e `$grays` non generano più classi (vedi [Classi di utility dei colori](#classi-di-utility-dei-colori)) e sono state rimosse insieme alle variabili che servivano solo a loro, come `$secondary`, `$info`, `$warning`, `$light`, `$dark`, `$indigo`, `$teal` e `$gray-100`…`$gray-700`. I colori si cambiano con le CSS custom properties, vedi [Colori]({{ site.baseurl }}/docs/personalizzare-la-libreria/colori/).
 

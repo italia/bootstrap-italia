@@ -87,7 +87,7 @@ $_grid-item-overlay: hsla(210, 54%, 20%, 0.85);
       bottom: 0;
       background: transparent;
       padding: var(--#{$prefix}spacing-xxs) calc(var(--#{$prefix}spacing-xxs) * 2);
-      color: $white;
+      color: var(--#{$prefix}color-text-inverse);
       text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
       .it-griditem-text {
         color: #fff;

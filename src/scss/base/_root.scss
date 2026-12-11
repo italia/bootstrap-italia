@@ -12,7 +12,7 @@
 
 :root {
   // Gradient of .bg-gradient
-  --#{$prefix}gradient: #{$gradient};
+  --#{$prefix}gradient: linear-gradient(180deg, color-mix(in srgb, var(--#{$prefix}color-white) 15%, transparent), transparent);
 
   // ----------------------------------------------------------- //
 

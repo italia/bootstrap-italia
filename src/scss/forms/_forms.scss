@@ -255,11 +255,11 @@ input::-webkit-datetime-edit {
 
   small.form-text {
     margin: 0;
-    font-size: $small-font-size;
+    font-size: var(--#{$prefix}caption-font-size);
   }
 
   input[type='time'] ~ label {
-    font-size: $small-font-size;
+    font-size: var(--#{$prefix}label-font-size-s);
   }
 }
 

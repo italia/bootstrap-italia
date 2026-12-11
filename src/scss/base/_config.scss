@@ -10,9 +10,6 @@ $prefix: bsi- !default;
 // COLORI BASE (valori letterali HSL/HSB)
 // ============================================================================
 
-$black: hsl(0, 0%, 0%);
-$white: hsl(0, 0%, 100%);
-
 // Grays
 $gray-600: hsl(0, 0%, 32%); // color-gray-32
 $gray-800: hsl(0, 0%, 15%); // color-gray-15
@@ -34,13 +31,6 @@ $red: hsl(350, 60%, 50%); // color-red-50
 $green: hsl(160, 100%, 25%); // color-emerald-25
 $gray-secondary: hsl(210, 17%, 44%); // color-slate-44
 $gray-disabled: hsl(210, 3%, 85%); // color-background-disabled
-
-// ============================================================================
-// DESIGN TOKENS VARIABLES (valori diretti)
-// ============================================================================
-
-// Text
-$color-text-muted: hsl(210, 17%, 44%); // color-slate-44
 
 // ============================================================================
 // COMPONENTI HSB ACCENT COLORS (numeri puri)
