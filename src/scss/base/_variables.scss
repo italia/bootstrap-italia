@@ -15,105 +15,14 @@ $primary: hsb($primary-h, $primary-s, $primary-b); // color-blue-40
 // ALTRI COLORI CHE USANO HSB
 // ============================================================================
 
-$indigo: hsb(243, 70, 100);
-$purple: hsb(243, 40, 100);
-$pink: hsb(350, 30, 100);
-$yellow: hsb(44, 55, 100);
-$cyan: hsb(178, 100, 100);
 $blue: hsb(210, 100, 90);
-$light: hsb(255, 5, 95);
 
 $red-accessible: $red;
-$orange-accessible: $orange;
 $green-accessible: $green;
-
-$gray-tertiary: hsb(205, 35, 54);
-$gray-quaternary: hsb(238, 1, 100);
-
-$secondary: $gray-secondary;
-
-// ============================================================================
-// GRAYS MAP - MOVE TO MAPS?
-// ============================================================================
-
-$grays: ();
-$grays: map.merge(
-  (
-    '100': $gray-100,
-    '200': $gray-200,
-    '300': $gray-300,
-    '400': $gray-400,
-    '500': $gray-500,
-    '600': $gray-600,
-    '700': $gray-700,
-    '800': $gray-800,
-    '900': $gray-900,
-  ),
-  $grays
-);
-
-// ============================================================================
-// COLORS MAP - MOVE TO MAPS?
-// ============================================================================
-
-$colors: ();
-$colors: map.merge(
-  (
-    'indigo': $indigo,
-    'purple': $purple,
-    'pink': $pink,
-    'red': $red,
-    'orange': $orange,
-    'yellow': $yellow,
-    'green': $green,
-    'teal': $teal,
-    'cyan': $cyan,
-    'white': $white,
-    'gray': $gray-600,
-    'gray-dark': $gray-800,
-    'blue': $blue,
-    'gray-secondary': $gray-secondary,
-    'gray-tertiary': $gray-tertiary,
-    'gray-quaternary': $gray-quaternary,
-  ),
-  $colors
-);
 
 // Info Colors
 $success: $green-accessible;
-$info: $secondary;
-$warning: $orange-accessible;
 $danger: $red-accessible;
-
-// ============================================================================
-// THEME COLORS MAP - MOVE TO MAPS?
-// ============================================================================
-
-$theme-colors: ();
-$theme-colors: map.merge(
-  (
-    'primary': $primary,
-    'secondary': $secondary,
-    'success': $success,
-    'info': $info,
-    'warning': $warning,
-    'danger': $danger,
-    'light': $light,
-    'dark': $dark,
-    'black': $black,
-    'white': $white,
-    '100': $gray-100,
-    '200': $gray-200,
-    '300': $gray-300,
-    '400': $gray-400,
-    '500': $gray-500,
-    '600': $gray-600,
-    '700': $gray-700,
-    '800': $gray-800,
-    '900': $gray-900,
-  ),
-  $theme-colors
-);
 
 // ============================================================================
 // PRIMARY COLOR VARIATIONS (tutte usano hsb)

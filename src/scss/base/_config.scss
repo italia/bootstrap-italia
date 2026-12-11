@@ -14,13 +14,7 @@ $black: hsl(0, 0%, 0%);
 $white: hsl(0, 0%, 100%);
 
 // Grays
-$gray-100: hsl(0, 0%, 96%); // color-gray-96
-$gray-200: hsl(0, 0%, 90%); // color-gray-90
-$gray-300: hsl(0, 0%, 83%); // color-gray-83
-$gray-400: hsl(0, 0%, 64%); // color-gray-64
-$gray-500: hsl(0, 0%, 45%); // color-gray-45
 $gray-600: hsl(0, 0%, 32%); // color-gray-32
-$gray-700: hsl(0, 0%, 25%); // color-gray-25
 $gray-800: hsl(0, 0%, 15%); // color-gray-15
 $gray-900: hsl(0, 0%, 10%); // color-gray-10
 
@@ -33,22 +27,11 @@ $primary-s: 100;
 $primary-b: 80;
 
 // ============================================================================
-// COLOR CONTRAST (per la funzione color-contrast)
-// ============================================================================
-
-$min-contrast-ratio: 4.5;
-$color-contrast-dark: $black;
-$color-contrast-light: $white;
-
-// ============================================================================
 // COLORI DIRETTI (che non usano funzioni HSB)
 // ============================================================================
 
 $red: hsl(350, 60%, 50%); // color-red-50
-$orange: hsl(36, 100%, 30%); // color-orange-30
 $green: hsl(160, 100%, 25%); // color-emerald-25
-$teal: hsl(178, 90%, 32%);
-$dark: hsl(210, 54%, 20%); // color-slate-20
 $gray-secondary: hsl(210, 17%, 44%); // color-slate-44
 $gray-disabled: hsl(210, 3%, 85%); // color-background-disabled
 
