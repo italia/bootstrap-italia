@@ -121,10 +121,6 @@ $border-widths: (
 
 $font-family-base: var(--#{$prefix}font-sans-serif);
 
-$font-size-base: 1rem; // Assumes the browser default, typically `16px`
-$font-size-sm: $font-size-base * 0.875;
-$font-size-lg: $font-size-base * 1.25;
-
 $font-weight-lighter: lighter;
 $font-weight-light: 300;
 $font-weight-normal: 400;
@@ -192,10 +188,6 @@ $input-btn-focus-color: rgba($component-active-bg, $input-btn-focus-color-opacit
 $input-btn-focus-blur: 0;
 $input-btn-focus-box-shadow: 0 0 $input-btn-focus-blur $input-btn-focus-width $input-btn-focus-color;
 
-$input-btn-font-size-sm: $font-size-sm;
-
-$input-btn-font-size-lg: $font-size-lg;
-
 $input-disabled-bg: $gray-disabled;
 
 // Buttons
@@ -205,10 +197,6 @@ $btn-focus-box-shadow: $input-btn-focus-box-shadow;
 
 // scss-docs-start form-input-variables
 $input-padding-x: $input-btn-padding-x;
-
-$input-font-size-sm: $input-btn-font-size-sm;
-
-$input-font-size-lg: $input-btn-font-size-lg;
 
 $input-disabled-border-color: null;
 
@@ -228,10 +216,6 @@ $form-select-indicator: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/20
 $form-select-focus-border-color: $input-focus-border-color;
 $form-select-focus-width: $input-focus-width;
 $form-select-focus-box-shadow: 0 0 0 $form-select-focus-width $input-btn-focus-color;
-
-$form-select-font-size-sm: $input-font-size-sm;
-
-$form-select-font-size-lg: $input-font-size-lg;
 
 // scss-docs-end form-select-variables
 
