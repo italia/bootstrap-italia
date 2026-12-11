@@ -441,9 +441,8 @@ a.btn-outline {
     --#{$prefix}btn-text-color: var(--#{$prefix}color-text-inverse);
 
     &:hover {
-      --#{$prefix}btn-boxshadow-color-darken: color-mix(in srgb, var(--#{$prefix}color-border-inverse) 80%, black);
-      --#{$prefix}btn-boxshadow-color-desaturated: color-mix(in srgb, var(--#{$prefix}btn-boxshadow-color-darken) 80%, gray);
-      --#{$prefix}btn-outline-border-color: var(--#{$prefix}btn-boxshadow-color-desaturated); //tutto questo equivale a fare color-hover(...)
+      // The border darkened by 20% with black, then mixed with 20% gray
+      --#{$prefix}btn-outline-border-color: color-mix(in srgb, color-mix(in srgb, var(--#{$prefix}color-border-inverse) 80%, black) 80%, gray);
     }
   }
 
@@ -452,9 +451,8 @@ a.btn-outline {
     --#{$prefix}btn-text-color: var(--#{$prefix}color-text-inverse);
     &:hover,
     &:active {
-      --#{$prefix}btn-boxshadow-color-darken: color-mix(in srgb, var(--#{$prefix}color-background-secondary) 80%, black);
-      --#{$prefix}btn-boxshadow-color-desaturated: color-mix(in srgb, var(--#{$prefix}btn-boxshadow-color-darken) 80%, gray);
-      --#{$prefix}btn-outline-border-color: var(--#{$prefix}btn-boxshadow-color-desaturated); //tutto questo equivale a fare color-hover(...)
+      // The border darkened by 20% with black, then mixed with 20% gray
+      --#{$prefix}btn-outline-border-color: color-mix(in srgb, color-mix(in srgb, var(--#{$prefix}color-background-secondary) 80%, black) 80%, gray);
     }
   }
 }
