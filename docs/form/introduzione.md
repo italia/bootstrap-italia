@@ -181,8 +181,8 @@ L'esempio seguente usa una delle [utilità di flexbox]({{ site.baseurl }}/docs/o
   </div>
   <div class="col-6 col-md-3 offset-md-6 offset-lg-0 col-lg-auto">
     <div class="form-check m-0">
-      <input class="form-check-input" type="checkbox" id="autoSizingCheck">
-      <label class="form-check-label" for="autoSizingCheck">
+      <input type="checkbox" id="autoSizingCheck">
+      <label for="autoSizingCheck">
         Ricordami
       </label>
     </div>
@@ -245,14 +245,14 @@ Aggiungi l'attributo `disabled` al `<fieldset>` per disabilitare tutti gli eleme
       <div class="row mb-4">
         <div class="col-12 col-md-6">
           <div class="form-check mb-3">
-            <input class="form-check-input" type="checkbox" id="disabledFieldsetCheck1">
-            <label class="form-check-label" for="disabledFieldsetCheck1">
+            <input type="checkbox" id="disabledFieldsetCheck1">
+            <label for="disabledFieldsetCheck1">
               Check disabilitato 1
             </label>
           </div>
           <div class="form-check">
-            <input class="form-check-input" type="checkbox" id="disabledFieldsetCheck2">
-            <label class="form-check-label" for="disabledFieldsetCheck2">
+            <input type="checkbox" id="disabledFieldsetCheck2">
+            <label for="disabledFieldsetCheck2">
               Check disabilitato 2
             </label>
           </div>
@@ -339,8 +339,8 @@ Di seguito un esempio di form validato con Just Validate.
   <div class="row align-items-center">
     <div class="col-md-9 col-lg-6">
       <div class="form-check mt-0">
-        <input class="form-check-input" type="checkbox" value="" id="invalidCheck" required>
-        <label class="form-check-label" for="invalidCheck">Accetto i termini e le condizioni.</label>
+        <input type="checkbox" value="" id="invalidCheck" required>
+        <label for="invalidCheck">Accetto i termini e le condizioni.</label>
       </div>
     </div>
     <div class="col-md-3 col-lg-6 mt-3 mt-md-0 d-flex justify-content-center justify-content-md-end justify-content-lg-start">

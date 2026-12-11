@@ -224,7 +224,7 @@ Per aggiungere una serie di card all'interno di una Section si consiglia di util
               <p class="it-card-text">Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.</p>
             </div>
             <!--finally the card footer metadata-->
-            <footer class="it-card-related it-card-footer">
+            <footer class="it-card-footer">
               <time class="it-card-date" datetime="{{ 'now' | date: "%Y" }}-04-22">22 aprile {{ 'now' | date: "%Y" }}</time>
             </footer>
           </article>
@@ -250,7 +250,7 @@ Per aggiungere una serie di card all'interno di una Section si consiglia di util
               <p class="it-card-text">Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.</p>
             </div>
             <!--finally the card footer metadata-->
-            <footer class="it-card-related it-card-footer">
+            <footer class="it-card-footer">
               <time class="it-card-date" datetime="{{ 'now' | date: "%Y" }}-04-22">22 aprile {{ 'now' | date: "%Y" }}</time>
             </footer>
           </article>
