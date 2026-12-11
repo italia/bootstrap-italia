@@ -206,12 +206,12 @@
   --#{$prefix}color-text-disabled: #{tokens.$it-color-text-disabled}; // Disabled text
   --#{$prefix}color-text-muted: #{tokens.$it-color-text-muted}; // Supporting text for very short content
   --#{$prefix}color-text-secondary: #{tokens.$it-color-text-secondary}; // Alternative body text, detail content, secondary button text
-  --#{$prefix}color-text-primary: #{tokens.$it-color-text-primary}; // Primary text, used for links
+  --#{$prefix}color-text-primary: var(--#{$prefix}theme-primary); // Primary text, used for links
   --#{$prefix}color-text-base: #{tokens.$it-color-text-base}; // Base body text
   --#{$prefix}color-code: #{tokens.$it-color-red-44};
-  --#{$prefix}color-link: #{tokens.$it-color-link-base}; // Base link color
-  --#{$prefix}color-link-hover: #{tokens.$it-color-link-hover}; // Link color in hover state
-  --#{$prefix}color-link-active: #{tokens.$it-color-link-active}; // Link color in active state
+  --#{$prefix}color-link: var(--#{$prefix}theme-primary); // Base link color
+  --#{$prefix}color-link-hover: var(--#{$prefix}theme-primary-subtle); // Link color in hover state
+  --#{$prefix}color-link-active: var(--#{$prefix}theme-primary-deep); // Link color in active state
   --#{$prefix}color-link-secondary: #{tokens.$it-color-link-secondary}; // Secondary link color, always requires underline
   --#{$prefix}color-link-secondary-hover: #{tokens.$it-color-link-secondary-hover}; // Secondary link color in hover state
   --#{$prefix}color-link-secondary-active: #{tokens.$it-color-link-secondary-active}; // Secondary link color in active and pressed state
@@ -236,9 +236,9 @@
   --#{$prefix}color-border-secondary-active: #{tokens.$it-color-border-secondary-active}; // Secondary border in active and pressed state
   --#{$prefix}color-border-secondary-hover: #{tokens.$it-color-border-secondary-hover}; // Secondary border in hover state
   --#{$prefix}color-border-secondary: #{tokens.$it-color-border-secondary}; // Secondary border, used for clickable interactive elements
-  --#{$prefix}color-border-primary-active: #{tokens.$it-color-border-primary-active}; // Primary border in active and pressed state
-  --#{$prefix}color-border-primary-hover: #{tokens.$it-color-border-primary-hover}; // Primary border in hover state
-  --#{$prefix}color-border-primary: #{tokens.$it-color-border-primary}; // Primary border, used for clickable interactive elements
+  --#{$prefix}color-border-primary-active: var(--#{$prefix}theme-primary-deep); // Primary border in active and pressed state
+  --#{$prefix}color-border-primary-hover: var(--#{$prefix}theme-primary-subtle); // Primary border in hover state
+  --#{$prefix}color-border-primary: var(--#{$prefix}theme-primary); // Primary border, used for clickable interactive elements
   --#{$prefix}color-outline-focus: var(--#{$prefix}focus-outer-color); // Focus state highlight color. Deprecated: use --#{$prefix}focus-outer-color
 
   // Focus ring: two concentric rings around the focused element.
@@ -248,13 +248,16 @@
   --#{$prefix}focus-outer-width: #{tokens.$it-focus-outer-width}; // Outer ring width
 
   // Background colors
-  --#{$prefix}color-background-primary: #{tokens.$it-color-background-primary}; // Primary background, used for interactive elements (buttons, links) and elements carrying the visual identity
-  --#{$prefix}color-background-primary-lighter: #{tokens.$it-color-background-primary-lighter}; // Low-contrast primary background, defines a section (or part of it) within the page
-  --#{$prefix}color-background-primary-light: #{tokens.$it-color-background-primary-light}; // Light-contrast background, alternative to the primary color for interactive elements
-  --#{$prefix}color-background-primary-deep: #{tokens.$it-color-background-primary-deep}; // Background used on page sections
-  --#{$prefix}color-background-primary-muted: #{tokens.$it-color-background-primary-muted}; // Background used on page sections
-  --#{$prefix}color-background-primary-active: #{tokens.$it-color-background-primary-active}; // Background for primary interactive components in active and pressed state
-  --#{$prefix}color-background-primary-hover: #{tokens.$it-color-background-primary-hover}; // Background for primary interactive components in hover state
+  // prettier-ignore
+  --#{$prefix}color-background-primary: var(--#{$prefix}theme-primary); // Primary background, used for interactive elements (buttons, links) and elements carrying the visual identity
+  // prettier-ignore
+  --#{$prefix}color-background-primary-lighter: var(--#{$prefix}theme-primary-lighter); // Low-contrast primary background, defines a section (or part of it) within the page
+  // prettier-ignore
+  --#{$prefix}color-background-primary-light: var(--#{$prefix}theme-primary-light); // Light-contrast background, alternative to the primary color for interactive elements
+  --#{$prefix}color-background-primary-deep: var(--#{$prefix}theme-primary-deep); // Background used on page sections
+  --#{$prefix}color-background-primary-muted: var(--#{$prefix}theme-primary-subtle); // Background used on page sections
+  --#{$prefix}color-background-primary-active: var(--#{$prefix}theme-primary-deep); // Background for primary interactive components in active and pressed state
+  --#{$prefix}color-background-primary-hover: var(--#{$prefix}theme-primary-subtle); // Background for primary interactive components in hover state
   --#{$prefix}color-background-danger-active: #{tokens.$it-color-background-danger-active}; // Danger/error background for interactive elements in active and pressed state
   --#{$prefix}color-background-danger-hover: #{tokens.$it-color-background-danger-hover}; // Danger/error background for interactive elements in hover state
   --#{$prefix}color-background-danger-light: #{tokens.$it-color-background-danger-light}; // Danger/error background for sections and components with medium/long content; text can use any variant except inverse
@@ -316,9 +319,9 @@
   --#{$prefix}icon-inverse: #{tokens.$it-icon-inverse}; // Inverse icon color
   --#{$prefix}icon-secondary-hover: #{tokens.$it-icon-secondary-hover}; // Supporting icon color, hover state
   --#{$prefix}icon-secondary: #{tokens.$it-icon-secondary}; // Supporting icon color
-  --#{$prefix}icon-primary-active: #{tokens.$it-icon-primary-active}; // Link icon color, active state
-  --#{$prefix}icon-primary-hover: #{tokens.$it-icon-primary-hover}; // Link icon color, hover state
-  --#{$prefix}icon-primary: #{tokens.$it-icon-primary}; // Link icon color
+  --#{$prefix}icon-primary-active: var(--#{$prefix}theme-primary-deep); // Link icon color, active state
+  --#{$prefix}icon-primary-hover: var(--#{$prefix}theme-primary-subtle); // Link icon color, hover state
+  --#{$prefix}icon-primary: var(--#{$prefix}theme-primary); // Link icon color
   --#{$prefix}icon-default: #{tokens.$it-icon-default}; // Base icon color
   --#{$prefix}icon-disabled: #{tokens.$it-icon-disabled}; // Disabled icon color
   --#{$prefix}icon-spacing: #{tokens.$it-spacing-xs};
