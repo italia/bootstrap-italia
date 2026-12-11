@@ -35,9 +35,6 @@ $green: hsl(160, 100%, 25%); // color-emerald-25
 $gray-secondary: hsl(210, 17%, 44%); // color-slate-44
 $gray-disabled: hsl(210, 3%, 85%); // color-background-disabled
 
-// Light Greys A
-$lightgrey-a1: hsl(210, 3%, 85%); // progress-background-default
-
 // ============================================================================
 // DESIGN TOKENS VARIABLES (valori diretti)
 // ============================================================================
@@ -53,10 +50,6 @@ $color-text-muted: hsl(210, 17%, 44%); // color-slate-44
 $neutral-1-h: 210;
 $neutral-1-s: 70;
 $neutral-1-b: 30;
-
-$neutral-2-h: 210;
-$neutral-2-s: 5;
-$neutral-2-b: 95;
 
 // Characters which are escaped by the escape-svg function
 $escaped-characters: (('<', '%3c'), ('>', '%3e'), ('#', '%23'), ('(', '%28'), (')', '%29'));

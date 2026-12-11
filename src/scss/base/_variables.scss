@@ -25,13 +25,6 @@ $success: $green-accessible;
 $danger: $red-accessible;
 
 // ============================================================================
-// PRIMARY COLOR VARIATIONS (tutte usano hsb)
-// ============================================================================
-
-//-------------------------Tinta e ombre---------------------------------
-$primary-a5: hsb($primary-h, $primary-s - 15, 84);
-
-// ============================================================================
 // NEUTRAL COLOR VARIATIONS
 // ============================================================================
 
@@ -39,8 +32,6 @@ $neutral-1-a8: hsb($neutral-1-h, $neutral-1-s - 30, $neutral-1-b + 14);
 $neutral-1-a3: hsb($neutral-1-h, $neutral-1-s - 68, $neutral-1-b + 49);
 $neutral-1-a2: hsb($neutral-1-h, $neutral-1-s - 71, $neutral-1-b + 56);
 $neutral-1-a1: hsb($neutral-1-h, $neutral-1-s - 73, $neutral-1-b + 63);
-
-$neutral-2-a1: hsb($neutral-2-h, $neutral-2-s, $neutral-2-b);
 
 // Other vars ===============================================================
 
@@ -188,8 +179,6 @@ $input-btn-focus-color: rgba($component-active-bg, $input-btn-focus-color-opacit
 $input-btn-focus-blur: 0;
 $input-btn-focus-box-shadow: 0 0 $input-btn-focus-blur $input-btn-focus-width $input-btn-focus-color;
 
-$input-disabled-bg: $gray-disabled;
-
 // Buttons
 $btn-focus-box-shadow: $input-btn-focus-box-shadow;
 
@@ -205,19 +194,6 @@ $input-focus-width: $input-btn-focus-width;
 $input-focus-border-color: $gray-secondary;
 
 // scss-docs-end form-input-variables
-
-// scss-docs-start form-select-variables
-$form-select-padding-x: $input-padding-x;
-$form-select-disabled-color: null;
-$form-select-disabled-border-color: $input-disabled-border-color;
-$form-select-indicator-color: $gray-600;
-$form-select-indicator: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path fill='none' stroke='#{$form-select-indicator-color}' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/></svg>");
-
-$form-select-focus-border-color: $input-focus-border-color;
-$form-select-focus-width: $input-focus-width;
-$form-select-focus-box-shadow: 0 0 0 $form-select-focus-width $input-btn-focus-color;
-
-// scss-docs-end form-select-variables
 
 // Form validation
 
@@ -262,7 +238,6 @@ $progress-height: 16px;
 
 // z-index
 // scss-docs-start zindex-stack
-$zindex-cookiebar: 1100;
 $zindex-sticky: 1020;
 $zindex-fixed: 1030;
 // scss-docs-end zindex-stack
@@ -273,39 +248,13 @@ $link-color: $primary;
 $stretched-link-pseudo-element: after;
 $stretched-link-z-index: 1;
 
-// Figures
-
-// scss-docs-start figure-variables
-$figure-caption-font-size: $small-font-size;
-// scss-docs-end figure-variables
-
 // Breadcrumbs
 $breadcrumb-divider: '/';
 $breadcrumb-divider-flipped: $breadcrumb-divider;
 
-// scss-docs-start accordion-variables
-$accordion-color: $body-color; // Sass variable because of $accordion-button-icon
-
-$accordion-button-color: $accordion-color;
-$accordion-button-active-color: shade-color($primary, 10%);
-
-$accordion-button-focus-border-color: $input-focus-border-color;
-$accordion-button-focus-box-shadow: $btn-focus-box-shadow;
-
-$accordion-icon-color: $accordion-button-color;
-$accordion-icon-active-color: $accordion-button-active-color;
-
-$accordion-button-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='#{$accordion-icon-color}'><path fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/></svg>");
-$accordion-button-active-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='#{$accordion-icon-active-color}'><path fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/></svg>");
-// scss-docs-end accordion-variables
-
-//cards
-$card-shadow: 0 2px 20px 0 rgba(0, 0, 0, 0.1);
 // transfer
 $transfer-border: 1px solid $neutral-1-a3;
-$transfer-descr-color: $neutral-1-a8;
 $transfer-header-line-color: $neutral-1-a3;
-$transfer-height: 240px;
 
 // Grid breakpoints
 // Define the minimum dimensions at which your layout will change,
