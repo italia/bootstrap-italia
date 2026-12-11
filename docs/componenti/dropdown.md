@@ -23,6 +23,10 @@ I dropdown del framework Bootstrap sono progettati per essere invece generici e 
 
 Negli esempi il contenitore `.dropdown-menu` ha `role="group"` e `aria-labelledby` riferito all'`id` del pulsante di apertura: così, entrando nella lista, i lettori di schermo annunciano il nome del dropdown. Per lo standard WAI-ARIA `aria-labelledby` non è valido su un elemento senza ruolo, per questo va usato insieme a `role="group"`.
 
+Il pulsante di apertura degli esempi non ha `aria-haspopup`. L'attributo annuncia ai lettori di schermo un menu applicativo e va usato solo quando il contenitore ha `role="menu"` e le voci hanno `role="menuitem"`. Su una lista di link è fuorviante: con `aria-haspopup` VoiceOver non annuncia più se il dropdown è aperto o chiuso, e JAWS si aspetta la navigazione di un menu applicativo, che la lista di link non offre.
+
+Nei dropdown più semplici `role="group"` e `aria-labelledby` sul contenitore `.dropdown-menu` si possono omettere: vale solo per un pulsante che apre una sola lista breve di link (3–4 voci) all'interno di un elemento `<nav>`. Qui il confine del menu è già dato dalla lista e il nome del gruppo ripeterebbe quello del pulsante. Serve il `<nav>` perché Safari non legge come lista una `<ul>` con `list-style: none` che non sta in un `<nav>`. In tutti gli altri casi (più liste, titoli o testo nel menu, più di 3–4 link, dropdown fuori da un `<nav>`) usa `role="group"` con `aria-labelledby`, come negli esempi.
+
 Tuttavia, Bootstrap comprende di base il supporto per la maggior parte delle interazioni standard del menu della tastiera, come la possibilità di spostarsi tra i singoli elementi `.list-item` usando i tasti freccia, e chiude il menu con il tasto ESC.
 
 Si ricorda che link di navigazione semanticamente sono tag `<a>`, mentre link che attivano azioni in pagina sono tag `<button>`, seppur questi ultimi è possibile implementarli in casi molto particolari come tag `<a>` con proprietà `role="button"`.
@@ -40,7 +44,7 @@ Il design di default dei dropdown richiede l'applicazione della classe `.btn-dro
 {% capture example %}
 
 <div class="dropdown text-center">
-  <button class="btn btn-dropdown btn-icon dropdown-toggle" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+  <button class="btn btn-dropdown btn-icon dropdown-toggle" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown" aria-expanded="false">
     Apri dropdown
     <svg class="icon-expand icon icon-sm icon-primary"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-expand"></use></svg>
   </button>
@@ -64,7 +68,7 @@ Ovviamente sono disponibili [tutte le varianti]({{ site.baseurl }}/docs/componen
 {% capture example %}
 
 <div class="btn-group">
-  <button type="button" class="btn btn-primary btn-icon dropdown-toggle" id="dropdownMenuPrimary" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+  <button type="button" class="btn btn-primary btn-icon dropdown-toggle" id="dropdownMenuPrimary" data-bs-toggle="dropdown" aria-expanded="false">
     Apri dropdown
     <svg class="icon-expand icon icon-sm icon-inverse"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-expand"></use></svg>
   </button>
@@ -79,7 +83,7 @@ Ovviamente sono disponibili [tutte le varianti]({{ site.baseurl }}/docs/componen
   </div>
 </div>
 <div class="btn-group">
-  <button type="button" class="btn btn-secondary btn-icon dropdown-toggle" id="dropdownMenuSecondary" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+  <button type="button" class="btn btn-secondary btn-icon dropdown-toggle" id="dropdownMenuSecondary" data-bs-toggle="dropdown" aria-expanded="false">
     Apri dropdown
     <svg class="icon-expand icon icon-sm icon-inverse"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-expand"></use></svg>
   </button>
@@ -94,7 +98,7 @@ Ovviamente sono disponibili [tutte le varianti]({{ site.baseurl }}/docs/componen
   </div>
 </div>
 <div class="btn-group">
-  <button type="button" class="btn btn-danger btn-icon dropdown-toggle" id="dropdownMenuDanger" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+  <button type="button" class="btn btn-danger btn-icon dropdown-toggle" id="dropdownMenuDanger" data-bs-toggle="dropdown" aria-expanded="false">
     Apri dropdown
     <svg class="icon-expand icon icon-sm icon-inverse"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-expand"></use></svg>
   </button>
@@ -118,7 +122,7 @@ Lo stesso vale per gli elementi `<a>`:
 {% capture example %}
 
 <div class="dropdown text-center">
-  <a class="btn btn-dropdown btn-icon dropdown-toggle" href="#" role="button" id="dropdownMenuLink" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+  <a class="btn btn-dropdown btn-icon dropdown-toggle" href="#" role="button" id="dropdownMenuLink" data-bs-toggle="dropdown" aria-expanded="false">
     Apri dropdown
     <svg class="icon-expand icon icon-sm icon-primary"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-expand"></use></svg>
   </a>
@@ -142,7 +146,7 @@ Per aprire le voci di menu verso l'alto aggiungere la classe `.dropup` all'eleme
 {% capture example %}
 
 <div class="dropdown dropup text-center">
-  <a class="btn btn-dropdown btn-icon dropdown-toggle" href="#" role="button" id="dropdownMenuDropup" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+  <a class="btn btn-dropdown btn-icon dropdown-toggle" href="#" role="button" id="dropdownMenuDropup" data-bs-toggle="dropdown" aria-expanded="false">
     Apri dropup
     <svg class="icon-expand icon icon-sm icon-primary"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-expand"></use></svg>
   </a>
@@ -166,7 +170,7 @@ Per aprire le voci di menu verso destra aggiungere la classe `.dropend` all'elem
 {% capture example %}
 
 <div class="dropdown dropend text-center">
-  <a class="btn btn-dropdown btn-icon dropdown-toggle" href="#" role="button" id="dropdownMenuDropright" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+  <a class="btn btn-dropdown btn-icon dropdown-toggle" href="#" role="button" id="dropdownMenuDropright" data-bs-toggle="dropdown" aria-expanded="false">
     Apri dropend
     <svg class="icon-expand icon icon-sm icon-primary"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-expand"></use></svg>
   </a>
@@ -190,7 +194,7 @@ Per aprire le voci di menu verso sinistra aggiungere la classe `.dropstart` all'
 {% capture example %}
 
 <div class="dropdown dropstart text-center">
-  <a class="btn btn-dropdown btn-icon dropdown-toggle" href="#" role="button" id="dropdownMenuDropleft" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+  <a class="btn btn-dropdown btn-icon dropdown-toggle" href="#" role="button" id="dropdownMenuDropleft" data-bs-toggle="dropdown" aria-expanded="false">
     <svg class="icon-expand icon icon-sm icon-primary"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-expand"></use></svg>
     Apri dropstart
   </a>
@@ -571,4 +575,5 @@ Le opzioni possono essere passate tramite gli attributi data o tramite JavaScrip
 - Corretto markup dell'intestazione nel Menu con intestazioni e separatori, `<div>` diventa `<h4>`. Sarà da far attenzione alla corretta gerarchia in pagina di questa intestazione scegliendone il livello a seconda del contesto. 
 - Aggiunta la classe `.btn-icon` al pulsante di apertura con icona (`.dropdown-toggle`), per allineare icona e testo e avere la stessa altezza degli altri pulsanti con icona.
 - Aggiunto `role="group"` al contenitore `.dropdown-menu` degli esempi, insieme ad `aria-labelledby` riferito al pulsante di apertura. Nelle varianti di colore sono stati aggiunti anche l'`id` al pulsante e `aria-labelledby` al menu.
+- Tolto `aria-haspopup="true"` dai pulsanti di apertura degli esempi: il menu è una lista di link, non un `role="menu"`. L'attributo va usato solo con `role="menu"` e voci `role="menuitem"`, come spiegato nel paragrafo sull'accessibilità.
 {% endcapture %}{% include callout-breaking.html content=callout version="3.0.0" type="danger" %}
