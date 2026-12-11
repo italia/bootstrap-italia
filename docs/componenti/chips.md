@@ -244,7 +244,7 @@ I gruppi di chip vengono visualizzati in linea.
     </div>
     <span class="chip-label">Etichetta</span>
     <button data-bs-dismiss='chip'>
-      <svg class="icon icon-md"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-close"></use></svg>
+      <svg class="icon icon-sm"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-close"></use></svg>
       <span class="visually-hidden">Elimina etichetta</span>
     </button>
   </div>

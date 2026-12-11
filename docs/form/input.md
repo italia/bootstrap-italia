@@ -261,7 +261,7 @@ Nel caso del campo di tipo password, è molto importante configurare correttamen
         <div class="col-3 border-start border-end border-white"></div>
         <div class="col-3 border-start border-end border-white"></div>
       </div>
-      <div class="progress-bar bg-muted" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+      <div class="progress-bar" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
     </div>
   </div>
 </div>
@@ -291,7 +291,7 @@ Nel caso del campo di tipo password, è molto importante configurare correttamen
         <div class="col-3 border-start border-end border-white"></div>
         <div class="col-3 border-start border-end border-white"></div>
       </div>
-      <div class="progress-bar bg-muted" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+      <div class="progress-bar" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
     </div>
   </div>
 </div>
@@ -463,7 +463,7 @@ Per modificare invece la dimensione dell'icona, è possibile utilizzare le class
 <div class="form-group">
   <label for="input-group-4">Campo dimensione grande</label>
   <div class="input-group">
-      <span class="input-group-text"><svg class="icon icon-md" aria-hidden="true"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-pencil"></use></svg></span>
+      <span class="input-group-text"><svg class="icon" aria-hidden="true"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-pencil"></use></svg></span>
       <input type="text" class="form-control form-control-lg" id="input-group-4" name="input-group-4" placeholder="Testo segnaposto">
       <div class="input-group-append">
         <button class="btn btn-primary" type="button" id="button-1" for="input-group-4">Invio</button>
