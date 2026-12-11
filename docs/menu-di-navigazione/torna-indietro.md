@@ -29,7 +29,7 @@ Nel caso dell'utilizzo di un pulsante l'accorgimento sopraindicato non è necess
 
 ### Pulsanti con sola icona
 
-È possibile creare pulsanti senza testo dotati di sola icona avendo cura di includere il testo alternativo per gli screen reader in un tag `<span>` con classe `.visually-hidden`.
+È possibile creare pulsanti senza testo dotati di sola icona avendo cura di includere il testo alternativo per i lettori di schermo in un tag `<span>` con classe `.visually-hidden`.
 
 {% comment %}Example name: Pulsanti, solo icona{% endcomment %}
 {% capture example %}

@@ -316,7 +316,7 @@ Questi elementi sono racchiusi in `.point-visual` con `aria-hidden="true"` perch
 {% capture callout %}
 #### Accessibilità point list
 
-- Il wrapper `.point-visual` ha `aria-hidden="true"` per nascondere la presentazione visiva agli screen reader
+- Il wrapper `.point-visual` ha `aria-hidden="true"` per nascondere la presentazione visiva ai lettori di schermo
 - Implementa descrizioni dedicate ai lettori di schermo e machine readable con: 
   - **Per punti data**: usa l'elemento semantico `<time>` con l'attributo `datetime` in formato ISO (es. `2025-10-14`).
   - **Per punti non temporali:** usa un `<div>` contenitore generico e usa `<span class="visually-hidden">` per descrivere il contenuto in linguaggio naturale seguendo l'ordine visivo (top → bottom, es. "Categoria AB, passo 1 di 3").

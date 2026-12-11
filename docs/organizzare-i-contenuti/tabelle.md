@@ -881,7 +881,7 @@ Come per le tabelle utilizza le classi varianti come `.table-light` o `.table-da
 
 ### Caption
 
-Un `<caption>` funziona come un'intestazione per una tabella. Aiuta gli utenti con screen reader a trovare una tabella e capire di cosa si tratta e decidere se vogliono leggerla.
+Un `<caption>` funziona come un'intestazione per una tabella. Aiuta gli utenti di lettori di schermo a trovare una tabella e capire di cosa si tratta e decidere se vogliono leggerla.
 
 {% comment %}Example name: Con didascalia al piede{% endcomment %}
 {% capture example %}

@@ -39,9 +39,9 @@ Per ragioni di accessibilità è importante indicare all'interno dell'avatar il 
 
 Nel caso di avatar con immagine è utilizzare l'attributo `alt=""` della stessa inserendo in esso il nome dell'utente.
 
-Per avatar com testo e immagine nascondere l'immagine agli screen reader con l'attributo `aria-hidden="true"` e utilizzare un attributo alt vuoto: `alt=""`.
+Per avatar com testo e immagine nascondere l'immagine ai lettori di schermo con l'attributo `aria-hidden="true"` e utilizzare un attributo alt vuoto: `alt=""`.
 
-Un avatar con testo conterrà uno `<span>` per soli screen reader con il nome dell'utente indicato per esteso: `<span class="visually-hidden">Nome Utente</span>`.
+Un avatar con testo conterrà uno `<span>` per i soli lettori di schermo con il nome dell'utente indicato per esteso: `<span class="visually-hidden">Nome Utente</span>`.
 
 Per gli avatar con icona inserire un testo alternativo: `<span class="visually-hidden">Testo icona</span>`
 {% endcapture %}{% include callout.html content=callout type="accessibility" %}
@@ -499,7 +499,7 @@ Inserendo un `<div>` con classe `.avatar-presence` all'interno dell'Avatar si ot
 - lo stato **non disponibile** si ottiene aggiungendo la classe `.busy`
 - lo stato **invisibile** si ottiene aggiungendo la classe `.hidden`
 
-Inserire un `<span>` riservato agli screen reader con indicazione della presenza dell'utente: `<span class="visually-hidden">Presenza: (stato presenza)</span>`.
+Inserire un `<span>` riservato ai lettori di schermo con indicazione della presenza dell'utente: `<span class="visually-hidden">Presenza: (stato presenza)</span>`.
 
 {% comment %}Example name: Con comportamento, presenza utente{% endcomment %}
 {% capture example %}
@@ -584,7 +584,7 @@ Inserendo un `<div>` con classe `.avatar-status` all'interno dell'Avatar si otte
 
 #### Accessibilità dello stato
 
-Inserire un `<span>` riservato agli screen reader con indicazione dello stato dell'utenza: `<span class="visually-hidden">Stato: (stato utenza)</span>`
+Inserire un `<span>` riservato ai lettori di schermo con indicazione dello stato dell'utenza: `<span class="visually-hidden">Stato: (stato utenza)</span>`
 {% endcapture %}{% include callout.html content=callout type="accessibility" %}
 
 {% comment %}Example name: Con comportamento, status utente{% endcomment %}

@@ -16,7 +16,7 @@ Il contenitore è un elemento `<nav>` con classe `.breadcrumb-container`, che ra
 
 #### Accessibilità
 
-Dato che le breadcrumb sono uno strumento di navigazione del sito, è buona idea aggiungere un'etichetta significativa come `aria-label="Percorso di navigazione"` per descrivere il tipo di navigazione fornito nell'elemento `<nav>`, nonché applicare `aria-current="page"` all'ultimo elemento del set per indicare che rappresenta la pagina corrente. Per ottimizzare l'esperienza con gli screen reader, è consigliabile applicare `aria-hidden="true"` ai separatori delle breadcrumb, in quanto sono elementi visivi che non aggiungono informazioni utili alla navigazione.
+Dato che le breadcrumb sono uno strumento di navigazione del sito, è buona idea aggiungere un'etichetta significativa come `aria-label="Percorso di navigazione"` per descrivere il tipo di navigazione fornito nell'elemento `<nav>`, nonché applicare `aria-current="page"` all'ultimo elemento del set per indicare che rappresenta la pagina corrente. Per ottimizzare l'esperienza con i lettori di schermo, è consigliabile applicare `aria-hidden="true"` ai separatori delle breadcrumb, in quanto sono elementi visivi che non aggiungono informazioni utili alla navigazione.
 
 Per maggiori informazioni, guarda le [linee guida WAI-ARIA per la creazione di breadcrumb](https://www.w3.org/TR/wai-aria-practices/#breadcrumb).
 

@@ -500,7 +500,7 @@ Per modificare invece la dimensione dell'icona, è possibile utilizzare le class
 
 Per ottenere un input con un risultato ricerca o un autocomplete statico è necessario aggiungere all'input la classe `.autocomplete` e l'attributo `data-bs-autocomplete` contenente un JSON da filtrare.
 
-L'icona della lente è contenuta in uno `<span>` con classe `.autocomplete-icon`, nascosta agli screen reader dall'attributo `aria-hidden="true"`.
+L'icona della lente è contenuta in uno `<span>` con classe `.autocomplete-icon`, nascosta ai lettori di schermo dall'attributo `aria-hidden="true"`.
 
 {% capture callout %}
 

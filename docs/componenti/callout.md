@@ -12,12 +12,12 @@ I callout posso essere utilizzati per evidenziare alcune parti del testo che ric
 
 Il callout basico è costituito da un contenitore `<div>` con classe `.callout`, un contenitore `<div>` con classe `.callout-inner` contenente a sua volta un titolo contenuto in un `<div>` con classe `.callout-title`. A seguire il testo del contenuto principale del callout incluso in uno o più tag `<p>`.
 
-Al titolo può essere aggiunta un'icona a scelta fra quelle disponibili, avendo cura di nasconderla agli screen reader con la proprietà `aria-hidden="true"`.
+Al titolo può essere aggiunta un'icona a scelta fra quelle disponibili, avendo cura di nasconderla ai lettori di schermo con la proprietà `aria-hidden="true"`.
 {% capture callout %}
 
 #### Accessibilità
 
-Nel caso l'icona comunicasse visivamente contenuti non disponibili nel testo (ad esempio un allarme o una conferma) questa andrà affiancata da un testo riservato agli screen reader: `<span class="visually-hidden">Testo alternativo</span>`
+Nel caso l'icona comunicasse visivamente contenuti non disponibili nel testo (ad esempio un allarme o una conferma) questa andrà affiancata da un testo riservato ai lettori di schermo: `<span class="visually-hidden">Testo alternativo</span>`
 {% endcapture %}{% include callout.html content=callout type="accessibility" %}
 
 ### Callout Base

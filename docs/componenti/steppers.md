@@ -176,7 +176,7 @@ Nel caso in cui l'icona è semanticamente rilevante e non spiegata dal testo che
 
 ### Testo e numeri
 
-Le label presenti negli steps dell'header possono essere anticipate dal numero ordinale relativo allo stesso. Come mostrato nell'esempio, nel caso di uno step completato al posto del numero deve essere inclusa un'icona di conferma con un testo riservato agli screen reader.
+Le label presenti negli steps dell'header possono essere anticipate dal numero ordinale relativo allo stesso. Come mostrato nell'esempio, nel caso di uno step completato al posto del numero deve essere inclusa un'icona di conferma con un testo riservato ai lettori di schermo.
 
 {% comment %}Example name: Intestazione ordinata{% endcomment %}
 {% capture example %}
@@ -200,7 +200,7 @@ Il passaggio da uno step all'altro attraverso i pulsanti contenuti in `.steppers
 
 {% capture callout %}
 #### Accessibilità
-Nel caso si stia sviluppando una _Single page application_ oppure una sequenza di step in AJAX il contenitore `.steppers-content` dovrebbe avere un attributo ARIA `aria-live="polite"` per avvisare gli utilizzatori di screen reader dall'avvenuto cambiamento del contenuto.
+Nel caso si stia sviluppando una _Single page application_ oppure una sequenza di step in AJAX il contenitore `.steppers-content` dovrebbe avere un attributo ARIA `aria-live="polite"` per avvisare gli utenti di lettori di schermo dall'avvenuto cambiamento del contenuto.
 {% endcapture %}{% include callout.html content=callout type="accessibility" %}
 
 ### Indicatori di progresso
@@ -243,7 +243,7 @@ I pallini sono elementi `<li>` contenuti in una lista `.steppers-dots` situato f
 
 #### Accessibilità liste
 
-Per ragioni di accessibilità, i `<li>` devono contenere uno `<span>` con classe `.visually-hidden `riservato agli screen reader con un testo indicante il numero di step e lo stato.
+Per ragioni di accessibilità, i `<li>` devono contenere uno `<span>` con classe `.visually-hidden `riservato ai lettori di schermo con un testo indicante il numero di step e lo stato.
 
 {% endcapture %}{% include callout.html content=callout type="accessibility" %}
 

@@ -51,7 +51,7 @@ Utilizzare la classe `.disabled` sul link dei tab da disabilitare, aggiungendo l
 
 ### Tab con icona
 
-Le label dei tab possono essere sostituite da icone con classi che ne indicano il tipo, avendo cura di includere all'interno del link un elemento `<span>` con classe `.visually-hidden` contenente la descrizione dedicata agli screen reader. La classe `.visually-hidden` impedisce la visualizzazione del testo sui browser visuali.
+Le label dei tab possono essere sostituite da icone con classi che ne indicano il tipo, avendo cura di includere all'interno del link un elemento `<span>` con classe `.visually-hidden` contenente la descrizione dedicata ai lettori di schermo. La classe `.visually-hidden` impedisce la visualizzazione del testo sui browser visuali.
 
 {% comment %}Example name: Orizzontali a tutta larghezza, con icona{% endcomment %}
 {% capture example %}
@@ -534,7 +534,7 @@ Aggiungendo la classe `.nav-tabs-vertical-background` al `<div>` contenitore dei
 
 ### Tab con icona
 
-Le label dei Tab possono essere sostituite da icone, avendo cura di includere all'interno del link un elemento `<span>` contenente la descrizione per non gli screen reader del tab con classe `.visually-hidden` per nascondere la descrizione agli altri browser. Al tag `<a>` contenente l'icona va aggiunta la classe `.justify-content-end` per allineare l'icona a destra.
+Le label dei Tab possono essere sostituite da icone, avendo cura di includere all'interno del link un elemento `<span>` con classe `.visually-hidden` contenente la descrizione del tab per i lettori di schermo, che resta nascosta a schermo. Al tag `<a>` contenente l'icona va aggiunta la classe `.justify-content-end` per allineare l'icona a destra.
 
 {% comment %}Example name: Con controllo pannelli, verticale, icona{% endcomment %}
 {% capture example %}
