@@ -230,7 +230,7 @@ Aggiungere la classe `.active` ai link del dropdown che si vogliono mostrare com
 
 #### Menu voci disabilitate
 
-Aggiungere la classe `.disabled` ai link del dropdown che si vogliono mostrare come **disabilitati**. Includere anche la proprietà `aria-disabled="true"` per comunicare lo stato disabilitato agli utenti dotati di screen reader.
+Aggiungere la classe `.disabled` ai link del dropdown che si vogliono mostrare come **disabilitati**. Includere anche la proprietà `aria-disabled="true"` per comunicare lo stato disabilitato agli utenti di lettori di schermo.
 
 {% comment %}Example name: Menu voci disabilitate{% endcomment %}
 {% capture example %}

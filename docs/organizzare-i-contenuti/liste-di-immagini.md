@@ -253,7 +253,7 @@ Per utilizzare l'immagine orizzontale, occorre aggiungere la classe `.it-grid-it
 
 {% comment %}Example name: Griglia proporzionale{% endcomment %}
 {% capture example %}
-<div class="it-grid-list-wrapper it-quilted-grid">
+<div class="it-grid-list-wrapper">
   <div class="grid-row">
     <div class="col-12 col-md-6">
       <div class="it-grid-item-wrapper it-grid-item-overlay">

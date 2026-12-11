@@ -33,13 +33,13 @@ Notifiche <span class="badge badge-sm badge-inverse">4</span>
 
 #### Accessibilità
 
-A seconda di come i badge vengono utilizzati, questi potrebbero confondere gli utenti che usano lo screen reader e tecnologie assistive simili. Mentre lo stile dei badge fornisce un indizio visivo sul loro scopo, a questi utenti saranno semplicemente presentati come semplice contenuto. A seconda della situazione specifica, questi badge possono sembrare parole o numeri aggiuntivi casuali alla fine di una frase, un collegamento o un pulsante.
+A seconda di come i badge vengono utilizzati, questi potrebbero confondere gli utenti che usano un lettore di schermo e tecnologie assistive simili. Mentre lo stile dei badge fornisce un indizio visivo sul loro scopo, a questi utenti saranno semplicemente presentati come semplice contenuto. A seconda della situazione specifica, questi badge possono sembrare parole o numeri aggiuntivi casuali alla fine di una frase, un collegamento o un pulsante.
 
 A meno che il contesto non sia chiaro (come con l'esempio "Notifiche", dove si capisce che il "4" è il numero di notifiche), considera l'eventualità di includere un testo aggiuntivo nascosto.
 
 {% endcapture %}{% include callout.html content=callout type="accessibility" %}
 
-{% comment %}Example name: In pulsante, per screen reader{% endcomment %}
+{% comment %}Example name: In pulsante, per lettori di schermo{% endcomment %}
 {% capture example %}
 <button type="button" class="btn btn-primary">
 Profilo <span class="badge badge-sm badge-inverse text-primary">9</span>

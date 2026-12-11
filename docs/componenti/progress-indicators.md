@@ -158,12 +158,12 @@ Per rendere accessibile l’elemento `.progress-bar` sono necessari alcuni attri
 
 Per aggiungere etichette con testo che indica il progresso racchiudere la Progress Bar in un `<div>` con classe `.progress-bar-wrapper` e aggiungere un `<div>` interno con classe `.progress-bar-label`.
 
-Non dimenticare il testo esplicativo dedicato agli Screen Reader all'interno di questo elemento.
+Non dimenticare il testo esplicativo dedicato ai lettori di schermo all'interno di questo elemento.
 
 {% comment %}Example name: Barra di progresso, con etichetta{% endcomment %}
 {% capture example %}
 
-<div class="progress-bar-wrapper">
+<div>
   <div class="progress-bar-label"><span class="visually-hidden">Progresso </span>35%</div>
   <div class="progress">
     <div class="progress-bar" role="progressbar" style="width: 50%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100" aria-label="Caricamento"></div>
@@ -239,7 +239,7 @@ La Progress Bar può essere integrata in un pulsante Primario o Secondario con c
 
 L'elemento Spinner comunica lo stato attivo di un'operazione ma non il progresso percentuale della stessa. È utile quindi quando non è possibile determinare il tempo necessario a completare una procedura.
 
-Per ottenere una versione ridotta dello Spinner aggiungere allo stesso la classe `.size-sm`. Notare l'inclusione di uno `<span>` riservato agli screen reader.
+Per ottenere una versione ridotta dello Spinner aggiungere allo stesso la classe `.size-sm`. Notare l'inclusione di uno `<span>` riservato ai lettori di schermo.
 
 {% comment %}Example name: Spinner{% endcomment %}
 {% capture example %}

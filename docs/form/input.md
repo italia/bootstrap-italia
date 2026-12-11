@@ -261,7 +261,7 @@ Nel caso del campo di tipo password, è molto importante configurare correttamen
         <div class="col-3 border-start border-end border-white"></div>
         <div class="col-3 border-start border-end border-white"></div>
       </div>
-      <div class="progress-bar bg-muted" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+      <div class="progress-bar" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
     </div>
   </div>
 </div>
@@ -291,7 +291,7 @@ Nel caso del campo di tipo password, è molto importante configurare correttamen
         <div class="col-3 border-start border-end border-white"></div>
         <div class="col-3 border-start border-end border-white"></div>
       </div>
-      <div class="progress-bar bg-muted" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
+      <div class="progress-bar" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100"></div>
     </div>
   </div>
 </div>
@@ -463,7 +463,7 @@ Per modificare invece la dimensione dell'icona, è possibile utilizzare le class
 <div class="form-group">
   <label for="input-group-4">Campo dimensione grande</label>
   <div class="input-group">
-      <span class="input-group-text"><svg class="icon icon-md" aria-hidden="true"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-pencil"></use></svg></span>
+      <span class="input-group-text"><svg class="icon" aria-hidden="true"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-pencil"></use></svg></span>
       <input type="text" class="form-control form-control-lg" id="input-group-4" name="input-group-4" placeholder="Testo segnaposto">
       <div class="input-group-append">
         <button class="btn btn-primary" type="button" id="button-1" for="input-group-4">Invio</button>
@@ -500,7 +500,7 @@ Per modificare invece la dimensione dell'icona, è possibile utilizzare le class
 
 Per ottenere un input con un risultato ricerca o un autocomplete statico è necessario aggiungere all'input la classe `.autocomplete` e l'attributo `data-bs-autocomplete` contenente un JSON da filtrare.
 
-L'icona della lente è contenuta in uno `<span>` con classe `.autocomplete-icon`, nascosta agli screen reader dall'attributo `aria-hidden="true"`.
+L'icona della lente è contenuta in uno `<span>` con classe `.autocomplete-icon`, nascosta ai lettori di schermo dall'attributo `aria-hidden="true"`.
 
 {% capture callout %}
 
@@ -780,6 +780,7 @@ Includendo l'elemento all'interno di un `.form-group`, la label assumerà lo ste
 - L'esempio di varianti di dimensione, che mostrava degli input ma stava nel paragrafo Area di testo, è stato spostato nel paragrafo Dimensioni. Su `textarea` le classi `.form-control-sm` e `.form-control-lg` cambiano la grandezza del carattere e la spaziatura interna, l'altezza minima è quella di `--bsi-form-control-height` per tutte le dimensioni. Il bordo segue `--bsi-form-control-border-color`, quindi in readonly è uguale a quello degli input.
 - Rimossa la classe `.form-control-color` per `<input type="color">`, ereditata da Bootstrap e mai documentata.
 - I campi, comprese le select e i gruppi con icone o pulsanti, sono alti quanto `--bsi-form-control-height`: 40px nelle dimensioni base e piccola, 48px nella grande, come in UI Kit Italia, con qualsiasi font. In precedenza l'altezza dipendeva dalle metriche del font, ad esempio circa 45px e 54px con Titillium Web. La spaziatura verticale dei campi a una riga è fissa (`--bsi-spacing-3xs`) e non segue più `--bsi-form-control-spacing`, che resta per la spaziatura orizzontale e per le aree di testo: per cambiare l'altezza dei campi si usa `--bsi-form-control-height`.
+- Negli esempi sono state tolte la classe `.icon-md` dall'icona del campo grande, che usa la dimensione base, e la classe `.bg-muted` dalla barra del misuratore della password, che il plugin colora da sé.
 {% endcapture %}{% include callout-breaking.html content=callout version="3.0.0" type="danger" %}
 
 {% capture callout %}

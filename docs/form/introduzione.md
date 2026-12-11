@@ -181,8 +181,8 @@ L'esempio seguente usa una delle [utilità di flexbox]({{ site.baseurl }}/docs/o
   </div>
   <div class="col-6 col-md-3 offset-md-6 offset-lg-0 col-lg-auto">
     <div class="form-check m-0">
-      <input class="form-check-input" type="checkbox" id="autoSizingCheck">
-      <label class="form-check-label" for="autoSizingCheck">
+      <input type="checkbox" id="autoSizingCheck">
+      <label for="autoSizingCheck">
         Ricordami
       </label>
     </div>
@@ -197,7 +197,7 @@ L'esempio seguente usa una delle [utilità di flexbox]({{ site.baseurl }}/docs/o
 
 #### Alternative alle etichette nascoste
 
-Le tecnologie assistive come gli screenreader avranno problemi con i tuoi moduli se non includi un'etichetta per ogni input. Per questi moduli in linea, si può nascondere le etichette usando la classe `.visually-hidden`. Esistono altri metodi alternativi per fornire un'etichetta per le tecnologie assistive, come l'attributo `aria-label`,` aria-labelledby` o `title`. Se nessuno di questi è presente, le tecnologie assistive possono ricorrere all'uso dell'attributo `placeholder`, se presente, ma è sconsigliato.
+Le tecnologie assistive come i lettori di schermo avranno problemi con i tuoi moduli se non includi un'etichetta per ogni input. Per questi moduli in linea, si può nascondere le etichette usando la classe `.visually-hidden`. Esistono altri metodi alternativi per fornire un'etichetta per le tecnologie assistive, come l'attributo `aria-label`,` aria-labelledby` o `title`. Se nessuno di questi è presente, le tecnologie assistive possono ricorrere all'uso dell'attributo `placeholder`, se presente, ma è sconsigliato.
 
 {% endcapture %}{% include callout.html content=callout type="accessibility" %}
 
@@ -245,14 +245,14 @@ Aggiungi l'attributo `disabled` al `<fieldset>` per disabilitare tutti gli eleme
       <div class="row mb-4">
         <div class="col-12 col-md-6">
           <div class="form-check mb-3">
-            <input class="form-check-input" type="checkbox" id="disabledFieldsetCheck1">
-            <label class="form-check-label" for="disabledFieldsetCheck1">
+            <input type="checkbox" id="disabledFieldsetCheck1">
+            <label for="disabledFieldsetCheck1">
               Check disabilitato 1
             </label>
           </div>
           <div class="form-check">
-            <input class="form-check-input" type="checkbox" id="disabledFieldsetCheck2">
-            <label class="form-check-label" for="disabledFieldsetCheck2">
+            <input type="checkbox" id="disabledFieldsetCheck2">
+            <label for="disabledFieldsetCheck2">
               Check disabilitato 2
             </label>
           </div>
@@ -318,7 +318,7 @@ Di seguito un esempio di form validato con Just Validate.
       <input type="text" class="form-control" id="validationCustomUsername" required>
     </div>
     <div class="form-group col-md-3">
-      <label class="input-number-label active " for="validationAge">Età (minimo 18 anni)</label>
+      <label class="active" for="validationAge">Età (minimo 18 anni)</label>
       <input type="number" data-bs-input class="form-control" id="validationAge" value="18" min="18" step="1" required>
     </div>
   </div>
@@ -339,8 +339,8 @@ Di seguito un esempio di form validato con Just Validate.
   <div class="row align-items-center">
     <div class="col-md-9 col-lg-6">
       <div class="form-check mt-0">
-        <input class="form-check-input" type="checkbox" value="" id="invalidCheck" required>
-        <label class="form-check-label" for="invalidCheck">Accetto i termini e le condizioni.</label>
+        <input type="checkbox" value="" id="invalidCheck" required>
+        <label for="invalidCheck">Accetto i termini e le condizioni.</label>
       </div>
     </div>
     <div class="col-md-3 col-lg-6 mt-3 mt-md-0 d-flex justify-content-center justify-content-md-end justify-content-lg-start">
@@ -500,5 +500,5 @@ La validazione con JustValidate, e le classi che applicano gli stili di validazi
 - La classe `just-validate-error-label` è stata sostituita dalle classi `form-feedback text-danger`.
 - La classe `just-validate-success-label` è stata sostituita dalle classi `form-feedback text-success`.
 - Di default, il plugin di JustValidate integrato in BootstrapItalia imposta `focusInvalidField` a `false` per evitare lo scroll del form al primo campo con errore.
-
+- Negli esempi le checkbox usano `<input>` e `<label>` senza le classi `.form-check-input` e `.form-check-label`, che in questa versione non hanno stili.
 {% endcapture %}{% include callout-breaking.html content=callout version="3.0.0" type="danger" %}

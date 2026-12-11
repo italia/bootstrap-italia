@@ -224,7 +224,7 @@ Per aggiungere una serie di card all'interno di una Section si consiglia di util
               <p class="it-card-text">Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.</p>
             </div>
             <!--finally the card footer metadata-->
-            <footer class="it-card-related it-card-footer">
+            <footer class="it-card-footer">
               <time class="it-card-date" datetime="{{ 'now' | date: "%Y" }}-04-22">22 aprile {{ 'now' | date: "%Y" }}</time>
             </footer>
           </article>
@@ -250,7 +250,7 @@ Per aggiungere una serie di card all'interno di una Section si consiglia di util
               <p class="it-card-text">Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.</p>
             </div>
             <!--finally the card footer metadata-->
-            <footer class="it-card-related it-card-footer">
+            <footer class="it-card-footer">
               <time class="it-card-date" datetime="{{ 'now' | date: "%Y" }}-04-22">22 aprile {{ 'now' | date: "%Y" }}</time>
             </footer>
           </article>
@@ -269,6 +269,7 @@ Per aggiungere una serie di card all'interno di una Section si consiglia di util
 
 {% capture callout %}
 - Negli esempi sono stati rimossi dai contenitori delle colonne le classi di utility come `.pe-0`, `.pe-md-5` e `.font-serif`. 
+- Nelle card degli esempi è stata rimossa la classe `.it-card-related` dal `<footer>`: resta `.it-card-footer`.
 {% endcapture %}{% include callout-breaking.html version="3.0.0" content=callout type="danger" %}
 
 {% capture callout %}

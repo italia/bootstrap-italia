@@ -32,7 +32,7 @@ Nell'esempio che segue la struttura è colonnare simmetrica nella versione deskt
 {% capture example %}
 <div data-bs-transfer>
   <div class="row">
-    <div class="col-xs-12 col-md-5">
+    <div class="col-12 col-md-5">
       <div class="it-transfer-wrapper source">
         <div class="transfer-header">
           <div class="form-check" aria-describedby="">
@@ -102,7 +102,7 @@ Nell'esempio che segue la struttura è colonnare simmetrica nella versione deskt
         </div>
       </div>
     </div>
-    <div class="col-xs-12 col-md-2">
+    <div class="col-12 col-md-2">
       <!-- transfer buttons-->
       <div class="it-transfer-buttons">
         <a class="transfer" href="#" role="button" aria-label="Sposta avanti">
@@ -119,7 +119,7 @@ Nell'esempio che segue la struttura è colonnare simmetrica nella versione deskt
         <span class="visually-hidden">Etichetta per icona di reset</span>
       </div>
     </div>
-    <div class="col-xs-12 col-md-5">
+    <div class="col-12 col-md-5">
       <div class="it-transfer-wrapper target">
         <div class="transfer-header">
           <div class="form-check" aria-describedby="">

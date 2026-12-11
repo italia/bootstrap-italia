@@ -51,7 +51,7 @@ Nel footer completo sono presenti i seguenti elementi:
               <a href="#" title="Vai alla pagina: Amministrazione">Amministrazione</a>
             </h4>
             <div class="link-list-wrapper">
-              <ul class="footer-list link-list clearfix">
+              <ul class="link-list clearfix">
                 <li><a class="list-item" href="#">Giunta e consiglio</a></li>
                 <li><a class="list-item" href="#">Aree di competenza</a></li>
                 <li><a class="list-item" href="#">Dipendenti</a></li>
@@ -65,7 +65,7 @@ Nel footer completo sono presenti i seguenti elementi:
               <a href="#" title="Vai alla pagina: Servizi">Servizi</a>
             </h4>
             <div class="link-list-wrapper">
-              <ul class="footer-list link-list clearfix">
+              <ul class="link-list clearfix">
                 <li><a class="list-item" href="#">Pagamenti</a></li>
                 <li><a class="list-item" href="#">Sostegno</a></li>
                 <li><a class="list-item" href="#">Domande e iscrizioni</a></li>
@@ -80,7 +80,7 @@ Nel footer completo sono presenti i seguenti elementi:
               <a href="#" title="Vai alla pagina: Novità">Novità</a>
             </h4>
             <div class="link-list-wrapper">
-              <ul class="footer-list link-list clearfix">
+              <ul class="link-list clearfix">
                 <li><a class="list-item" href="#">Notizie</a></li>
                 <li><a class="list-item" href="#">Eventi</a></li>
                 <li><a class="list-item" href="#">Comunicati stampa</a></li>
@@ -92,7 +92,7 @@ Nel footer completo sono presenti i seguenti elementi:
               <a href="#" title="Vai alla pagina: Documenti">Documenti</a>
             </h4>
             <div class="link-list-wrapper">
-              <ul class="footer-list link-list clearfix">
+              <ul class="link-list clearfix">
                 <li><a class="list-item" href="#">Progetti e attività</a></li>
                 <li><a class="list-item" href="#">Delibere, determine e ordinanze</a></li>
                 <li><a class="list-item" href="#">Bandi</a></li>
@@ -112,7 +112,7 @@ Nel footer completo sono presenti i seguenti elementi:
               Via Roma 0 - 00000 Città - Codice fiscale / P. IVA: 000000000
             </p>
             <div class="link-list-wrapper">
-              <ul class="footer-list link-list clearfix">
+              <ul class="link-list clearfix">
                 <li><a class="list-item" href="#">Posta Elettronica Certificata</a></li>
                 <li>
                   <a class="list-item" href="#">URP - Ufficio Relazioni con il Pubblico</a>
@@ -123,7 +123,7 @@ Nel footer completo sono presenti i seguenti elementi:
           <div class="col-lg-4 col-md-4 mt-2">
             <div class="pb-2">
               <h4>Seguici su</h4>
-              <ul class="list-inline text-left social">
+              <ul class="list-inline">
                 <li class="list-inline-item">
                   <a class="p-2 text-white" href="#"><svg class="icon icon-sm icon-inverse align-top"><use xlink:href="{{site.baseurl}}/dist/svg/sprites.svg#it-designers-italia"></use></svg><span class="visually-hidden">Designers Italia (link esterno)</span></a>
                 </li>
@@ -199,7 +199,7 @@ Contiene i contatti dell'ente, collegamenti ai profili social, form di iscrizion
               Via Roma 0 - 00000 Città - Codice fiscale / P. IVA: 000000000
             </p>
             <div class="link-list-wrapper">
-              <ul class="footer-list link-list clearfix">
+              <ul class="link-list clearfix">
                 <li><a class="list-item" href="#">Posta Elettronica Certificata</a></li>
                 <li>
                   <a class="list-item" href="#">URP - Ufficio Relazioni con il Pubblico</a>
@@ -210,7 +210,7 @@ Contiene i contatti dell'ente, collegamenti ai profili social, form di iscrizion
           <div class="col-lg-4 col-md-4 mt-2">
             <div class="pb-2">
               <h4>Seguici su</h4>
-              <ul class="list-inline text-left social">
+              <ul class="list-inline">
                 <li class="list-inline-item">
                   <a class="p-2 text-white" href="#"><svg class="icon icon-sm icon-inverse align-top"><use xlink:href="{{site.baseurl}}/dist/svg/sprites.svg#it-designers-italia"></use></svg><span class="visually-hidden">Designers Italia (link esterno)</span></a>
                 </li>

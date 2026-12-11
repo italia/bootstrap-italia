@@ -23,10 +23,10 @@ Per l'allineamento a sinistra, a destra e centrale sono disponibili classi che s
 <p class="text-center">Testo allineato al centro per tutte le dimensioni del viewport.</p>
 <p class="text-end">Testo allineato a destra per tutte le dimensioni del viewport.</p>
 
-<p class="text-sm-left">Testo allineato a sinistra per dimensioni SM (small) o maggiori.</p>
-<p class="text-md-left">Testo allineato a sinistra per dimensioni MD (medium) o maggiori.</p>
-<p class="text-lg-left">Testo allineato a sinistra per dimensioni LG (large) o maggiori.</p>
-<p class="text-xl-left">Testo allineato a sinistra per dimensioni XL (extra-large) o maggiori.</p>
+<p class="text-sm-end">Testo allineato a destra per dimensioni SM (small) o maggiori.</p>
+<p class="text-md-end">Testo allineato a destra per dimensioni MD (medium) o maggiori.</p>
+<p class="text-lg-end">Testo allineato a destra per dimensioni LG (large) o maggiori.</p>
+<p class="text-xl-end">Testo allineato a destra per dimensioni XL (extra-large) o maggiori.</p>
 {% endcapture %}{% include example.html content=example %}
 
 ## Testo per esteso e overflow

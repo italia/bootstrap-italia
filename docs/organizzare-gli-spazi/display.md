@@ -113,7 +113,7 @@ Le classi di stampa e di visualizzazione possono essere combinate insieme:
 ## Visibilità
 
 Imposta la `visibility` degli elementi con le nostre utilità di visibilità. Queste non modificano il valore `display`
-e sono utili per nascondere i contenuti alla maggior parte degli utenti, ma conservandoli per gli screen reader.
+e sono utili per nascondere i contenuti alla maggior parte degli utenti, ma conservandoli per i lettori di schermo.
 
 Applica `.visible` oppure `.invisible` al bisogno.
 
@@ -132,9 +132,9 @@ Applica `.visible` oppure `.invisible` al bisogno.
 }
 ```
 
-## Screenreaders
+## Lettori di schermo
 
-Nascondi un elemento su tutti i dispositivi **eccetto screen readers** con la classe `.visually-hidden`. Utilizza `.visually-hidden-focusable` per mostrare l'elemento quando è attivo in focus (es.: da un utente che utilizza la tastiera). Possono anche essere usati come mixin.
+Nascondi un elemento su tutti i dispositivi **eccetto i lettori di schermo** con la classe `.visually-hidden`. Utilizza `.visually-hidden-focusable` per mostrare l'elemento quando è attivo in focus (es.: da un utente che utilizza la tastiera). Possono anche essere usati come mixin.
 
 ```html
 <a class="visually-hidden-focusable" href="#content">Vai al contenuto principale</a>

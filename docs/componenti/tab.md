@@ -51,7 +51,7 @@ Utilizzare la classe `.disabled` sul link dei tab da disabilitare, aggiungendo l
 
 ### Tab con icona
 
-Le label dei tab possono essere sostituite da icone con classi che ne indicano il tipo, avendo cura di includere all'interno del link un elemento `<span>` con classe `.visually-hidden` contenente la descrizione dedicata agli screen reader. La classe `.visually-hidden` impedisce la visualizzazione del testo sui browser visuali.
+Le label dei tab possono essere sostituite da icone con classi che ne indicano il tipo, avendo cura di includere all'interno del link un elemento `<span>` con classe `.visually-hidden` contenente la descrizione dedicata ai lettori di schermo. La classe `.visually-hidden` impedisce la visualizzazione del testo sui browser visuali.
 
 {% comment %}Example name: Orizzontali a tutta larghezza, con icona{% endcomment %}
 {% capture example %}
@@ -85,11 +85,11 @@ Le label dei tab possono essere sostituite da icone con classi che ne indicano i
 
 ### Tab con icona grande
 
-Per ottenere icone più grandi utilizzare la classe `.icon-lg` alle icone. Aggiungere la classe `.nav-tabs-icon-lg` al contenitore `.nav-tabs` per ottimizzare i margini fra tab.
+Per ottenere icone più grandi utilizzare la classe `.icon-lg` alle icone.
 
 {% comment %}Example name: Orizzontali a tutta larghezza, con icona grande{% endcomment %}
 {% capture example %}
-<ul class="nav nav-tabs nav-tabs-icon-lg auto">
+<ul class="nav nav-tabs auto">
   <li class="nav-item">
     <a class="nav-link active" aria-current="page">
       <svg class="icon icon-lg">
@@ -211,7 +211,7 @@ In assenza della classe `.auto` i tab vengono dimensionati in base al contenuto.
 
 {% comment %}Example name: Orizzontali, con icona grande{% endcomment %}
 {% capture example %}
-<ul class="nav nav-tabs nav-tabs-icon-lg">
+<ul class="nav nav-tabs">
   <li class="nav-item">
     <a class="nav-link active" aria-current="page">
       <svg class="icon icon-lg">
@@ -366,7 +366,7 @@ Gli esempi sopra riportati non hanno molto senso senza un contenuto che cambi al
 
 {% comment %}Example name: Con controllo pannelli, icona grande{% endcomment %}
 {% capture example %}
-  <ul class="nav nav-tabs nav-tabs-icon-lg" id="myTab2" role="tablist">
+  <ul class="nav nav-tabs" id="myTab2" role="tablist">
     <li class="nav-item">
       <a class="nav-link active" id="tab1a-tab" data-bs-toggle="tab" href="#tab1a" role="tab" aria-controls="tab1a" aria-selected="true">
         <svg class="icon icon-lg"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-link"></use></svg>
@@ -534,7 +534,7 @@ Aggiungendo la classe `.nav-tabs-vertical-background` al `<div>` contenitore dei
 
 ### Tab con icona
 
-Le label dei Tab possono essere sostituite da icone, avendo cura di includere all'interno del link un elemento `<span>` contenente la descrizione per non gli screen reader del tab con classe `.visually-hidden` per nascondere la descrizione agli altri browser. Al tag `<a>` contenente l'icona va aggiunta la classe `.justify-content-end` per allineare l'icona a destra.
+Le label dei Tab possono essere sostituite da icone, avendo cura di includere all'interno del link un elemento `<span>` con classe `.visually-hidden` contenente la descrizione del tab per i lettori di schermo, che resta nascosta a schermo. Al tag `<a>` contenente l'icona va aggiunta la classe `.justify-content-end` per allineare l'icona a destra.
 
 {% comment %}Example name: Con controllo pannelli, verticale, icona{% endcomment %}
 {% capture example %}
@@ -712,7 +712,7 @@ Aggiungere le classi `.nav-tabs-editable` e `.nav-tabs-cards` al tag `ul` per ot
 
 {% comment %}Example name: Con controllo pannelli, tipo card con pulsanti aggiungi/elimina{% endcomment %}
 {% capture example %}
-<div class="nav-tabs-wrapper">
+<div>
   <ul class="nav nav-tabs nav-tabs-cards nav-tabs-editable" id="card-simple-btn" role="tablist">
       <li class="nav-item">
         <a class="nav-link active" id="card-simple-btn1-tab" data-bs-toggle="tab" href="#card-simple-btntab1" role="tab" aria-controls="card-simple-btntab1" aria-selected="true">Tab 1 </a>
@@ -830,6 +830,10 @@ triggerTabList.forEach(function (triggerEl) {
 {% include properties.md properties=site.data.cprops.nav-tabs selector=".nav-tabs" title="Nav tabs" %}
 
 ## Breaking change
+
+{% capture callout %}
+La classe `.nav-tabs-icon-lg` non ha più stili: le tab con icona grande hanno gli stessi margini delle altre. Puoi toglierla dal markup.
+{% endcapture %}{% include callout-breaking.html content=callout version="3.0.0" type="danger" %}
 
 {% capture callout %}
 Sono stati rimossi gli elementi delle liste con classe `nav-item-filler` per 

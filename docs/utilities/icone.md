@@ -110,21 +110,21 @@ Per copiare il nome di un'icona rapidamente, fare click su di essa.
     <svg class="icon"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#{{icona}}"></use></svg> <span>{{icona}}</span>
   </div>{% endfor %}
 </div>
-<h4 class="icon-divider mt-4">File</h4>
+<h4 class="mt-4">File</h4>
 <div class="row">
   {% for icona in site.data.icons.files %}
   <div class="container-icon col-12 col-md-6 col-lg-4" id="container-{{icona}}">
     <svg class="icon"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#{{icona}}"></use></svg> <span>{{icona}}</span>
   </div>{% endfor %}
 </div>
-<h4 class="icon-divider mt-4">Piattaforme</h4>
+<h4 class="mt-4">Piattaforme</h4>
 <div class="row">
   {% for icona in site.data.icons.platforms %}
   <div class="container-icon col-12 col-md-6 col-lg-4" id="container-{{icona}}">
     <svg class="icon"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#{{icona}}"></use></svg> <span>{{icona}}</span>
   </div>{% endfor %}
 </div>
-<h4 class="icon-divider mt-4">Extra</h4>
+<h4 class="mt-4">Extra</h4>
 <div class="row">
   {% for icona in site.data.icons.extra %}
   <div class="container-icon col-12 col-md-6 col-lg-4" id="container-{{icona}}">

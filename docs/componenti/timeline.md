@@ -65,7 +65,7 @@ Il **PIN** ha tre varianti di colore:
             <p class="it-card-text">Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.</p>
           </div>
           <!--finally the card footer metadata-->
-          <footer class="it-card-related it-card-footer">
+          <footer class="it-card-footer">
             <time class="it-card-date" datetime="{{ 'now' | date: "%Y" }}-04-22">22 aprile {{ 'now' | date: "%Y" }}</time>
           </footer>
         </article>
@@ -91,7 +91,7 @@ Il **PIN** ha tre varianti di colore:
             <p class="it-card-text">Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.</p>
           </div>
           <!--finally the card footer metadata-->
-          <footer class="it-card-related it-card-footer">
+          <footer class="it-card-footer">
             <time class="it-card-date" datetime="{{ 'now' | date: "%Y" }}-04-22">22 aprile {{ 'now' | date: "%Y" }}</time>
           </footer>
         </article>
@@ -117,7 +117,7 @@ Il **PIN** ha tre varianti di colore:
             <p class="it-card-text">Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.</p>
           </div>
           <!--finally the card footer metadata-->
-          <footer class="it-card-related it-card-footer">
+          <footer class="it-card-footer">
             <time class="it-card-date" datetime="{{ 'now' | date: "%Y" }}-04-22">22 aprile {{ 'now' | date: "%Y" }}</time>
           </footer>
         </article>
@@ -144,7 +144,7 @@ Il **PIN** ha tre varianti di colore:
             <p class="it-card-text">Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.</p>
           </div>
           <!--finally the card footer metadata-->
-          <footer class="it-card-related it-card-footer">
+          <footer class="it-card-footer">
             <time class="it-card-date" datetime="{{ 'now' | date: "%Y" }}-04-22">22 aprile {{ 'now' | date: "%Y" }}</time>
           </footer>
         </article>
@@ -178,7 +178,7 @@ Il **PIN** ha tre varianti di colore:
             <p class="it-card-text">Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.</p>
           </div>
           <!--finally the card footer metadata-->
-          <footer class="it-card-related it-card-footer">
+          <footer class="it-card-footer">
             <time class="it-card-date" datetime="{{ 'now' | date: "%Y" }}-04-22">22 aprile {{ 'now' | date: "%Y" }}</time>
           </footer>
         </article>
@@ -200,7 +200,7 @@ Il **PIN** ha tre varianti di colore:
             <h4 class="it-card-title h4 no_toc">
               <a href="#">Titolo contenuto editoriale</a>
             </h4>
-            <footer class="it-card-related it-card-footer">
+            <footer class="it-card-footer">
               <div class="it-card-taxonomy">
                 <a href="#" class="it-card-category it-card-link link-secondary"><span class="visually-hidden">Categoria correlata: </span>Categoria</a>
               </div>
@@ -234,7 +234,7 @@ Il **PIN** ha tre varianti di colore:
             <h4 class="it-card-title h4 no_toc">
               <a href="#">Titolo contenuto editoriale</a>
             </h4>
-            <footer class="it-card-related it-card-footer">
+            <footer class="it-card-footer">
               <div class="it-card-taxonomy">
                 <a href="#" class="it-card-category it-card-link link-secondary"><span class="visually-hidden">Categoria correlata: </span>Categoria</a>
               </div>
@@ -316,7 +316,7 @@ Questi elementi sono racchiusi in `.point-visual` con `aria-hidden="true"` perch
 {% capture callout %}
 #### Accessibilità point list
 
-- Il wrapper `.point-visual` ha `aria-hidden="true"` per nascondere la presentazione visiva agli screen reader
+- Il wrapper `.point-visual` ha `aria-hidden="true"` per nascondere la presentazione visiva ai lettori di schermo
 - Implementa descrizioni dedicate ai lettori di schermo e machine readable con: 
   - **Per punti data**: usa l'elemento semantico `<time>` con l'attributo `datetime` in formato ISO (es. `2025-10-14`).
   - **Per punti non temporali:** usa un `<div>` contenitore generico e usa `<span class="visually-hidden">` per descrivere il contenuto in linguaggio naturale seguendo l'ordine visivo (top → bottom, es. "Categoria AB, passo 1 di 3").
@@ -753,7 +753,7 @@ Per fissare verticalmente il punto dell'elenco all'inizio del contenuto usa la c
             <div class="it-card-body">
               <p class="it-card-text">Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.</p>
             </div>
-            <footer class="it-card-related it-card-footer">
+            <footer class="it-card-footer">
               <time class="it-card-date" datetime="{{ 'now' | date: "%Y" }}-04-22">22 aprile {{ 'now' | date: "%Y" }}</time>
             </footer>
           </article>
@@ -781,7 +781,7 @@ Per fissare verticalmente il punto dell'elenco all'inizio del contenuto usa la c
               <h4 class="it-card-title h4 no_toc">
                 <a href="#">Titolo contenuto editoriale</a>
               </h4>
-              <footer class="it-card-related it-card-footer">
+              <footer class="it-card-footer">
                 <div class="it-card-taxonomy">
                   <a href="#" class="it-card-category it-card-link link-secondary"><span class="visually-hidden">Categoria correlata: </span>Categoria</a>
                 </div>
@@ -820,7 +820,7 @@ Per fissare verticalmente il punto dell'elenco all'inizio del contenuto usa la c
               <h4 class="it-card-title h4 no_toc">
                 <a href="#">Titolo contenuto editoriale</a>
               </h4>
-              <footer class="it-card-related it-card-footer">
+              <footer class="it-card-footer">
                 <div class="it-card-taxonomy">
                   <a href="#" class="it-card-category it-card-link link-secondary"><span class="visually-hidden">Categoria correlata: </span>Categoria</a>
                 </div>
@@ -868,7 +868,7 @@ Per fissare verticalmente il punto dell'elenco all'inizio del contenuto usa la c
             <div class="it-card-body">
               <p class="it-card-text">Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.</p>
             </div>
-            <footer class="it-card-related it-card-footer">
+            <footer class="it-card-footer">
               <time class="it-card-date" datetime="{{ 'now' | date: "%Y" }}-04-22">22 aprile {{ 'now' | date: "%Y" }}</time>
             </footer>
           </article>

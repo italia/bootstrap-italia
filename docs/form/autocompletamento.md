@@ -17,7 +17,7 @@ Per la creazione del componente, è stato utilizzato il plugin [Accessible autoc
 
 <div class="form-group">
   <label for="accessibleAutocomplete">Regione</label>
-  <div id="accessibleAutocompleteWrapper" class="autocomplete-wrapper"></div>
+  <div id="accessibleAutocompleteWrapper"></div>
 </div>
 <script>
   document.addEventListener('DOMContentLoaded', function () {
@@ -59,7 +59,7 @@ una funzione per filtrare i dati e popolare il componente
   <div class="col-12">
     <div class="form-group">
       <label for="productAutocomplete">Alimento</label>
-      <div id="productAutocompleteWrapper" class="autocomplete-wrapper"></div>
+      <div id="productAutocompleteWrapper"></div>
     </div>
   </div>
   <script>
@@ -121,7 +121,7 @@ una funzione per filtrare i dati e popolare il componente
   <div class="col-12">
     <div class="form-group">
       <label for="comuniAutocomplete">Comune</label>
-      <div id="comuniAutocompleteWrapper" class="autocomplete-wrapper"></div>
+      <div id="comuniAutocompleteWrapper"></div>
     </div>
   </div>
   <script>
@@ -203,7 +203,7 @@ meno di 3 caratteri)
       <div class="col-12">
         <div class="form-group">
           <label for="comuneJVAutocomplete">Comune di residenza</label>
-          <div id="comuneJVAutocompleteWrapper" class="autocomplete-wrapper"></div>
+          <div id="comuneJVAutocompleteWrapper"></div>
         </div>
       </div>
     </div>
