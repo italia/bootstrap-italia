@@ -1,33 +1,7 @@
 //
-// Docs color palette classes
+// Docs colors
 //
 
-@use 'sass:color';
-@use 'src/scss/base/config' as *;
-@use 'src/scss/base/variables' as *;
-
-@each $color, $value in $colors {
-  .swatch-#{$color} {
-    color: color-contrast($value);
-    background-color: #{$value};
-  }
-}
-
-@each $color, $value in $theme-colors {
-  .swatch-#{$color} {
-    color: color-contrast($value);
-    background-color: #{$value};
-  }
-}
-
-@each $color, $value in $grays {
-  .swatch-#{$color} {
-    color: color-contrast($value);
-    background-color: #{$value};
-  }
-}
-
-$primary-bright: color.scale(color.scale($primary, $saturation: 5%), $lightness: 15%) !default;
 $docs-info: rgb(23, 50, 77) !default;
 $docs-warning: rgb(255, 151, 0) !default;
 $docs-danger: rgb(248, 62, 90) !default;

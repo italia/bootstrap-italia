@@ -129,10 +129,12 @@ Alcune corrispondenze frequenti:
 | `$color-text-primary-hover` | `--bsi-color-link-hover` |
 | `$font-sizes`, `$h1-font-size`…`$h6-font-size` | `--bsi-heading-1-font-size`…`--bsi-heading-6-font-size` |
 
+Le mappe `$theme-colors`, `$colors` e `$grays` non generano più classi (vedi [Classi di utility dei colori](#classi-di-utility-dei-colori)) e sono state rimosse insieme alle variabili che servivano solo a loro, come `$secondary`, `$info`, `$warning`, `$light`, `$dark`, `$indigo`, `$teal` e `$gray-100`…`$gray-700`. I colori si cambiano con le CSS custom properties, vedi [Colori]({{ site.baseurl }}/docs/personalizzare-la-libreria/colori/).
+
 Sono stati rimossi anche mixin e funzioni che non venivano più usati:
 
 - mixin: `alert-variant`, `button-variant`, `button-outline-variant`, `button-size`, `color-scheme`, `gradient-x`, `gradient-y`, `gradient-directional`, `gradient-x-three-colors`, `gradient-y-three-colors`, `gradient-radial`, `pagination-size`, `resizable`, `text-emphasis-variant`, `table-variant`, `deprecate`, `form-validation-state`, `form-validation-state-selector`, `caret`, `caret-down`, `caret-up`, `caret-end`, `caret-start`, `box-shadow`, `gradient-bg`, `border-radius`, `border-top-radius`, `border-end-radius`, `border-bottom-radius`, `border-start-radius`, `border-top-start-radius`, `border-top-end-radius`, `border-bottom-end-radius`, `border-bottom-start-radius` (scrivi le proprietà `border-*-radius` con le custom properties `--bsi-radius-*`);
-- funzioni: `color-hover`, `hsb-with-brightness-modifier`, `map-get-multiple`, `map-merge-multiple`, `url-friendly-color`, `varify`, `valid-radius`;
+- funzioni: `color-hover`, `hsb-with-brightness-modifier`, `map-get-multiple`, `map-merge-multiple`, `url-friendly-color`, `varify`, `valid-radius`, `color-contrast`, `contrast-ratio`, `luminance`, `opaque`;
 - RFS (Responsive Font Size), per intero: i mixin `rfs`, `font-size`, `padding`, `margin` e le varianti per lato (`padding-top`, `margin-bottom` e le altre), le funzioni `rfs-value` e `rfs-fluid-value`, le variabili `$rfs-*` e l'opzione `rfs` delle voci di `$utilities`. Scrivi la proprietà direttamente; per una dimensione fluida usa `clamp()`.
 
 Restano i mixin documentati in [Organizzare gli spazi]({{ site.baseurl }}/docs/organizzare-gli-spazi/introduzione/) e [Display]({{ site.baseurl }}/docs/organizzare-gli-spazi/display/): `media-breakpoint-only`, `media-breakpoint-between`, `visually-hidden-focusable`.
