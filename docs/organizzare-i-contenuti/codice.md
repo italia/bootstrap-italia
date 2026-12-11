@@ -37,12 +37,13 @@ Per indicare le variabili usa il tag `<var>`.
 
 ## User input
 
-Utilizzare `<kbd>` per indicare l'input che viene in genere immesso tramite tastiera.
+Utilizzare `<kbd>` per indicare l'input che viene in genere immesso tramite tastiera. Per una combinazione di tasti si possono annidare più `<kbd>` dentro un `<kbd>` esterno: i tasti interni mantengono la stessa dimensione.
 
 {% comment %}Example name: Input utente{% endcomment %}
 {% capture example %}
-Per cambiare directory, digitare <kbd>cd</kbd> seguito dal nome della directory.<br>
-Per modificare le impostazioni, premi <kbd>ctrl</kbd> + <kbd>i</kbd>.
+<p>Per cambiare directory, digitare <kbd>cd</kbd> seguito dal nome della directory.</p>
+<p>Per modificare le impostazioni, premi <kbd>ctrl</kbd> + <kbd>i</kbd>.</p>
+<p>Per copiare il testo selezionato, premi <kbd><kbd>ctrl</kbd> + <kbd>c</kbd></kbd>.</p>
 {% endcapture %}{% include example.html content=example %}
 
 ## Output di esempio
