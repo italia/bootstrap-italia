@@ -87,6 +87,10 @@ Alcuni esempi:
   - Versione 2: `--bs-gray-100`…`--bs-gray-900` (nelle beta della versione 3 `--bsi-gray-100`…`--bsi-gray-900`)
   - Versione 3: i token `--bsi-color-*`, ad esempio `--bsi-color-background-muted` (il grigio 100), `--bsi-color-background-subtle` (300) e `--bsi-color-text-base` (900), vedi [Colori]({{ site.baseurl }}/docs/personalizzare-la-libreria/colori/).
 
+- **Custom properties di Bootstrap senza effetto**
+  - Versione 2: `--bs-modal-box-shadow`, `--bs-progress-box-shadow`, `--bs-border-color-translucent`, `--bs-dropdown-inner-border-radius`
+  - Versione 3: rimosse, senza sostituto. Nessuna regola le applicava: la modale e la barra di avanzamento non hanno ombra, il bordo traslucido non lo legge più nessun componente e il raggio interno del menu a tendina serviva solo a un menu senza padding verticale.
+
 Le CSS custom properties di ogni componente sono documentate nella tabella Properties delle relative schede di dettaglio. 
 
 ### Classi di utility dei colori
@@ -128,11 +132,17 @@ Alcune corrispondenze frequenti:
 | `$card-link-color` | `--bsi-card-link-color` |
 | `$color-text-primary-hover` | `--bsi-color-link-hover` |
 | `$font-sizes`, `$h1-font-size`…`$h6-font-size` | `--bsi-heading-1-font-size`…`--bsi-heading-6-font-size` |
+| `$white`, `$black` | `--bsi-color-white`, `--bsi-color-black` (per il testo su fondo scuro `--bsi-color-text-inverse`) |
+| `$text-muted` | `--bsi-color-text-muted` |
+| `$border-width` | `--bsi-border-width` |
+| `$small-font-size` | `--bsi-caption-font-size` (didascalie e testi di aiuto), `--bsi-label-font-size-s` (etichette piccole) |
+
+Le mappe `$theme-colors`, `$colors` e `$grays` non generano più classi (vedi [Classi di utility dei colori](#classi-di-utility-dei-colori)) e sono state rimosse insieme alle variabili che servivano solo a loro, come `$secondary`, `$info`, `$warning`, `$light`, `$dark`, `$indigo`, `$teal` e `$gray-100`…`$gray-700`. I colori si cambiano con le CSS custom properties, vedi [Colori]({{ site.baseurl }}/docs/personalizzare-la-libreria/colori/).
 
 Sono stati rimossi anche mixin e funzioni che non venivano più usati:
 
-- mixin: `alert-variant`, `button-variant`, `button-outline-variant`, `button-size`, `color-scheme`, `gradient-x`, `gradient-y`, `gradient-directional`, `gradient-x-three-colors`, `gradient-y-three-colors`, `gradient-radial`, `pagination-size`, `resizable`, `text-emphasis-variant`, `table-variant`, `deprecate`, `form-validation-state`, `form-validation-state-selector`, `caret`, `caret-down`, `caret-up`, `caret-end`, `caret-start`, `box-shadow`, `gradient-bg`, `border-radius`, `border-top-radius`, `border-end-radius`, `border-bottom-radius`, `border-start-radius`, `border-top-start-radius`, `border-top-end-radius`, `border-bottom-end-radius`, `border-bottom-start-radius` (scrivi le proprietà `border-*-radius` con le custom properties `--bsi-radius-*`);
-- funzioni: `color-hover`, `hsb-with-brightness-modifier`, `map-get-multiple`, `map-merge-multiple`, `url-friendly-color`, `varify`, `valid-radius`;
+- mixin: `alert-variant`, `button-variant`, `button-outline-variant`, `button-size`, `color-scheme`, `gradient-x`, `gradient-y`, `gradient-directional`, `gradient-x-three-colors`, `gradient-y-three-colors`, `gradient-radial`, `pagination-size`, `resizable`, `text-emphasis-variant`, `table-variant`, `deprecate`, `form-validation-state`, `form-validation-state-selector`, `caret`, `caret-down`, `caret-up`, `caret-end`, `caret-start`, `box-shadow`, `gradient-bg`, `border-radius`, `border-top-radius`, `border-end-radius`, `border-bottom-radius`, `border-start-radius`, `border-top-start-radius`, `border-top-end-radius`, `border-bottom-end-radius`, `border-bottom-start-radius` (scrivi le proprietà `border-*-radius` con le custom properties `--bsi-radius-*`), `list-group-item-variant`;
+- funzioni: `color-hover`, `hsb-with-brightness-modifier`, `map-get-multiple`, `map-merge-multiple`, `url-friendly-color`, `varify`, `valid-radius`, `color-contrast`, `contrast-ratio`, `luminance`, `opaque`, `tint-color`, `shift-color`, `to-rgb`, `rgba-css-var`, `add`, `subtract`;
 - RFS (Responsive Font Size), per intero: i mixin `rfs`, `font-size`, `padding`, `margin` e le varianti per lato (`padding-top`, `margin-bottom` e le altre), le funzioni `rfs-value` e `rfs-fluid-value`, le variabili `$rfs-*` e l'opzione `rfs` delle voci di `$utilities`. Scrivi la proprietà direttamente; per una dimensione fluida usa `clamp()`.
 
 Restano i mixin documentati in [Organizzare gli spazi]({{ site.baseurl }}/docs/organizzare-gli-spazi/introduzione/) e [Display]({{ site.baseurl }}/docs/organizzare-gli-spazi/display/): `media-breakpoint-only`, `media-breakpoint-between`, `visually-hidden-focusable`.
@@ -153,7 +163,7 @@ Alcuni file Sass della versione 2 non ci sono più nella versione 3. Se il tuo p
 | `components/_offcanvas.scss` | Componente rimosso, con le variabili `$offcanvas-transition-duration`, `$offcanvas-color`, `$offcanvas-backdrop-bg`, `$offcanvas-backdrop-opacity`, `$zindex-offcanvas-backdrop`, `$modal-content-color`, `$modal-backdrop-bg` e `$modal-backdrop-opacity`: usa la [modale laterale]({{ site.baseurl }}/docs/componenti/modale/#allineamento-a-sinistra). Lo sfondo della modale si personalizza con `--bsi-backdrop-bg` e `--bsi-backdrop-opacity` |
 | `components/_toasts.scss` | Componente rimosso: usa [Notification]({{ site.baseurl }}/docs/componenti/notification/) |
 | `components/_pager.scss`, `forms/_labels.scss`, `forms/_form-range.scss`, `forms/_floating-labels.scss` | Nessun file corrispondente |
-| `base/mixins/_alert.scss`, `_border-radius.scss`, `_box-shadow.scss`, `_buttons.scss`, `_caret.scss`, `_color-scheme.scss`, `_deprecate.scss`, `_forms.scss`, `_pagination.scss`, `_resize.scss`, `_table-variants.scss`, `_text-emphasis.scss` | Mixin rimossi, elencati sopra |
+| `base/mixins/_alert.scss`, `_border-radius.scss`, `_box-shadow.scss`, `_buttons.scss`, `_caret.scss`, `_color-scheme.scss`, `_deprecate.scss`, `_forms.scss`, `_list-group.scss`, `_pagination.scss`, `_resize.scss`, `_table-variants.scss`, `_text-emphasis.scss` | Mixin rimossi, elencati sopra |
 | `base/vendor/_rfs.scss` | RFS rimosso, vedi sopra |
 
 Le classi definite solo nei file senza corrispondente, come `.form-range` e `.col-form-label`, nella versione 3 non hanno stili.
@@ -183,6 +193,7 @@ Bootstrap Italia 3 adotta convenzioni chiare per distinguere classi CSS e variab
 ### Stili rimossi
 
 - **Select personalizzata (bootstrap-select)**: non ci sono più gli stili di `.bootstrap-select-wrapper` e `.bootstrap-select`, con le regole collegate su `.btn-light`. Il plugin e il suo markup non facevano parte della libreria già dalla versione 2 e questi stili non erano documentati. Usa la [select]({{ site.baseurl }}/docs/form/select/) nativa o l'[autocompletamento]({{ site.baseurl }}/docs/form/autocompletamento/).
+- **Taglie della select**: non ci sono più `.form-select-sm` e `.form-select-lg`, classi di Bootstrap mai documentate in Bootstrap Italia. Per un campo più piccolo o più grande usa `.form-control-sm` o `.form-control-lg`, vedi [Input]({{ site.baseurl }}/docs/form/input/#dimensioni).
 - **Offcanvas**: non ci sono più gli stili di `.offcanvas` e delle classi collegate (`.offcanvas-start`, `-end`, `-top`, `-bottom`, `-header`, `-body`, `-title`, `-backdrop` e le varianti responsive `.offcanvas-sm`…`-xxl`), comprese le regole di `.offcanvas` dentro `.navbar-expand-*`. Il componente veniva da Bootstrap, non era documentato e non fa parte del Design system .italia. Per un pannello laterale usa la [modale laterale]({{ site.baseurl }}/docs/componenti/modale/#allineamento-a-sinistra) (`.modal-dialog-left` o `.modal-dialog-right` in `.modal.it-dialog-scrollable`) o, con Dev Kit Italia, `it-modal` con `position="left"` o `"right"`. Per il menu dell'header usa la [navbar]({{ site.baseurl }}/docs/menu-di-navigazione/header/) con il menu mobile.
 
 ### Dimensioni del testo `.fs-1`…`.fs-6`

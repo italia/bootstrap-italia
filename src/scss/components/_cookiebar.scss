@@ -1,4 +1,5 @@
 @use '../base/config' as *;
+@use '../base/functions' as *;
 @use '../base/variables' as *;
 @use '../base/mixins/breakpoints' as *;
 
@@ -9,6 +10,9 @@
 
 // Variables
 //
+
+$_cookiebar-z-index: 1100; // was $zindex-cookiebar
+$_cookiebar-btn-color: hsb(210, 5, 95); // was $neutral-2-a1
 
 // Properties
 //
@@ -23,7 +27,7 @@
   display: none;
   position: fixed;
   width: 100%;
-  z-index: $zindex-cookiebar;
+  z-index: $_cookiebar-z-index;
   background-color: $neutral-1-a8;
   padding: $v-gap * 3 $v-gap * 4;
 
@@ -39,7 +43,7 @@
   p {
     font-size: 1rem;
     line-height: 1.25em;
-    color: $white;
+    color: var(--#{$prefix}color-text-inverse);
     margin-bottom: 0;
     br {
       display: none;
@@ -57,7 +61,7 @@
     background: transparent;
     border: none;
     padding: 0;
-    color: $white;
+    color: var(--#{$prefix}color-text-inverse);
     letter-spacing: 0.1em;
     font-weight: 600;
     text-transform: uppercase;
@@ -72,7 +76,7 @@
       margin-left: $v-gap * 4;
     }
     &:not(.cookiebar-confirm) {
-      color: $neutral-2-a1; // Missing in the UI kit
+      color: $_cookiebar-btn-color; // Missing in the UI kit
     }
   }
 }

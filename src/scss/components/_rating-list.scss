@@ -31,8 +31,8 @@
       align-items: center;
       padding: 0.5rem 1rem;
 
-      color: $primary;
-      border-right: 1px solid $primary;
+      color: var(--#{$prefix}color-text-primary);
+      border-right: 1px solid var(--#{$prefix}color-border-primary);
 
       .rating-value {
         display: flex;

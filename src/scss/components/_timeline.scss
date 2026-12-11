@@ -35,6 +35,8 @@
 // Variables
 //
 
+$_timeline-card-shadow: 0 2px 20px 0 rgba(0, 0, 0, 0.1); // was $card-shadow
+
 // Properties
 //
 
@@ -125,7 +127,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      box-shadow: $card-shadow;
+      box-shadow: $_timeline-card-shadow;
       border: var(--#{$prefix}timeline-pin-circle-border);
       margin-right: var(--#{$prefix}spacing-s);
       background: var(--#{$prefix}color-background-inverse);

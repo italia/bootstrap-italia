@@ -3,6 +3,19 @@
 @use '../base/variables' as *;
 @use '../base/mixins/breakpoints' as *;
 
+// Component: upload
+//
+// Description: Styles for the file upload, avatar upload and drag and drop inputs
+//
+
+// Variables
+//
+
+$_upload-background: hsl(210, 3%, 85%); // was $lightgrey-a1
+
+// Styles
+//
+
 // Input file/button
 .upload,
 .upload-avatar {
@@ -220,7 +233,7 @@
     left: 36px;
     width: calc(100% - 45px);
     height: 4px;
-    background-color: $lightgrey-a1;
+    background-color: $_upload-background;
     box-shadow: none;
 
     &.progress-image {

@@ -4,7 +4,7 @@
 // Gradients
 
 // scss-docs-start gradient-mixins
-@mixin gradient-striped($color: rgba($white, 0.15), $angle: 45deg) {
+@mixin gradient-striped($color: color-mix(in srgb, var(--#{$prefix}color-white) 15%, transparent), $angle: 45deg) {
   background-image: linear-gradient($angle, $color 25%, transparent 25%, transparent 50%, $color 50%, $color 75%, transparent 75%, transparent);
 }
 // scss-docs-end gradient-mixins

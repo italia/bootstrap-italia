@@ -42,7 +42,7 @@ p.it-card-text a {
     outline: var(--#{$prefix}focus-outer-width) solid var(--#{$prefix}focus-outer-color) !important;
     background: var(--#{$prefix}focus-inner-color);
     box-shadow: none !important;
-    color: $link-color !important;
+    color: var(--#{$prefix}color-link) !important;
   }
 }
 

@@ -21,7 +21,6 @@
   --#{$prefix}modal-border-color: transparent; // Controls the border color for the modal.
   --#{$prefix}modal-border-radius: var(--#{$prefix}radius-smooth); // Controls the border radius for the modal, using radius tokens.
   --#{$prefix}modal-border-width: 0; // Controls the border width for the modal.
-  --#{$prefix}modal-box-shadow: var(--#{$prefix}elevation-medium); // Controls the box shadow for the modal, using elevation tokens.
   --#{$prefix}modal-footer-bg: transparent; // Controls the footer background for the modal.
   --#{$prefix}modal-footer-border-color: var(--#{$prefix}modal-header-border-color); // Controls the footer border color for the modal.
   --#{$prefix}modal-footer-border-width: var(--#{$prefix}modal-header-border-width); // Controls the footer border width for the modal.
@@ -171,7 +170,6 @@
 @include media-breakpoint-up(sm) {
   .modal {
     --#{$prefix}modal-margin: 1.5rem;
-    --#{$prefix}modal-box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
   }
 
   // Keep `.modal-dialog-scrollable`/`.modal-dialog-centered` in sync with `.modal`'s margin

@@ -31,7 +31,6 @@
   --#{$prefix}dropdown-header-font-size: var(--#{$prefix}label-font-size); // Controls the dropdown header font size, using font tokens.
   --#{$prefix}dropdown-header-padding-x: var(--#{$prefix}spacing-s); // Controls the dropdown header padding left and right, using spacing tokens.
   --#{$prefix}dropdown-header-padding-y: var(--#{$prefix}spacing-xxs); // Controls the dropdown header padding top and bottom, using spacing tokens.
-  --#{$prefix}dropdown-inner-border-radius: var(--#{$prefix}radius-smooth); // Controls the inner border radius for first and last items, using radius tokens.
   --#{$prefix}dropdown-item-padding-x: var(--#{$prefix}spacing-s); // Controls the dropdown item padding left and right, using spacing tokens.
   --#{$prefix}dropdown-item-padding-y: var(--#{$prefix}spacing-xs); // Controls the dropdown item padding top and bottom, using spacing tokens.
   --#{$prefix}dropdown-link-color: var(--#{$prefix}color-text-primary); // Controls the link color in dropdown items, using color tokens.
@@ -85,19 +84,6 @@
   background-clip: padding-box;
   font-size: var(--#{$prefix}dropdown-font-size);
   box-shadow: var(--#{$prefix}dropdown-box-shadow);
-
-  @if $dropdown-padding-y == 0 {
-    > .dropdown-item:first-child,
-    > li:first-child .dropdown-item {
-      border-top-left-radius: var(--#{$prefix}dropdown-inner-border-radius);
-      border-top-right-radius: var(--#{$prefix}dropdown-inner-border-radius);
-    }
-    > .dropdown-item:last-child,
-    > li:last-child .dropdown-item {
-      border-bottom-right-radius: var(--#{$prefix}dropdown-inner-border-radius);
-      border-bottom-left-radius: var(--#{$prefix}dropdown-inner-border-radius);
-    }
-  }
 
   &[data-bs-popper] {
     top: 100%;
@@ -318,19 +304,13 @@
   border: 0; // For `<button>`s
   background-color: transparent; // For `<button>`s
   text-align: inherit; // For `<button>`s
-  @if $link-decoration == none {
-    text-decoration: null;
-  } @else {
-    text-decoration: none;
-  }
+  text-decoration: none;
 
   white-space: nowrap; // prevent links from randomly breaking onto new lines
 
   &:hover,
   &:focus {
-    @if $link-hover-decoration == underline {
-      text-decoration: none;
-    }
+    text-decoration: none;
   }
 
   // Illustrative icon on the left (.left-icon + .icon.left)

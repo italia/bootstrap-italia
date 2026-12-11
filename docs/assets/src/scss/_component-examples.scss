@@ -23,7 +23,7 @@
       padding-bottom: 0.75rem;
       background-color: rgba($primary, 0.75);
       border: 1px solid $primary;
-      color: $white;
+      color: var(--#{$prefix}color-text-inverse);
     }
 
     + .row {

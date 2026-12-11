@@ -886,6 +886,8 @@ Per fissare verticalmente il punto dell'elenco all'inizio del contenuto usa la c
 
 {% capture callout %}
 Il colore della sezione laterale legge i token di sfondo `--bsi-color-background-*`, come le utility `.bg-*`. Le classi `.point-aside-100`…`.point-aside-900` sono state rimosse. `.point-aside-info` resta, alias di `.point-aside-secondary`.
+
+Nelle card degli esempi è stata rimossa la classe `.it-card-related` dal `<footer>`: resta `.it-card-footer`.
 {% endcapture %}{% include callout-breaking.html content=callout version="3.0.0" type="danger" %}
 
 {% capture callout %}
