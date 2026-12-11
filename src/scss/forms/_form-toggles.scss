@@ -18,7 +18,7 @@
   --#{$prefix}toggle-track-width: 56px; // Controls the width of the toggle track.
   --#{$prefix}toggle-track-height: 32px; // Controls the height of the toggle track.
   --#{$prefix}toggle-track-border-radius: var(--#{$prefix}radius-rounded); // Controls the border radius of the track, using radius tokens.
-  --#{$prefix}toggle-track-background: var(--#{$prefix}color-background-secondary-light); // Controls the default background of the track, using color tokens.
+  --#{$prefix}toggle-track-background: var(--#{$prefix}color-slate-52); // Controls the default background of the track, using color tokens.
   --#{$prefix}toggle-track-checked-background: var(
     --#{$prefix}color-background-primary
   ); // Controls the background of the track when checked, using color tokens.
