@@ -2432,6 +2432,7 @@ Svolgi sempre test di usabilità con utenti che utilizzano tecnologie assistive 
 - La doppia classe `.card-profile` è stata sostituita da `.card-profile-content` per le card di tipo profilo e luogo.
 - Per le liste di card `.it-card-list` o di card collegate `list-group`, è consigliabile inserire nell'elemento `<ul>` l'attributo `role="list"` per ripristinare la semantica lista su Safari e VoiceOver (macOS/iOS).
 - Rimosso il componente card legacy (classi `.card`, deprecate) e la relativa documentazione `card-old`; migra alle classi `.it-card` documentate in questa pagina.
+- Nelle chip degli esempi è stata rimossa la classe `.chip-simple`, non più necessaria.
 {% endcapture %}{% include callout-breaking.html content=callout version="3.0.0" type="danger" %}
 
 {% capture callout %}

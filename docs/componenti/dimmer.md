@@ -467,6 +467,10 @@ const dimmer = new Dimmer(dimmerEl)
 ## Breaking change 
 
 {% capture callout %}
+- Nelle card degli esempi è stata rimossa la classe `.it-card-related` dal `<footer>`: resta `.it-card-footer`.
+{% endcapture %}{% include callout-breaking.html content=callout version="3.0.0" type="danger" %}
+
+{% capture callout %}
 Implementato negli esempi il nuovo componente card definito dalle classi `.it-card` e relativi modificatori.  
 
 Le classi legacy di Bootstrap `.card` sono ora deprecate ma **saranno mantenute nei fogli di stile fino al prossimo rilascio maggiore, per permettere una migrazione graduale**. 

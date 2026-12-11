@@ -269,6 +269,7 @@ Per aggiungere una serie di card all'interno di una Section si consiglia di util
 
 {% capture callout %}
 - Negli esempi sono stati rimossi dai contenitori delle colonne le classi di utility come `.pe-0`, `.pe-md-5` e `.font-serif`. 
+- Nelle card degli esempi è stata rimossa la classe `.it-card-related` dal `<footer>`: resta `.it-card-footer`.
 {% endcapture %}{% include callout-breaking.html version="3.0.0" content=callout type="danger" %}
 
 {% capture callout %}

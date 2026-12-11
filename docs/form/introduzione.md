@@ -500,5 +500,5 @@ La validazione con JustValidate, e le classi che applicano gli stili di validazi
 - La classe `just-validate-error-label` è stata sostituita dalle classi `form-feedback text-danger`.
 - La classe `just-validate-success-label` è stata sostituita dalle classi `form-feedback text-success`.
 - Di default, il plugin di JustValidate integrato in BootstrapItalia imposta `focusInvalidField` a `false` per evitare lo scroll del form al primo campo con errore.
-
+- Negli esempi le checkbox usano `<input>` e `<label>` senza le classi `.form-check-input` e `.form-check-label`, che in questa versione non hanno stili.
 {% endcapture %}{% include callout-breaking.html content=callout version="3.0.0" type="danger" %}

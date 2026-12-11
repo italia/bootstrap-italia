@@ -877,6 +877,11 @@ const carouselElements = elementList.forEach((element) => {
 ## Breaking change
 
 {% capture callout %}
+- Nelle card degli esempi è stata rimossa la classe `.it-card-related` dal `<footer>`: resta `.it-card-footer`.
+- Sono state rimosse dagli esempi le classi `.it-carousel-all`, `.it-header-block-title` (con il suo `<div>`) e `.no-after`, che in questa versione non hanno stili.
+{% endcapture %}{% include callout-breaking.html content=callout version="3.0.0" type="danger" %}
+
+{% capture callout %}
 Implementato negli esempi il nuovo componente card definito dalle classi `.it-card` e relativi modificatori. Il markup degli esempi e gli attributi per attivare il componente sono inoltre cambiati laddove c'è la necessità di gestire le altezze delle card con classi `.it-card-full-height` e/o la necessità di mostrarne le ombre `.shadow-`. 
 
 Le classi legacy di Bootstrap `.card` sono ora deprecate ma **saranno mantenute nei fogli di stile fino al prossimo rilascio maggiore, per permettere una migrazione graduale**. 
