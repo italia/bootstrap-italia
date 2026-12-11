@@ -109,6 +109,11 @@
     color: var(--#{$prefix}hero-text-color);
   }
 
+  // Space above the buttons also when the element before has no bottom margin
+  .it-hero-text-wrapper .it-btn-container {
+    margin-top: var(--#{$prefix}spacing-m);
+  }
+
   .it-hero-text-wrapper .it-category {
     display: block;
     margin-bottom: var(--#{$prefix}spacing-xxs);
@@ -137,6 +142,17 @@
 
   &.it-overlay.it-primary .img-responsive-wrapper:after {
     --#{$prefix}hero-overlay-background: var(--#{$prefix}overlay-background-primary);
+  }
+
+  // Screen filter: the image blends with the wrapper background instead of the overlay
+  &.it-overlay.it-filter .img-responsive-wrapper {
+    img {
+      mix-blend-mode: screen;
+    }
+
+    &:after {
+      display: none;
+    }
   }
 
   &.it-bottom-overlapping-content {

@@ -306,7 +306,7 @@
       position: relative;
 
       .pin-text {
-        font-size: 1rem;
+        font-size: var(--#{$prefix}font-size-3);
       }
     }
   }
