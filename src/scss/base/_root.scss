@@ -1,4 +1,3 @@
-@use 'sass:meta';
 @use 'config' as *;
 @use 'variables' as *;
 @use 'functions' as *;
@@ -12,33 +11,8 @@
 @use 'design-tokens-italia/dist/scss/_variables.scss' as tokens;
 
 :root {
-  // Note: Custom variable values only support SassScript inside `#{}`.
-
-  // @each $color, $value in $colors {
-  //   --#{$prefix}#{$color}: #{$value};
-  // }
-
-  // Fonts
-
-  // Note: Use `inspect` for lists so that quoted items keep the quotes.
-  // See https://github.com/sass/sass/issues/2383#issuecomment-336349172
-  // XXX TO DO double check if these are still needed with the new tokens structure
-  // --#{$prefix}font-sans-serif: #{meta.inspect($font-family-sans-serif)};
-  // --#{$prefix}font-monospace: #{meta.inspect($font-family-monospace)};
+  // Gradient of .bg-gradient
   --#{$prefix}gradient: #{$gradient};
-
-  // Root and body
-  // @if $font-size-root != null {
-  //   --#{$prefix}root-font-size: #{$font-size-root};
-  // }
-  // --#{$prefix}body-font-family: #{$font-family-base};
-  // --#{$prefix}body-font-weight: #{$font-weight-base};
-  // --#{$prefix}body-line-height: #{$line-height-base};
-  // --#{$prefix}body-color: #{$body-color};
-  // @if $body-text-align != null {
-  //   --#{$prefix}body-text-align: #{$body-text-align};
-  // }
-  // --#{$prefix}body-bg: #{$body-bg};
 
   // ----------------------------------------------------------- //
 
@@ -252,7 +226,6 @@
   --#{$prefix}color-background-success-active: #{tokens.$it-color-background-success-active}; // Success background for interactive elements in active and pressed state
   --#{$prefix}color-background-success-hover: #{tokens.$it-color-background-success-hover}; // Success background for interactive elements in hover state
   --#{$prefix}color-background-success-light: #{tokens.$it-color-background-success-light}; // Success background for sections and components with medium/long content; text can use any variant except inverse
-  // --#{$prefix}color-background-success-lighter: #{tokens.$it-color-background-success-lighter};
   --#{$prefix}color-background-success: #{tokens.$it-color-background-success}; // Success background for interactive elements or components; text must be inverse
   --#{$prefix}color-background-emphasis: #{tokens.$it-color-background-emphasis}; // Emphasis background, used to highlight specific page sections
   --#{$prefix}color-background-subtle: #{tokens.$it-color-background-subtle}; // Light background, used to define page sections
