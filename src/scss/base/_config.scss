@@ -54,13 +54,6 @@ $gray-disabled: hsl(210, 3%, 85%); // color-background-disabled
 
 // Light Greys A
 $lightgrey-a1: hsl(210, 3%, 85%); // progress-background-default
-$lightgrey-a3: hsl(210, 62%, 97%); // color-background-primary-lighter
-
-// Light Greys B
-$lightgrey-b1: hsl(210, 62%, 97%); // color-background-primary-lighter
-
-// Light Greys C
-$lightgrey-c2: hsl(210, 62%, 97%); // color-background-primary-lighter
 
 // ============================================================================
 // DESIGN TOKENS VARIABLES (valori diretti)
@@ -68,33 +61,10 @@ $lightgrey-c2: hsl(210, 62%, 97%); // color-background-primary-lighter
 
 // Text
 $color-text-muted: hsl(210, 17%, 44%); // color-slate-44
-$color-text-secondary: hsl(210, 33%, 28%); // color-slate-28
 
 // ============================================================================
 // COMPONENTI HSB ACCENT COLORS (numeri puri)
 // ============================================================================
-
-// Analoghi
-$analogue-1-h: 243;
-$analogue-1-s: 85;
-$analogue-1-b: 100;
-
-$analogue-2-h: 178;
-$analogue-2-s: 95;
-$analogue-2-b: 85;
-
-// Complementari e triadici
-$complementary-1-h: 351;
-$complementary-1-s: 75;
-$complementary-1-b: 97;
-
-$complementary-2-h: 36;
-$complementary-2-s: 100;
-$complementary-2-b: 100;
-
-$complementary-3-h: 159;
-$complementary-3-s: 100;
-$complementary-3-b: 81;
 
 // Neutral
 $neutral-1-h: 210;
