@@ -14,7 +14,7 @@ $_transfer-active-color: hsb(210, 85, 84); // was $primary-a5
 
 //mobile
 .it-transfer-wrapper {
-  border: $transfer-border;
+  border: 1px solid var(--#{$prefix}color-border-subtle);
   border-radius: var(--#{$prefix}radius-smooth);
 
   .transfer-scroll {
@@ -56,7 +56,7 @@ $_transfer-active-color: hsb(210, 85, 84); // was $primary-a5
 
     &:after {
       height: 1px;
-      background: $transfer-header-line-color;
+      background: var(--#{$prefix}color-border-subtle);
       width: $_transfer-header-line-w;
       content: '';
       display: block;
@@ -90,7 +90,7 @@ $_transfer-active-color: hsb(210, 85, 84); // was $primary-a5
     display: flex;
     width: $v-gap * 5;
     height: $v-gap * 5;
-    border: $transfer-border;
+    border: 1px solid var(--#{$prefix}color-border-subtle);
     border-radius: 50%;
     align-items: center;
     justify-content: center;
@@ -99,7 +99,7 @@ $_transfer-active-color: hsb(210, 85, 84); // was $primary-a5
     pointer-events: none;
 
     .icon {
-      fill: $transfer-header-line-color;
+      fill: var(--#{$prefix}color-border-subtle);
     }
 
     &.transfer,
@@ -131,7 +131,7 @@ $_transfer-active-color: hsb(210, 85, 84); // was $primary-a5
       display: inline-flex;
       width: $v-gap * 5;
       height: $v-gap * 5;
-      border: $transfer-border;
+      border: 1px solid var(--#{$prefix}color-border-subtle);
       border-radius: 100px;
       align-items: center;
       justify-content: center;

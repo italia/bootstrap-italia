@@ -20,7 +20,7 @@
 @media print {
   [type='checkbox'] {
     &:checked + label::before {
-      border-color: transparent $primary $primary transparent !important;
+      border-color: transparent var(--#{$prefix}color-border-primary) var(--#{$prefix}color-border-primary) transparent !important;
       opacity: 1 !important;
     }
 

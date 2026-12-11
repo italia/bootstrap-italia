@@ -29,7 +29,6 @@ $danger: $red-accessible;
 // ============================================================================
 
 $neutral-1-a8: hsb($neutral-1-h, $neutral-1-s - 30, $neutral-1-b + 14);
-$neutral-1-a3: hsb($neutral-1-h, $neutral-1-s - 68, $neutral-1-b + 49);
 $neutral-1-a2: hsb($neutral-1-h, $neutral-1-s - 71, $neutral-1-b + 56);
 $neutral-1-a1: hsb($neutral-1-h, $neutral-1-s - 73, $neutral-1-b + 63);
 
@@ -242,19 +241,13 @@ $zindex-sticky: 1020;
 $zindex-fixed: 1030;
 // scss-docs-end zindex-stack
 
-// Link and button colors
-$link-color: $primary;
-
+// Stretched link
 $stretched-link-pseudo-element: after;
 $stretched-link-z-index: 1;
 
 // Breadcrumbs
 $breadcrumb-divider: '/';
 $breadcrumb-divider-flipped: $breadcrumb-divider;
-
-// transfer
-$transfer-border: 1px solid $neutral-1-a3;
-$transfer-header-line-color: $neutral-1-a3;
 
 // Grid breakpoints
 // Define the minimum dimensions at which your layout will change,

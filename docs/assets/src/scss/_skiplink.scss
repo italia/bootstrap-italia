@@ -7,7 +7,7 @@
   display: block;
   padding: 1em;
   color: #fff;
-  background-color: $primary;
+  background-color: var(--#{$prefix}color-background-primary);
   outline: 0;
 
   .skiplink-text {
