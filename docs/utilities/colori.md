@@ -7,12 +7,7 @@ title: Colori
 description: Una serie di classi di utilità per applicare colori a testi e sfondi.
 ---
 
-{% capture callout %}
-
-#### Accessibilità
-
-Il colore è uno degli strumenti principali per la trasmissione delle informazioni, ma non dimenticare mai di affiancare all'uso del colore altri mezzi più espliciti. 
-{% endcapture %}{% include callout.html content=callout type="accessibility" %}
+{% include callout-warning-color-assistive-technologies.md %}
 
 Le classi di utilità `.text-*` e `.bg-*` leggono le **CSS custom properties** semantiche con prefisso `--bsi-`, le stesse che governano i colori di tutti i componenti. Se sovrascrivi un token su `:root`, le classi cambiano insieme ai componenti.
 
@@ -79,7 +74,14 @@ Allo stesso modo di quanto avviene per il testo, le classi `bg-*` permettono di 
 
 La classe `.bg-gradient` aggiunge al colore di sfondo un gradiente leggero, dal bianco semitrasparente in alto al trasparente in basso. Nel tuo CSS puoi usare lo stesso gradiente con `background-image: var(--bsi-gradient);`.
 
-{% include callout-warning-color-assistive-technologies.md %}
+{% comment %}Example name: Sfondo con gradiente{% endcomment %}
+{% capture example %}
+<div class="p-3 mb-2 bg-primary bg-gradient text-white">.bg-primary.bg-gradient</div>
+
+<div class="p-3 mb-2 bg-secondary bg-gradient text-white">.bg-secondary.bg-gradient</div>
+
+<div class="p-3 mb-2 bg-dark bg-gradient text-white">.bg-dark.bg-gradient</div>
+{% endcapture %}{% include example.html content=example %}
 
 ## Breaking change
 
