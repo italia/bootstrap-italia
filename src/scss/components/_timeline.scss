@@ -308,7 +308,7 @@ $_timeline-card-shadow: 0 2px 20px 0 rgba(0, 0, 0, 0.1); // was $card-shadow
       position: relative;
 
       .pin-text {
-        font-size: 1rem;
+        font-size: var(--#{$prefix}font-size-3);
       }
     }
   }
