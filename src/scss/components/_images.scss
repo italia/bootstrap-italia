@@ -2,7 +2,6 @@
 @use '../base/variables' as *;
 @use '../base/mixins/image' as *;
 @use '../base/mixins/breakpoints' as *;
-@use '../base/vendor/rfs' as *;
 
 // Component: images
 //
@@ -56,7 +55,7 @@ $_thumbnail-padding: 0.25rem;
 }
 
 .figure-caption {
-  @include font-size($figure-caption-font-size);
+  font-size: $figure-caption-font-size;
   color: $_figure-caption-color;
 }
 

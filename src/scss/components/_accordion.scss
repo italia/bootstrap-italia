@@ -61,7 +61,6 @@ $_accordion-minus: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/
   color: var(--#{$prefix}accordion-btn-color);
   text-align: left; // Reset button style
   overflow-anchor: none;
-  // @include font-size($font-size-base);
   border-radius: 0;
   @include transition(var(--#{$prefix}accordion-transition));
 

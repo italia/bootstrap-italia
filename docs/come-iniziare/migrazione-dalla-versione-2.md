@@ -109,11 +109,13 @@ Alcune corrispondenze frequenti:
 | `$header-slim-bg-color` | `--bsi-header-slim-background` |
 | `$card-link-color` | `--bsi-card-link-color` |
 | `$color-text-primary-hover` | `--bsi-color-link-hover` |
+| `$font-sizes`, `$h1-font-size`…`$h6-font-size` | `--bsi-heading-1-font-size`…`--bsi-heading-6-font-size` |
 
 Sono stati rimossi anche mixin e funzioni che non venivano più usati:
 
 - mixin: `alert-variant`, `button-variant`, `button-outline-variant`, `button-size`, `color-scheme`, `gradient-x`, `gradient-y`, `gradient-directional`, `gradient-x-three-colors`, `gradient-y-three-colors`, `gradient-radial`, `pagination-size`, `resizable`, `text-emphasis-variant`, `table-variant`, `deprecate`, `form-validation-state`, `form-validation-state-selector`, `box-shadow`, `gradient-bg`, `border-radius`, `border-top-radius`, `border-end-radius`, `border-bottom-radius`, `border-start-radius`, `border-top-start-radius`, `border-top-end-radius`, `border-bottom-end-radius`, `border-bottom-start-radius` (scrivi le proprietà `border-*-radius` con le custom properties `--bsi-radius-*`);
-- funzioni: `color-hover`, `hsb-with-brightness-modifier`, `map-get-multiple`, `map-merge-multiple`, `url-friendly-color`, `varify`, `valid-radius`.
+- funzioni: `color-hover`, `hsb-with-brightness-modifier`, `map-get-multiple`, `map-merge-multiple`, `url-friendly-color`, `varify`, `valid-radius`;
+- RFS (Responsive Font Size), per intero: i mixin `rfs`, `font-size`, `padding`, `margin` e le varianti per lato (`padding-top`, `margin-bottom` e le altre), le funzioni `rfs-value` e `rfs-fluid-value`, le variabili `$rfs-*` e l'opzione `rfs` delle voci di `$utilities`. Scrivi la proprietà direttamente; per una dimensione fluida usa `clamp()`.
 
 Restano i mixin documentati in [Organizzare gli spazi]({{ site.baseurl }}/docs/organizzare-gli-spazi/introduzione/) e [Display]({{ site.baseurl }}/docs/organizzare-gli-spazi/display/): `media-breakpoint-only`, `media-breakpoint-between`, `visually-hidden-focusable`.
 
@@ -134,6 +136,7 @@ Alcuni file Sass della versione 2 non ci sono più nella versione 3. Se il tuo p
 | `components/_toasts.scss` | Componente rimosso: usa [Notification]({{ site.baseurl }}/docs/componenti/notification/) |
 | `components/_pager.scss`, `forms/_labels.scss`, `forms/_form-range.scss`, `forms/_floating-labels.scss` | Nessun file corrispondente |
 | `base/mixins/_alert.scss`, `_border-radius.scss`, `_box-shadow.scss`, `_buttons.scss`, `_color-scheme.scss`, `_deprecate.scss`, `_forms.scss`, `_pagination.scss`, `_resize.scss`, `_table-variants.scss`, `_text-emphasis.scss` | Mixin rimossi, elencati sopra |
+| `base/vendor/_rfs.scss` | RFS rimosso, vedi sopra |
 
 Le classi definite solo nei file senza corrispondente, come `.form-range` e `.col-form-label`, nella versione 3 non hanno stili.
 
@@ -163,6 +166,21 @@ Bootstrap Italia 3 adotta convenzioni chiare per distinguere classi CSS e variab
 
 - **Select personalizzata (bootstrap-select)**: non ci sono più gli stili di `.bootstrap-select-wrapper` e `.bootstrap-select`, con le regole collegate su `.btn-light`. Il plugin e il suo markup non facevano parte della libreria già dalla versione 2 e questi stili non erano documentati. Usa la [select]({{ site.baseurl }}/docs/form/select/) nativa o l'[autocompletamento]({{ site.baseurl }}/docs/form/autocompletamento/).
 - **Offcanvas**: non ci sono più gli stili di `.offcanvas` e delle classi collegate (`.offcanvas-start`, `-end`, `-top`, `-bottom`, `-header`, `-body`, `-title`, `-backdrop` e le varianti responsive `.offcanvas-sm`…`-xxl`), comprese le regole di `.offcanvas` dentro `.navbar-expand-*`. Il componente veniva da Bootstrap, non era documentato e non fa parte del Design system .italia. Per un pannello laterale usa la [modale laterale]({{ site.baseurl }}/docs/componenti/modale/#allineamento-a-sinistra) (`.modal-dialog-left` o `.modal-dialog-right` in `.modal.it-dialog-scrollable`) o, con Dev Kit Italia, `it-modal` con `position="left"` o `"right"`. Per il menu dell'header usa la [navbar]({{ site.baseurl }}/docs/menu-di-navigazione/header/) con il menu mobile.
+
+### Dimensioni del testo `.fs-1`…`.fs-6`
+
+Le classi `.fs-1`…`.fs-6` impostano solo la dimensione del carattere e la prendono dai token dei titoli: `.fs-N` vale `var(--bsi-heading-N-font-size)`, la stessa dimensione di `.hN`. Nella versione 2 seguivano la scala di Bootstrap e da `.fs-1` a `.fs-4` erano fluide sotto 1200px. Sotto 576px `.fs-1`…`.fs-4` diventano più grandi; da 576px tutte le classi sono un gradino più grandi.
+
+| Classe | Versione 2, a 375px | Versione 2, da 1200px | Versione 3, sotto 576px | Versione 3, da 576px |
+|---|---|---|---|---|
+| `.fs-1` | circa 28px | 40px | 40px | 48px |
+| `.fs-2` | circa 25px | 32px | 32px | 40px |
+| `.fs-3` | circa 23px | 28px | 28px | 32px |
+| `.fs-4` | circa 22px | 24px | 24px | 28px |
+| `.fs-5` | 20px | 20px | 20px | 24px |
+| `.fs-6` | 16px | 16px | 16px | 18px |
+
+Interlinea, peso e margini restano quelli dell'elemento: se il testo deve avere anche l'aspetto di un titolo usa `.h1`…`.h6`. Controlla le pagine che usano `.fs-1`…`.fs-4` su schermi piccoli.
 
 ## Breaking change componenti
 Il markup e i css di molti componenti sono cambiati. Consulta le schede di documentazione dettagliata di ogni componente e fai riferimento al paragrafo "Breaking changes" per approfondire i cambiamenti al markup.
