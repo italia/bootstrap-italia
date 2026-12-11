@@ -18,19 +18,6 @@
   //   --#{$prefix}#{$color}: #{$value};
   // }
 
-  @each $color, $value in $theme-colors {
-    --#{$prefix}#{$color}: #{$value};
-  }
-
-  @each $color, $value in $theme-colors-rgb {
-    --#{$prefix}#{$color}-rgb: #{$value};
-  }
-
-  // --#{$prefix}white-rgb: #{to-rgb($white)};
-  // --#{$prefix}black-rgb: #{to-rgb($black)};
-  // --#{$prefix}body-color-rgb: #{to-rgb($body-color)};
-  // --#{$prefix}body-bg-rgb: #{to-rgb($body-bg)};
-
   // Fonts
 
   // Note: Use `inspect` for lists so that quoted items keep the quotes.
@@ -71,9 +58,13 @@
   --#{$prefix}color-slate-52: #{tokens.$it-color-slate-52}; // Neutral color
   --#{$prefix}color-slate-62: #{tokens.$it-color-slate-62}; // Neutral color
   --#{$prefix}color-slate-85: #{tokens.$it-color-slate-85}; // Neutral color
-  // Only the palette colors that components read directly. For the other
-  // Design Tokens Italia colors, install design-tokens-italia and use its
-  // CSS custom properties (--it-color-*).
+  --#{$prefix}color-black: #{tokens.$it-color-black-100}; // Black, for backdrops and the .text-black and .bg-black utilities
+  --#{$prefix}color-white: #{tokens.$it-color-white}; // White
+  --#{$prefix}black: var(--#{$prefix}color-black); // Alias of --#{$prefix}color-black
+  --#{$prefix}white: var(--#{$prefix}color-white); // Alias of --#{$prefix}color-white
+  // Only the palette colors that components read directly, plus black and
+  // white. For the other Design Tokens Italia colors, install
+  // design-tokens-italia and use its CSS custom properties (--it-color-*).
 
   // Spacing
   --#{$prefix}spacing-3xl: #{tokens.$it-spacing-3xl}; // 3-extra-large value of the spacing scale (96px / 6rem)

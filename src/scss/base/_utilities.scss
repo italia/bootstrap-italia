@@ -598,40 +598,20 @@ $utilities: map.merge(
     'color': (
         property: color,
         class: text,
-        local-vars: (
-          'text-opacity': 1,
-        ),
         values: map.merge(
             $utilities-text-colors,
             (
-              'secondary': $color-text-secondary,
-              'muted': $text-muted,
-              'black-50': rgba($black, 0.5),
-              // deprecated
-              'white-50': rgba($white, 0.5),
-              // deprecated
+              'body': var(--#{$prefix}color-text-base),
+              'muted': var(--#{$prefix}color-text-muted),
               'reset': inherit,
             )
           ),
       ),
-    'text-opacity': (
-      css-var: true,
-      class: text-opacity,
-      values: (
-        25: 0.25,
-        50: 0.5,
-        75: 0.75,
-        100: 1,
-      ),
-    ),
     // scss-docs-end utils-color
     // scss-docs-start utils-bg-color
     'background-color': (
         property: background-color,
         class: bg,
-        local-vars: (
-          'bg-opacity': 1,
-        ),
         values: map.merge(
             $utilities-bg-colors,
             (
@@ -639,17 +619,6 @@ $utilities: map.merge(
             )
           ),
       ),
-    'bg-opacity': (
-      css-var: true,
-      class: bg-opacity,
-      values: (
-        10: 0.1,
-        25: 0.25,
-        50: 0.5,
-        75: 0.75,
-        100: 1,
-      ),
-    ),
     // scss-docs-end utils-bg-color
     'gradient': (
         property: background-image,

@@ -10,7 +10,7 @@ Puoi aggiungere rapidamente un'ombreggiatura nella parte sottostante un elemento
 
 {% comment %}Example name: Varianti di profondità{% endcomment %}
 {% capture example %}
-<div class="shadow-none p-3 mb-5 bg-light">Nessuna ombra</div>
+<div class="shadow-none p-3 mb-5 bg-light border">Nessuna ombra</div>
 <div class="shadow-sm p-3 mb-5 bg-white">Ombra piccola</div>
 <div class="shadow-md p-3 mb-5 bg-white">Ombra media</div>
 <div class="shadow-lg p-3 mb-5 bg-white">Ombra grande</div>
