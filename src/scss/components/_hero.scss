@@ -139,6 +139,17 @@
     --#{$prefix}hero-overlay-background: var(--#{$prefix}overlay-background-primary);
   }
 
+  // Screen filter: the image blends with the wrapper background instead of the overlay
+  &.it-overlay.it-filter .img-responsive-wrapper {
+    img {
+      mix-blend-mode: screen;
+    }
+
+    &:after {
+      display: none;
+    }
+  }
+
   &.it-bottom-overlapping-content {
     margin-bottom: var(--#{$prefix}hero-overlap-negative-spacing);
     .it-hero-text-wrapper {
