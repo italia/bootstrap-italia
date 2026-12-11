@@ -1,8 +1,6 @@
 @use '../base/config' as *;
 @use '../base/variables' as *;
 @use '../base/mixins/border-radius' as *;
-// @use '../base/mixins/box-shadow' as *;
-@use '../base/mixins/gradients' as *;
 // @use '../base/mixins/transition' as *;
 // @use '../base/vendor/rfs' as *;
 
@@ -81,7 +79,7 @@
   .nav-link.active,
   .show > .nav-link {
     color: var(--#{$prefix}nav-pills-link-active-color);
-    @include gradient-bg(var(--#{$prefix}nav-pills-link-active-bg));
+    background-color: var(--#{$prefix}nav-pills-link-active-bg);
   }
 }
 

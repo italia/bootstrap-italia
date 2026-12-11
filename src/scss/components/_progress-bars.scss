@@ -1,7 +1,6 @@
 @use '../base/config' as *;
 @use '../base/variables' as *;
 @use '../base/mixins/border-radius' as *;
-@use '../base/mixins/box-shadow' as *;
 @use '../base/mixins/gradients' as *;
 @use '../base/mixins/transition' as *;
 @use '../base/mixins/breakpoints' as *;
@@ -83,7 +82,6 @@ $_progress-bar-animation-timing: 1s linear infinite;
   overflow: hidden; // force rounded corners by cropping it
   background-color: var(--#{$prefix}progress-bg);
   @include border-radius(var(--#{$prefix}progress-border-radius));
-  @include box-shadow(var(--#{$prefix}progress-box-shadow));
   height: var(--#{$prefix}progress-height);
   box-shadow: none;
 
