@@ -438,7 +438,7 @@ const inputPsw = new InputPassword(inputPswElement, options);
 ## Dimensioni
 La input di base ha una dimensione media che non necessita alcuna classe aggiuntiva.
 
-Per modificare questa dimensione, è possibile utilizzare le classi `.form-control-lg` o `.form-control-sm` applicandole sull'elemento `<input>`. La variante grande è alta 48px. La variante piccola riduce la grandezza del carattere e la spaziatura, l'altezza resta quella di base (40px); per un campo più basso si può ridichiarare `--bsi-form-control-height` sulla classe `.form-control-sm`.
+Per modificare questa dimensione, è possibile utilizzare le classi `.form-control-lg` o `.form-control-sm` applicandole sull'elemento `<input>`. La variante grande è alta 48px. La variante piccola usa un carattere di 16px, più piccolo di quello di base solo dove il testo cresce a 18px (da 576px); altezza (40px) e spaziatura restano quelle di base. Per un campo più basso si può ridichiarare `--bsi-form-control-height` sulla classe `.form-control-sm`.
 
 {% comment %}Example name: Varianti di dimensione {% endcomment %}
 {% capture example %}
