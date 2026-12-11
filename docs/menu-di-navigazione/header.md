@@ -1117,13 +1117,12 @@ Al menu di navigazione principale può essere aggiunto anche un menu di navigazi
 
 ### Versione chiara
 
-Nella versione light è consigliabile aggiungere la classe `.it-shadow` al tag `<div class="it-header-wrapper">`.  
-Verrà creata un'ombra per enfatizzare l'Header rispetto alla pagina in cui è contenuto.
+Per la versione chiara aggiungi la classe `.theme-light` alle sezioni dell'header (`.it-header-slim-wrapper`, `.it-header-center-wrapper`, `.it-header-navbar-wrapper`).
 
 {% comment %}Example name: Header completa, variante chiara{% endcomment %}
 {% capture example %}
 
-<header class="it-header-wrapper it-shadow">
+<header class="it-header-wrapper">
   <div class="it-header-slim-wrapper theme-light">
     <div class="container-xxl">
       <div class="row">

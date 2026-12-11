@@ -237,7 +237,7 @@ Anche in questo caso, nonostante il componente ottimizzi la visualizzazione dell
 <form method="post" action="" enctype="multipart/form-data">
   <ul class="upload-pictures-wall" role="list">
     <li>
-      <input type="file" name="upload5" id="upload5" class="upload pictures-wall" multiple="multiple" />
+      <input type="file" name="upload5" id="upload5" class="upload" multiple="multiple" />
       <label for="upload5">
         <svg class="icon icon-sm" aria-hidden="true"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-plus"></use></svg>
         <span>Carica foto</span>
@@ -262,7 +262,7 @@ Anche in questo caso, nonostante il componente ottimizzi la visualizzazione dell
       </div>
     </li>
     <li>
-      <input type="file" name="upload6" id="upload6" class="upload pictures-wall" multiple="multiple" />
+      <input type="file" name="upload6" id="upload6" class="upload" multiple="multiple" />
       <label for="upload6">
         <svg class="icon icon-sm" aria-hidden="true"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-plus"></use></svg>
         <span>Carica foto</span>

@@ -93,14 +93,14 @@ Gli esempi includono sempre il codice HTML per elementi globali come il `.contai
           </ul>
           <span class="steppers-index" aria-hidden="true">2/6</span>
         </div>
-        <div class="steppers-content mb-3" aria-live="polite">
+        <div class="mb-3" aria-live="polite">
           <!-- Esempio START -->
           <p>Contenuto di esempio dello step corrente</p>
           <!-- Esempio END -->
         </div>
         <nav class="steppers-nav mb-3">
-          <button type="button" class="btn btn-icon btn-outline-primary btn-sm steppers-btn-prev"><svg class="icon icon-sm icon-primary"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-chevron-left"></use></svg>Indietro</button>
-          <button type="button" class="btn btn-icon btn-primary btn-sm steppers-btn-next">Avanti <svg class="icon icon-sm icon-inverse"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-chevron-right"></use></svg></button>
+          <button type="button" class="btn btn-icon btn-outline-primary btn-sm"><svg class="icon icon-sm icon-primary"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-chevron-left"></use></svg>Indietro</button>
+          <button type="button" class="btn btn-icon btn-primary btn-sm">Avanti <svg class="icon icon-sm icon-inverse"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-chevron-right"></use></svg></button>
         </nav>
       </div>
     </div>
@@ -218,19 +218,19 @@ La Progress bar è quella nativa di Bootstrap 5 ed è contenuta in un elemento `
 {% comment %}Example name: Indicatore di progresso con barra{% endcomment %}
 {% capture example %}
 <div class="steppers mobile-examples">
-  <div class="steppers-content" aria-live="polite">
+  <div aria-live="polite">
     <!-- Esempio START -->
     <p>Contenuto di esempio dello step corrente</p>
     <!-- Esempio END -->
   </div>
   <nav class="steppers-nav">
-    <button type="button" class="btn btn-icon btn-outline-primary btn-sm steppers-btn-prev"><svg class="icon icon-sm icon-primary"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-chevron-left"></use></svg>Indietro</button>
+    <button type="button" class="btn btn-icon btn-outline-primary btn-sm"><svg class="icon icon-sm icon-primary"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-chevron-left"></use></svg>Indietro</button>
     <div class="steppers-progress">
       <div class="progress">
         <div class="progress-bar" role="progressbar" style="width: 33%" aria-valuenow="33" aria-valuemin="0" aria-valuemax="100"></div>
       </div>
     </div>
-    <button type="button" class="btn btn-icon btn-primary btn-sm steppers-btn-next">Avanti<svg class="icon icon-sm icon-inverse"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-chevron-right"></use></svg></button>
+    <button type="button" class="btn btn-icon btn-primary btn-sm">Avanti<svg class="icon icon-sm icon-inverse"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-chevron-right"></use></svg></button>
   </nav>
 </div>
 {% endcapture %}{% include example.html content=example %}
@@ -250,13 +250,13 @@ Per ragioni di accessibilità, i `<li>` devono contenere uno `<span>` con classe
 {% comment %}Example name: Indicatore di progresso con pallini{% endcomment %}
 {% capture example %}
 <div class="steppers mobile-examples">
-  <div class="steppers-content" aria-live="polite">
+  <div aria-live="polite">
     <!-- Esempio START -->
     <p>Contenuto di esempio dello step corrente</p>
     <!-- Esempio END -->
   </div>
   <nav class="steppers-nav">
-    <button type="button" class="btn btn-icon btn-outline-primary btn-sm steppers-btn-prev"><svg class="icon icon-sm icon-primary"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-chevron-left"></use></svg>Indietro</button>
+    <button type="button" class="btn btn-icon btn-outline-primary btn-sm"><svg class="icon icon-sm icon-primary"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-chevron-left"></use></svg>Indietro</button>
     <ul class="steppers-dots" role="list">
       <li class="done"><span class="visually-hidden">Step 1 di 6 - Confermato</span></li>
       <li class="done"><span class="visually-hidden">Step 2 di 6 - Confermato</span></li>
@@ -265,7 +265,7 @@ Per ragioni di accessibilità, i `<li>` devono contenere uno `<span>` con classe
       <li><span class="visually-hidden">Step 5 di 6</span></li>
       <li><span class="visually-hidden">Step 6 di 6</span></li>
     </ul>
-    <button type="button" class="btn btn-icon btn-primary btn-sm steppers-btn-next">Avanti<svg class="icon icon-sm icon-inverse"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-chevron-right"></use></svg></button>
+    <button type="button" class="btn btn-icon btn-primary btn-sm">Avanti<svg class="icon icon-sm icon-inverse"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-chevron-right"></use></svg></button>
   </nav>
 </div>
 {% endcapture %}{% include example.html content=example %}
@@ -277,14 +277,14 @@ Per ragioni di accessibilità, i `<li>` devono contenere uno `<span>` con classe
 {% comment %}Example name: Salvataggio progresso{% endcomment %}
 {% capture example %}
 <div class="steppers mobile-examples">
-  <div class="steppers-content" aria-live="polite">
+  <div aria-live="polite">
     <!-- Esempio START -->
     <p>Contenuto di esempio dello step corrente</p>
     <!-- Esempio END -->
   </div>
   <nav class="steppers-nav">
-    <button type="button" class="btn btn-icon btn-outline-primary btn-sm steppers-btn-prev"><svg class="icon icon-sm icon-primary"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-chevron-left"></use></svg>Indietro</button>
-    <button type="button" class="btn btn-icon btn-primary btn-sm steppers-btn-next">Avanti<svg class="icon icon-sm icon-inverse"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-chevron-right"></use></svg></button>
+    <button type="button" class="btn btn-icon btn-outline-primary btn-sm"><svg class="icon icon-sm icon-primary"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-chevron-left"></use></svg>Indietro</button>
+    <button type="button" class="btn btn-icon btn-primary btn-sm">Avanti<svg class="icon icon-sm icon-inverse"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-chevron-right"></use></svg></button>
   </nav>
   <div class="steppers-save d-flex border-top pt-3 mt-2">
     <div class="text-lg-end mb-2 mb-lg-0 me-lg-3">
@@ -303,13 +303,13 @@ Su dispositivi mobili è possibile sostituire il pulsante "Avanti" con un pulsan
 {% comment %}Example name: Conferma degli step{% endcomment %}
 {% capture example %}
 <div class="steppers mobile-examples">
-  <div class="steppers-content" aria-live="polite">
+  <div aria-live="polite">
     <!-- Esempio START -->
     <p>Contenuto di esempio dello step corrente</p>
     <!-- Esempio END -->
   </div>
   <nav class="steppers-nav">
-    <button type="button" class="btn btn-icon btn-outline-primary btn-sm steppers-btn-prev"><svg class="icon icon-sm icon-primary"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-chevron-left"></use></svg>Indietro</button>
+    <button type="button" class="btn btn-icon btn-outline-primary btn-sm"><svg class="icon icon-sm icon-primary"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-chevron-left"></use></svg>Indietro</button>
     <button type="button" class="btn btn-icon btn-primary btn-sm steppers-btn-confirm">Conferma</button>
   </nav>
 </div>
@@ -330,14 +330,14 @@ Per ottenere una versione scura degli Stepper è sufficiente aggiungere la class
     </ul>
     <span class="steppers-index" aria-hidden="true">2/6</span>
   </div>
-  <div class="steppers-content" aria-live="polite">
+  <div aria-live="polite">
     <!-- Esempio START -->
     <p>Contenuto di esempio dello step corrente</p>
     <!-- Esempio END -->
   </div>
   <nav class="steppers-nav">
-    <button type="button" class="btn btn-icon btn-outline-primary btn-sm steppers-btn-prev"><svg class="icon icon-sm icon-inverse"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-chevron-left"></use></svg>Indietro</button>
-    <button type="button" class="btn btn-icon btn-outline-primary btn-sm steppers-btn-next">Avanti<svg class="icon icon-sm icon-inverse"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-chevron-right"></use></svg></button>
+    <button type="button" class="btn btn-icon btn-outline-primary btn-sm"><svg class="icon icon-sm icon-inverse"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-chevron-left"></use></svg>Indietro</button>
+    <button type="button" class="btn btn-icon btn-outline-primary btn-sm">Avanti<svg class="icon icon-sm icon-inverse"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-chevron-right"></use></svg></button>
   </nav>
 </div>
 {% endcapture %}{% include example.html content=example %}

@@ -54,7 +54,7 @@ La label con il numero di stelle dev'essere contenuta in uno `<span>` semplice.
 
 {% comment %}Example name: Con etichetta{% endcomment %}
 {% capture example %}
-<fieldset class="rating rating-label">
+<fieldset class="rating">
   <legend><span class="visually-hidden">Valutazione</span> <span>4 stelle</span> <span class="visually-hidden">su 5</span></legend>
   <input type="radio" id="star1b" name="ratingB" value="1" />
   <label class = "full" for="star1b">

@@ -318,7 +318,7 @@ Di seguito un esempio di form validato con Just Validate.
       <input type="text" class="form-control" id="validationCustomUsername" required>
     </div>
     <div class="form-group col-md-3">
-      <label class="input-number-label active " for="validationAge">Età (minimo 18 anni)</label>
+      <label class="active" for="validationAge">Età (minimo 18 anni)</label>
       <input type="number" data-bs-input class="form-control" id="validationAge" value="18" min="18" step="1" required>
     </div>
   </div>

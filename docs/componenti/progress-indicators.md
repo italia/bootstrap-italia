@@ -163,7 +163,7 @@ Non dimenticare il testo esplicativo dedicato agli Screen Reader all'interno di 
 {% comment %}Example name: Barra di progresso, con etichetta{% endcomment %}
 {% capture example %}
 
-<div class="progress-bar-wrapper">
+<div>
   <div class="progress-bar-label"><span class="visually-hidden">Progresso </span>35%</div>
   <div class="progress">
     <div class="progress-bar" role="progressbar" style="width: 50%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100" aria-label="Caricamento"></div>
