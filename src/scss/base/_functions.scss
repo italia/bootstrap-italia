@@ -10,24 +10,7 @@
 //
 // Utility mixins and functions for evaluating source code across our variables, maps, and mixins.
 
-// Colors
-@function to-rgb($value) {
-  @return color.channel($value, 'red', $space: rgb), color.channel($value, 'green', $space: rgb), color.channel($value, 'blue', $space: rgb);
-}
-
 // stylelint-disable scss/dollar-variable-pattern
-@function rgba-css-var($identifier, $target) {
-  @if $identifier == 'body' and $target == 'bg' {
-    @return rgba(var(--#{$prefix}#{$identifier}-bg-rgb), var(--#{$prefix}#{$target}-opacity));
-  }
-
-  @if $identifier == 'body' and $target == 'text' {
-    @return rgba(var(--#{$prefix}#{$identifier}-color-rgb), var(--#{$prefix}#{$target}-opacity));
-  } @else {
-    @return rgba(var(--#{$prefix}#{$identifier}-rgb), var(--#{$prefix}#{$target}-opacity));
-  }
-}
-
 // Applies an opacity custom property (`--{prefix}{target}-opacity`) to a color that has no
 // RGB channels, such as a semantic token: color-mix() with transparent. At opacity 1 the
 // color is unchanged. Browsers without color-mix() need a fallback (see utilities/_api.scss).
@@ -116,75 +99,12 @@
 }
 
 // scss-docs-start color-functions
-// Tint a color: mix a color with white
-@function tint-color($color, $weight) {
-  @return color.mix(white, $color, $weight);
-}
-
 // Shade a color: mix a color with black
 @function shade-color($color, $weight) {
   @return color.mix(black, $color, $weight);
 }
 
-// Shade the color if the weight is positive, else tint it
-@function shift-color($color, $weight) {
-  @if $weight > 0 {
-    @return shade-color($color, $weight);
-  } @else {
-    @return tint-color($color, -$weight);
-  }
-}
-
 // scss-docs-end color-functions
-
-// Return valid calc
-@function add($value1, $value2, $return-calc: true) {
-  @if $value1 == null {
-    @return $value2;
-  }
-
-  @if $value2 == null {
-    @return $value1;
-  }
-
-  @if meta.type-of($value1) == number and meta.type-of($value2) == number and math.compatible($value1, $value2) {
-    @return $value1 + $value2;
-  }
-
-  @if $return-calc == true {
-    @return calc(#{$value1} + #{$value2});
-  } @else {
-    @return $value1 + string.unquote(' + ') + $value2;
-  }
-}
-
-@function subtract($value1, $value2, $return-calc: true) {
-  @if $value1 == null and $value2 == null {
-    @return null;
-  }
-
-  @if $value1 == null {
-    @return -$value2;
-  }
-
-  @if $value2 == null {
-    @return $value1;
-  }
-
-  @if meta.type-of($value1) == number and meta.type-of($value2) == number and math.compatible($value1, $value2) {
-    @return $value1 - $value2;
-  }
-
-  @if meta.type-of($value2) != number {
-    $value2: string.unquote('(') + $value2 + string.unquote(')');
-  }
-
-  @if $return-calc == true {
-    @return calc(#{$value1} - #{$value2});
-  } @else {
-    @return $value1 + string.unquote(' - ') + $value2;
-  }
-}
 
 @function divide($dividend, $divisor, $precision: 10) {
   $sign: 0;
