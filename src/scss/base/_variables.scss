@@ -116,232 +116,22 @@ $theme-colors: map.merge(
 );
 
 // ============================================================================
-// ACCENT COLORS CON HSB
-// ============================================================================
-
-// Analoghi
-$analogue-1: hsb($analogue-1-h, $analogue-1-s, $analogue-1-b);
-$analogue-2: hsb($analogue-2-h, $analogue-2-s, $analogue-2-b);
-
-// Complementari
-$complementary-1: hsb($complementary-1-h, $complementary-1-s, $complementary-1-b);
-$complementary-2: hsb($complementary-2-h, $complementary-2-s, $complementary-2-b);
-$complementary-3: hsb($complementary-3-h, $complementary-3-s, $complementary-3-b);
-
-// Neutral
-$neutral-1: hsb($neutral-1-h, $neutral-1-s, $neutral-1-b);
-$neutral-2: hsb($neutral-2-h, $neutral-2-s, $neutral-2-b);
-
-// Light Greys (altri valori letterali)
-$lightgrey-a2: #edf5fc;
-$lightgrey-a4: #f5f9fc;
-$lightgrey-b2: #ebf2fa;
-$lightgrey-b3: #edf4fa;
-$lightgrey-b4: #f2f6fa;
-$lightgrey-c1: #f7f9fa;
-
-// ============================================================================
 // PRIMARY COLOR VARIATIONS (tutte usano hsb)
 // ============================================================================
 
 //-------------------------Tinta e ombre---------------------------------
-$primary-a12: hsb($primary-h, $primary-s, 20);
-$primary-a11: hsb($primary-h, $primary-s, 30);
-$primary-a10: hsb($primary-h, $primary-s, 40);
-$primary-a9: hsb($primary-h, $primary-s, 50);
-$primary-a8: hsb($primary-h, $primary-s, 60);
-$primary-a7: hsb($primary-h, $primary-s, 70);
-$primary-a6: hsb($primary-h, $primary-s, 80);
 $primary-a5: hsb($primary-h, $primary-s - 15, 84);
-$primary-a4: hsb($primary-h, $primary-s - 30, 88);
-$primary-a3: hsb($primary-h, $primary-s - 45, 92);
-$primary-a2: hsb($primary-h + 1, $primary-s - 60, 96);
-$primary-a1: hsb($primary-h, $primary-s - 75, 99);
-
-//-------------------------Toni------------------------------------------
-$primary-b1: hsb($primary-h, $primary-s, $primary-b);
-$primary-b2: hsb($primary-h, $primary-s - 10, $primary-b - 10);
-$primary-b3: hsb($primary-h, $primary-s - 20, $primary-b - 20);
-$primary-b4: hsb($primary-h, $primary-s - 30, $primary-b - 30);
-$primary-b5: hsb($primary-h, $primary-s - 40, $primary-b - 40);
-$primary-b6: hsb($primary-h, $primary-s - 50, $primary-b - 50);
-$primary-b7: hsb($primary-h, $primary-s - 60, $primary-b - 60);
-$primary-b8: hsb($primary-h, $primary-s - 70, $primary-b - 70);
-
-//-------------------------Saturazione------------------------------------------
-$primary-c1: hsb($primary-h, $primary-s - calc($primary-s * 90 / 100), $primary-b + calc($primary-b * 20 / 100));
-$primary-c2: hsb($primary-h, $primary-s - calc($primary-s * 80 / 100), $primary-b + calc($primary-b * 20 / 100));
-$primary-c3: hsb($primary-h, $primary-s - calc($primary-s * 70 / 100), $primary-b + calc($primary-b * 20 / 100));
-$primary-c4: hsb($primary-h, $primary-s - calc($primary-s * 60 / 100), $primary-b + calc($primary-b * 20 / 100));
-$primary-c5: hsb($primary-h, $primary-s - calc($primary-s * 50 / 100), $primary-b + calc($primary-b * 20 / 100));
-$primary-c6: hsb($primary-h, $primary-s - calc($primary-s * 40 / 100), $primary-b + calc($primary-b * 20 / 100));
-$primary-c7: hsb($primary-h, $primary-s - calc($primary-s * 30 / 100), $primary-b + calc($primary-b * 20 / 100));
-$primary-c8: hsb($primary-h, $primary-s - calc($primary-s * 20 / 100), $primary-b + calc($primary-b * 20 / 100));
-$primary-c9: hsb($primary-h, $primary-s - calc($primary-s * 10 / 100), $primary-b + calc($primary-b * 20 / 100));
-$primary-c10: hsb($primary-h, $primary-s, $primary-b + calc($primary-b * 20 / 100));
-$primary-c11: hsb($primary-h, $primary-s, $primary-b + calc($primary-b * 10 / 100));
-$primary-c12: hsb($primary-h, $primary-s, $primary-b);
-
-// ============================================================================
-// ACCENT COLORS VARIATIONS (tutti con hsb)
-// ============================================================================
-
-// ANALOGUE 1
-$analogue-1-a12: hsb($analogue-1-h, $analogue-1-s, 20);
-$analogue-1-a11: hsb($analogue-1-h, $analogue-1-s, 30);
-$analogue-1-a10: hsb($analogue-1-h, $analogue-1-s, 40);
-$analogue-1-a9: hsb($analogue-1-h, $analogue-1-s, 50);
-$analogue-1-a8: hsb($analogue-1-h, $analogue-1-s, 60);
-$analogue-1-a7: hsb($analogue-1-h, $analogue-1-s, 70);
-$analogue-1-a6: hsb($analogue-1-h, $analogue-1-s, 80);
-$analogue-1-a5: hsb($analogue-1-h, $analogue-1-s - 15, 84);
-$analogue-1-a4: hsb($analogue-1-h, $analogue-1-s - 30, 88);
-$analogue-1-a3: hsb($analogue-1-h, $analogue-1-s - 45, 92);
-$analogue-1-a2: hsb($analogue-1-h, $analogue-1-s - 60, 96);
-$analogue-1-a1: hsb($analogue-1-h, $analogue-1-s - 75, 100);
-
-$analogue-1-b1: hsb($analogue-1-h, $analogue-1-s, $analogue-1-b);
-$analogue-1-b2: hsb($analogue-1-h, $analogue-1-s - 10, $analogue-1-b - 10);
-$analogue-1-b3: hsb($analogue-1-h, $analogue-1-s - 20, $analogue-1-b - 20);
-$analogue-1-b4: hsb($analogue-1-h, $analogue-1-s - 30, $analogue-1-b - 30);
-$analogue-1-b5: hsb($analogue-1-h, $analogue-1-s - 40, $analogue-1-b - 40);
-$analogue-1-b6: hsb($analogue-1-h, $analogue-1-s - 50, $analogue-1-b - 50);
-$analogue-1-b7: hsb($analogue-1-h, $analogue-1-s - 60, $analogue-1-b - 60);
-$analogue-1-b8: hsb($analogue-1-h, $analogue-1-s - 70, $analogue-1-b - 70);
-
-// ANALOGUE 2
-$analogue-2-a12: hsb($analogue-2-h, $analogue-2-s, 20);
-$analogue-2-a11: hsb($analogue-2-h, $analogue-2-s, 30);
-$analogue-2-a10: hsb($analogue-2-h, $analogue-2-s, 40);
-$analogue-2-a9: hsb($analogue-2-h, $analogue-2-s, 50);
-$analogue-2-a8: hsb($analogue-2-h, $analogue-2-s, 60);
-$analogue-2-a7: hsb($analogue-2-h, $analogue-2-s, 70);
-$analogue-2-a6: hsb($analogue-2-h, $analogue-2-s, 80);
-$analogue-2-a5: hsb($analogue-2-h, $analogue-2-s - 15, 84);
-$analogue-2-a4: hsb($analogue-2-h, $analogue-2-s - 30, 88);
-$analogue-2-a3: hsb($analogue-2-h, $analogue-2-s - 45, 92);
-$analogue-2-a2: hsb($analogue-2-h, $analogue-2-s - 60, 96);
-$analogue-2-a1: hsb($analogue-2-h, $analogue-2-s - 75, 100);
-
-$analogue-2-b1: hsb($analogue-2-h, $analogue-2-s, $analogue-2-b);
-$analogue-2-b2: hsb($analogue-2-h, $analogue-2-s - 10, $analogue-2-b - 10);
-$analogue-2-b3: hsb($analogue-2-h, $analogue-2-s - 20, $analogue-2-b - 20);
-$analogue-2-b4: hsb($analogue-2-h, $analogue-2-s - 30, $analogue-2-b - 30);
-$analogue-2-b5: hsb($analogue-2-h, $analogue-2-s - 40, $analogue-2-b - 40);
-$analogue-2-b6: hsb($analogue-2-h, $analogue-2-s - 50, $analogue-2-b - 50);
-$analogue-2-b7: hsb($analogue-2-h, $analogue-2-s - 60, $analogue-2-b - 60);
-$analogue-2-b8: hsb($analogue-2-h, $analogue-2-s - 70, $analogue-2-b - 70);
-
-// COMPLEMENTARY 1
-$complementary-1-a12: hsb($complementary-1-h, $complementary-1-s, 20);
-$complementary-1-a11: hsb($complementary-1-h, $complementary-1-s, 30);
-$complementary-1-a10: hsb($complementary-1-h, $complementary-1-s, 40);
-$complementary-1-a9: hsb($complementary-1-h, $complementary-1-s, 50);
-$complementary-1-a8: hsb($complementary-1-h, $complementary-1-s, 60);
-$complementary-1-a7: hsb($complementary-1-h, $complementary-1-s, 70);
-$complementary-1-a6: hsb($complementary-1-h, $complementary-1-s, 80);
-$complementary-1-a5: hsb($complementary-1-h, $complementary-1-s - 15, 84);
-$complementary-1-a4: hsb($complementary-1-h, $complementary-1-s - 30, 88);
-$complementary-1-a3: hsb($complementary-1-h, $complementary-1-s - 45, 92);
-$complementary-1-a2: hsb($complementary-1-h, $complementary-1-s - 60, 96);
-$complementary-1-a1: hsb($complementary-1-h, $complementary-1-s - 75, 100);
-
-$complementary-1-b1: hsb($complementary-1-h, $complementary-1-s, $complementary-1-b);
-$complementary-1-b2: hsb($complementary-1-h, $complementary-1-s - 10, $complementary-1-b - 10);
-$complementary-1-b3: hsb($complementary-1-h, $complementary-1-s - 20, $complementary-1-b - 20);
-$complementary-1-b4: hsb($complementary-1-h, $complementary-1-s - 30, $complementary-1-b - 30);
-$complementary-1-b5: hsb($complementary-1-h, $complementary-1-s - 40, $complementary-1-b - 40);
-$complementary-1-b6: hsb($complementary-1-h, $complementary-1-s - 50, $complementary-1-b - 50);
-$complementary-1-b7: hsb($complementary-1-h, $complementary-1-s - 60, $complementary-1-b - 60);
-$complementary-1-b8: hsb($complementary-1-h, $complementary-1-s - 70, $complementary-1-b - 70);
-
-// COMPLEMENTARY 2
-$complementary-2-a12: hsb($complementary-2-h, $complementary-2-s, 20);
-$complementary-2-a11: hsb($complementary-2-h, $complementary-2-s, 30);
-$complementary-2-a10: hsb($complementary-2-h, $complementary-2-s, 40);
-$complementary-2-a9: hsb($complementary-2-h, $complementary-2-s, 50);
-$complementary-2-a8: hsb($complementary-2-h, $complementary-2-s, 60);
-$complementary-2-a7: hsb($complementary-2-h, $complementary-2-s, 70);
-$complementary-2-a6: hsb($complementary-2-h, $complementary-2-s, 80);
-$complementary-2-a5: hsb($complementary-2-h, $complementary-2-s - 15, 84);
-$complementary-2-a4: hsb($complementary-2-h, $complementary-2-s - 30, 88);
-$complementary-2-a3: hsb($complementary-2-h, $complementary-2-s - 45, 92);
-$complementary-2-a2: hsb($complementary-2-h, $complementary-2-s - 60, 96);
-$complementary-2-a1: hsb($complementary-2-h, $complementary-2-s - 75, 100);
-
-$complementary-2-b1: hsb($complementary-2-h, $complementary-2-s, $complementary-2-b);
-$complementary-2-b2: hsb($complementary-2-h, $complementary-2-s - 10, $complementary-2-b - 10);
-$complementary-2-b3: hsb($complementary-2-h, $complementary-2-s - 20, $complementary-2-b - 20);
-$complementary-2-b4: hsb($complementary-2-h, $complementary-2-s - 30, $complementary-2-b - 30);
-$complementary-2-b5: hsb($complementary-2-h, $complementary-2-s - 40, $complementary-2-b - 40);
-$complementary-2-b6: hsb($complementary-2-h, $complementary-2-s - 50, $complementary-2-b - 50);
-$complementary-2-b7: hsb($complementary-2-h, $complementary-2-s - 60, $complementary-2-b - 60);
-$complementary-2-b8: hsb($complementary-2-h, $complementary-2-s - 70, $complementary-2-b - 70);
-
-// COMPLEMENTARY 3
-$complementary-3-a12: hsb($complementary-3-h, $complementary-3-s, 20);
-$complementary-3-a11: hsb($complementary-3-h, $complementary-3-s, 30);
-$complementary-3-a10: hsb($complementary-3-h, $complementary-3-s, 40);
-$complementary-3-a9: hsb($complementary-3-h, $complementary-3-s, 50);
-$complementary-3-a8: hsb($complementary-3-h, $complementary-3-s, 60);
-$complementary-3-a7: hsb($complementary-3-h, $complementary-3-s, 70);
-$complementary-3-a6: hsb($complementary-3-h, $complementary-3-s, 80);
-$complementary-3-a5: hsb($complementary-3-h, $complementary-3-s - 15, 84);
-$complementary-3-a4: hsb($complementary-3-h, $complementary-3-s - 30, 88);
-$complementary-3-a3: hsb($complementary-3-h, $complementary-3-s - 45, 92);
-$complementary-3-a2: hsb($complementary-3-h, $complementary-3-s - 60, 96);
-$complementary-3-a1: hsb($complementary-3-h, $complementary-3-s - 75, 100);
-
-$complementary-3-b1: hsb($complementary-3-h, $complementary-3-s, $complementary-3-b);
-$complementary-3-b2: hsb($complementary-3-h, $complementary-3-s - 10, $complementary-3-b - 10);
-$complementary-3-b3: hsb($complementary-3-h, $complementary-3-s - 20, $complementary-3-b - 20);
-$complementary-3-b4: hsb($complementary-3-h, $complementary-3-s - 30, $complementary-3-b - 30);
-$complementary-3-b5: hsb($complementary-3-h, $complementary-3-s - 40, $complementary-3-b - 40);
-$complementary-3-b6: hsb($complementary-3-h, $complementary-3-s - 50, $complementary-3-b - 50);
-$complementary-3-b7: hsb($complementary-3-h, $complementary-3-s - 60, $complementary-3-b - 60);
-$complementary-3-b8: hsb($complementary-3-h, $complementary-3-s - 70, $complementary-3-b - 70);
 
 // ============================================================================
 // NEUTRAL COLOR VARIATIONS
 // ============================================================================
 
-$neutral-1-a10: hsb($neutral-1-h, $neutral-1-s, $neutral-1-b);
-$neutral-1-a9: hsb($neutral-1-h, $neutral-1-s - 20, $neutral-1-b + 7);
 $neutral-1-a8: hsb($neutral-1-h, $neutral-1-s - 30, $neutral-1-b + 14);
-$neutral-1-a7: hsb($neutral-1-h, $neutral-1-s - 40, $neutral-1-b + 21);
-$neutral-1-a6: hsb($neutral-1-h, $neutral-1-s - 50, $neutral-1-b + 28);
-$neutral-1-a5: hsb($neutral-1-h, $neutral-1-s - 60, $neutral-1-b + 35);
-$neutral-1-a4: hsb($neutral-1-h, $neutral-1-s - 64, $neutral-1-b + 42);
 $neutral-1-a3: hsb($neutral-1-h, $neutral-1-s - 68, $neutral-1-b + 49);
 $neutral-1-a2: hsb($neutral-1-h, $neutral-1-s - 71, $neutral-1-b + 56);
 $neutral-1-a1: hsb($neutral-1-h, $neutral-1-s - 73, $neutral-1-b + 63);
 
-$neutral-2-b1: hsb($neutral-2-h, $neutral-2-s, $neutral-2-b);
-$neutral-2-b2: hsb($neutral-2-h, $neutral-2-s, $neutral-2-b - 15);
-$neutral-2-b3: hsb($neutral-2-h, $neutral-2-s, $neutral-2-b - 30);
-$neutral-2-b4: hsb($neutral-2-h, $neutral-2-s, $neutral-2-b - 45);
-$neutral-2-b5: hsb($neutral-2-h, $neutral-2-s - 1, $neutral-2-b - 60);
-$neutral-2-b6: hsb($neutral-2-h, $neutral-2-s + 2, $neutral-2-b - 75);
-$neutral-2-b7: hsb($neutral-2-h, $neutral-2-s + 4, $neutral-2-b - 90);
-
 $neutral-2-a1: hsb($neutral-2-h, $neutral-2-s, $neutral-2-b);
-$neutral-2-a2: hsb($neutral-2-h, $neutral-2-s + 3, $neutral-2-b - 15);
-$neutral-2-a3: hsb($neutral-2-h, $neutral-2-s + 2, $neutral-2-b - 30);
-$neutral-2-a4: hsb($neutral-2-h, $neutral-2-s + 2, $neutral-2-b - 45);
-$neutral-2-a5: hsb($neutral-2-h, $neutral-2-s + 2, $neutral-2-b - 60);
-$neutral-2-a6: hsb($neutral-2-h, $neutral-2-s + 2, $neutral-2-b - 75);
-$neutral-2-a7: hsb($neutral-2-h, $neutral-2-s + 4, $neutral-2-b - 85);
-
-// ============================================================================
-// DESIGN TOKENS CHE USANO VARIABILI
-// ============================================================================
-
-$color-background-muted: $gray-100; // color-gray-96
-$color-text-base: $gray-900; // color-gray-10
-
-// Icons
-$icon-primary: $primary;
-$icon-secondary: $secondary;
 
 // Other vars ===============================================================
 
@@ -377,10 +167,6 @@ $spacers: (
 ) !default;
 // scss-docs-end spacer-variables-maps
 
-// scss-docs-start box-shadow-variables
-$box-shadow: 0 0.5rem 1rem rgba($black, 0.15);
-// scss-docs-end box-shadow-variables
-
 $component-active-bg: $primary;
 
 // Gradient
@@ -406,12 +192,7 @@ $position-values: (
 //
 // Settings for the `<body>` element.
 
-$body-bg: $white;
 $body-color: $gray-900;
-
-// Links
-//
-// Style anchor elements.
 
 // Components
 //
@@ -454,15 +235,6 @@ $hr-border-color: null; // Allows for inherited colors
 $hr-border-width: $border-width;
 $hr-opacity: 0.25;
 
-// scss-docs-start headings-variables
-$headings-color: null;
-// scss-docs-end headings-variables
-
-// Border Radius - using pixels instead or rems as it has to be consistent across devices
-$border-radius-lg: 8px;
-
-// =======
-
 // Grid columns
 // Set the number of columns and specify the width of the gutters.
 $grid-columns: 12 !default;
@@ -497,11 +269,7 @@ $aspect-ratios: (
   '21x9': calc(9 / 21 * 100%),
 );
 
-//ratio
-
 // Text
-$font-family-serif: 'Lora', Georgia, serif;
-$font-family-sans-serif: 'Titillium Web', 'Titillium Sans Pro', Geneva, Tahoma, sans-serif;
 $text-muted: $color-text-muted;
 $line-height-base: 1.5;
 $line-height-sm: 1.25;
@@ -612,27 +380,16 @@ $progress-height: 16px;
 // z-index
 // scss-docs-start zindex-stack
 $zindex-cookiebar: 1100;
-$zindex-dropdown: 1000;
 $zindex-sticky: 1020;
 $zindex-fixed: 1030;
-$zindex-modal-backdrop: 1050;
-$zindex-modal: 1055;
-$zindex-popover: 1070;
-$zindex-tooltip: 1080;
 // scss-docs-end zindex-stack
 
 // Link and button colors
 $link-color: $primary;
-$link-shade-percentage: 20%;
 $link-hover-decoration: underline;
 
 $stretched-link-pseudo-element: after;
 $stretched-link-z-index: 1;
-
-// Image thumbnails
-
-// scss-docs-start thumbnail-variables
-// scss-docs-end thumbnail-variables
 
 // Figures
 
@@ -643,21 +400,6 @@ $figure-caption-font-size: $small-font-size;
 // Breadcrumbs
 $breadcrumb-divider: '/';
 $breadcrumb-divider-flipped: $breadcrumb-divider;
-
-// Pagination
-
-// scss-docs-start pagination-variables
-$pagination-font-size: $font-size-base;
-$pagination-border-width: $border-width;
-$pagination-margin-start: ($pagination-border-width * -1);
-
-$pagination-transition:
-  color 0.15s ease-in-out,
-  background-color 0.15s ease-in-out,
-  border-color 0.15s ease-in-out,
-  box-shadow 0.15s ease-in-out;
-
-// scss-docs-end pagination-variables
 
 // scss-docs-start accordion-variables
 $accordion-color: $body-color; // Sass variable because of $accordion-button-icon
@@ -678,35 +420,13 @@ $accordion-button-active-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3
 // Dropdown
 $dropdown-padding-y: 0.5rem;
 
-// scss-docs-end dropdown-variables
-
-//Navigation
-
-// scss-docs-end navbar-variables
-
-//navscroll dark theme mobile
-$navscroll-dark-text-color: $white;
-
 //cards
 $card-shadow: 0 2px 20px 0 rgba(0, 0, 0, 0.1);
-// Carousel
-$crs-dots-dimension: $v-gap * 2;
-
 // transfer
 $transfer-border: 1px solid $neutral-1-a3;
 $transfer-descr-color: $neutral-1-a8;
 $transfer-header-line-color: $neutral-1-a3;
 $transfer-height: 240px;
-
-//Timeline
-$timeline-width: 4px;
-$timeline-padding: 12px;
-$timeline-pin-size: $v-gap * 3;
-$timeline-pin-background: hsl(210, 100%, 20%); // color-blue-20
-$timeline-pin-circle-size: 48px;
-$timeline-pin-circle-border: $v-gap solid $white;
-$timeline-content-padding: 18px 18px 18px 40px;
-$timeline-content-padding-reverse: 18px 40px 18px 18px;
 
 // Grid breakpoints
 // Define the minimum dimensions at which your layout will change,
@@ -774,29 +494,3 @@ $container-max-widths: (
 @include _assert-ascending($container-max-widths, '$container-max-widths');
 
 $container-padding-x: $grid-gutter-width;
-
-// Popovers
-
-// scss-docs-start popover-variables
-$popover-font-size: $font-size-sm;
-$popover-bg: $white;
-$popover-max-width: 276px;
-$popover-border-width: $border-width;
-$popover-border-color: var(--#{$prefix}border-color-translucent);
-$popover-border-radius: $border-radius-lg;
-$popover-inner-border-radius: subtract($popover-border-radius, $popover-border-width);
-$popover-box-shadow: $box-shadow;
-
-$popover-header-font-size: $font-size-base;
-$popover-header-bg: shade-color($popover-bg, 6%);
-$popover-header-color: $headings-color;
-$popover-header-padding-y: 0.5rem;
-$popover-header-padding-x: $spacer;
-
-$popover-body-color: $body-color;
-$popover-body-padding-y: $spacer;
-$popover-body-padding-x: $spacer;
-
-$popover-arrow-width: 1rem;
-$popover-arrow-height: 0.5rem;
-// scss-docs-end popover-variables
