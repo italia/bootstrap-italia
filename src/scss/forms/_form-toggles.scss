@@ -1,4 +1,3 @@
-@use 'sass:color';
 @use '../base/config' as *;
 @use '../base/variables' as *;
 @use '../base/mixins/focus' as *;
@@ -30,7 +29,11 @@
   --#{$prefix}toggle-knob-offset: 4px; // Controls the top and left offset of the knob inside the track.
   --#{$prefix}toggle-knob-border-radius: 50%; // Controls the border radius of the knob.
   --#{$prefix}toggle-knob-background: var(--#{$prefix}color-background-inverse); // Controls the background color of the knob, using color tokens.
-  --#{$prefix}toggle-knob-shadow-color: #{color.adjust($primary, $alpha: -0.85)}; // Controls the shadow/aura color behind the knob.
+  --#{$prefix}toggle-knob-shadow-color: color-mix(
+    in srgb,
+    var(--#{$prefix}color-background-primary) 15%,
+    transparent
+  ); // Controls the shadow/aura color behind the knob.
   --#{$prefix}toggle-knob-disabled-background: var(
     --#{$prefix}color-background-secondary
   ); // Controls the background of the knob when disabled, using color tokens.

@@ -51,7 +51,7 @@
       color: $gray-800;
 
       &:hover {
-        color: $primary;
+        color: var(--#{$prefix}color-link);
         background-color: transparent;
       }
     }
@@ -59,7 +59,7 @@
     > .active > a,
     > .active:hover > a {
       font-weight: 600;
-      color: $primary;
+      color: var(--#{$prefix}color-link);
       background-color: transparent;
     }
   }
