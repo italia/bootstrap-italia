@@ -34,7 +34,7 @@ $_progress-bar-animation-timing: 1s linear infinite;
 @if $enable-transitions {
   @keyframes progress-bar-stripes {
     0% {
-      background-position-x: $progress-height;
+      background-position-x: calc(var(--#{$prefix}progress-height) * 4);
     }
   }
 }

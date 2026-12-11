@@ -43,7 +43,7 @@ $_cookiebar-btn-color: hsb(210, 5, 95); // was $neutral-2-a1
   p {
     font-size: 1rem;
     line-height: 1.25em;
-    color: $white;
+    color: var(--#{$prefix}color-text-inverse);
     margin-bottom: 0;
     br {
       display: none;
@@ -61,7 +61,7 @@ $_cookiebar-btn-color: hsb(210, 5, 95); // was $neutral-2-a1
     background: transparent;
     border: none;
     padding: 0;
-    color: $white;
+    color: var(--#{$prefix}color-text-inverse);
     letter-spacing: 0.1em;
     font-weight: 600;
     text-transform: uppercase;

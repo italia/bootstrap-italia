@@ -55,7 +55,7 @@ $_thumbnail-padding: 0.25rem;
 }
 
 .figure-caption {
-  font-size: $small-font-size;
+  font-size: var(--#{$prefix}caption-font-size);
   color: $_figure-caption-color;
 }
 
