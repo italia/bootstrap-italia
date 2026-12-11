@@ -10,6 +10,8 @@ Le breadcrumbs (in italiano: briciole di pane) mostrano la pagina corrente e dan
 
 Nelle breadcrumbs c'è la possibilità di scegliere il carattere da usare come separatore inserendolo all'interno del tag `<span class="separator">`.
 
+Il contenitore è un elemento `<nav>` con classe `.breadcrumb-container`, che racchiude la lista `.breadcrumb`. La classe non aggiunge stili: serve a identificare il contenitore.
+
 {% capture callout %}
 
 #### Accessibilità
