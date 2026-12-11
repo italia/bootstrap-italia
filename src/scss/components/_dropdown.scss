@@ -304,19 +304,13 @@
   border: 0; // For `<button>`s
   background-color: transparent; // For `<button>`s
   text-align: inherit; // For `<button>`s
-  @if $link-decoration == none {
-    text-decoration: null;
-  } @else {
-    text-decoration: none;
-  }
+  text-decoration: none;
 
   white-space: nowrap; // prevent links from randomly breaking onto new lines
 
   &:hover,
   &:focus {
-    @if $link-hover-decoration == underline {
-      text-decoration: none;
-    }
+    text-decoration: none;
   }
 
   // Illustrative icon on the left (.left-icon + .icon.left)

@@ -121,9 +121,6 @@ $border-widths: (
 
 $font-family-base: var(--#{$prefix}font-sans-serif);
 
-// $font-size-root affects the value of `rem`, which is used for as well font sizes, paddings, and margins
-// $font-size-base affects the font size of the body text
-$font-size-root: null;
 $font-size-base: 1rem; // Assumes the browser default, typically `16px`
 $font-size-sm: $font-size-base * 0.875;
 $font-size-lg: $font-size-base * 1.25;
@@ -185,9 +182,6 @@ $line-height-lg: 2;
 // Paragraphs
 $small-font-size: 0.875rem;
 
-// Links
-$link-decoration: underline;
-
 // Input
 
 $input-btn-padding-x: 0.75rem;
@@ -203,10 +197,8 @@ $input-btn-font-size-sm: $font-size-sm;
 $input-btn-font-size-lg: $font-size-lg;
 
 $input-disabled-bg: $gray-disabled;
-$input-border-width: 0;
 
 // Buttons
-$btn-border-width: 0;
 $btn-focus-box-shadow: $input-btn-focus-box-shadow;
 
 // Forms
@@ -293,7 +285,6 @@ $zindex-fixed: 1030;
 
 // Link and button colors
 $link-color: $primary;
-$link-hover-decoration: underline;
 
 $stretched-link-pseudo-element: after;
 $stretched-link-z-index: 1;
