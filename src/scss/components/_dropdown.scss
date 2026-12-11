@@ -1,7 +1,6 @@
 @use 'sass:map';
 @use '../base/config' as *;
 @use '../base/variables' as *;
-@use '../base/mixins/border-radius' as *;
 @use '../base/mixins/caret' as *;
 @use '../base/mixins/breakpoints' as *;
 @use '../base/vendor/rfs' as *;
@@ -95,11 +94,13 @@
   @if $dropdown-padding-y == 0 {
     > .dropdown-item:first-child,
     > li:first-child .dropdown-item {
-      @include border-top-radius(var(--#{$prefix}dropdown-inner-border-radius));
+      border-top-left-radius: var(--#{$prefix}dropdown-inner-border-radius);
+      border-top-right-radius: var(--#{$prefix}dropdown-inner-border-radius);
     }
     > .dropdown-item:last-child,
     > li:last-child .dropdown-item {
-      @include border-bottom-radius(var(--#{$prefix}dropdown-inner-border-radius));
+      border-bottom-right-radius: var(--#{$prefix}dropdown-inner-border-radius);
+      border-bottom-left-radius: var(--#{$prefix}dropdown-inner-border-radius);
     }
   }
 

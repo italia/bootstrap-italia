@@ -1,6 +1,5 @@
 @use '../base/config' as *;
 @use '../base/variables' as *;
-@use '../base/mixins/border-radius' as *;
 // @use '../base/mixins/transition' as *;
 // @use '../base/vendor/rfs' as *;
 
@@ -67,7 +66,7 @@
   .nav-link {
     border: 0;
     background: none;
-    @include border-radius(var(--#{$prefix}nav-pills-border-radius));
+    border-radius: var(--#{$prefix}nav-pills-border-radius);
 
     &:disabled {
       border-color: transparent;

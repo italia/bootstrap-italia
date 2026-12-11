@@ -1,5 +1,4 @@
 @use '../base/config' as *;
-@use '../base/mixins/border-radius' as *;
 @use '../base/mixins/reset-text' as *;
 
 // Component: popover
@@ -167,7 +166,8 @@
   color: var(--#{$prefix}popover-header-color);
   background-color: var(--#{$prefix}popover-header-bg);
   border-bottom: var(--#{$prefix}popover-border-width) solid var(--#{$prefix}popover-border-color);
-  @include border-top-radius(var(--#{$prefix}popover-inner-border-radius));
+  border-top-left-radius: var(--#{$prefix}popover-inner-border-radius);
+  border-top-right-radius: var(--#{$prefix}popover-inner-border-radius);
 
   &:empty {
     display: none;
@@ -193,7 +193,7 @@
   background-color: var(--#{$prefix}popover-bg);
   background-clip: padding-box;
   border: var(--#{$prefix}popover-border-width) solid var(--#{$prefix}popover-border-color);
-  @include border-radius(var(--#{$prefix}popover-border-radius));
+  border-radius: var(--#{$prefix}popover-border-radius);
   box-shadow: var(--#{$prefix}popover-box-shadow);
 
   &.bs-popover-top {

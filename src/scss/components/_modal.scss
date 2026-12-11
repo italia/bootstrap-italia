@@ -1,7 +1,6 @@
 @use 'sass:map';
 @use '../base/config' as *;
 @use '../base/variables' as *;
-@use '../base/mixins/border-radius' as *;
 @use '../base/mixins/breakpoints' as *;
 @use '../base/mixins/transition' as *;
 @use '../base/mixins/backdrop' as *;
@@ -112,7 +111,7 @@
   background-color: var(--#{$prefix}modal-bg);
   pointer-events: auto; // counteract the pointer-events: none; in the .modal-dialog
   background-clip: padding-box;
-  @include border-radius(var(--#{$prefix}modal-border-radius));
+  border-radius: var(--#{$prefix}modal-border-radius);
 }
 
 // Modal background
@@ -151,7 +150,8 @@
   padding: 0 var(--#{$prefix}modal-padding) var(--#{$prefix}modal-padding);
   border-top: var(--#{$prefix}modal-footer-border-width) solid var(--#{$prefix}modal-footer-border-color);
   background-color: var(--#{$prefix}modal-footer-bg);
-  @include border-bottom-radius(var(--#{$prefix}modal-inner-border-radius));
+  border-bottom-right-radius: var(--#{$prefix}modal-inner-border-radius);
+  border-bottom-left-radius: var(--#{$prefix}modal-inner-border-radius);
 
   &.modal-footer-shadow {
     padding-top: calc(var(--#{$prefix}modal-padding) - var(--#{$prefix}spacing-xxs));
@@ -222,12 +222,12 @@
       .modal-content {
         height: 100%;
         border: 0;
-        @include border-radius(0);
+        border-radius: 0;
       }
 
       .modal-header,
       .modal-footer {
-        @include border-radius(0);
+        border-radius: 0;
       }
 
       .modal-body {
@@ -329,7 +329,7 @@
         height: 100%;
         max-height: 100%;
         overflow: hidden;
-        @include border-radius(0);
+        border-radius: 0;
 
         .modal-header {
           flex-shrink: 0;

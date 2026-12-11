@@ -1,6 +1,5 @@
 @use '../base/config' as *;
 @use '../base/variables' as *;
-@use '../base/mixins/border-radius' as *;
 @use '../base/mixins/image' as *;
 @use '../base/mixins/breakpoints' as *;
 @use '../base/vendor/rfs' as *;
@@ -15,6 +14,7 @@
 
 $_figure-caption-color: hsl(0, 0%, 32%); // was $gray-600
 $_thumbnail-border-color: var(--#{$prefix}border-color);
+$_thumbnail-border-radius: 4px; // was $border-radius
 $_thumbnail-border-width: 1px; // was $border-width
 $_thumbnail-padding: 0.25rem;
 
@@ -40,7 +40,7 @@ $_thumbnail-padding: 0.25rem;
   padding: $_thumbnail-padding;
   background-color: var(--#{$prefix}color-background-inverse);
   border: $_thumbnail-border-width solid $_thumbnail-border-color;
-  @include border-radius($thumbnail-border-radius);
+  border-radius: $_thumbnail-border-radius;
 
   // Keep them at most 100% wide
   @include img-fluid();
