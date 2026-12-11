@@ -90,9 +90,12 @@ L'interlinea è impostata con il rapporto di  `1.2` per tutte le intestazioni.
 <h6 class="no_toc">Intestazione di tipo h6</h6>
 {% endcapture %}{% include example.html content=example %}
 
-Nel caso in cui si voglia presentare il testo nello stesso stile delle
-intestazioni, ma non sia possibile utilizzare l'elemento HTML appropriato,
-sono disponibili anche classi di tipo `.h1`, `.h2`, `.h3`, `.h4`, `.h5`, `.h6`.
+Se un testo deve avere l'aspetto di un'intestazione ma non è possibile usare l'elemento HTML corrispondente, sono disponibili due gruppi di classi:
+
+- `.h1`…`.h6` applicano lo stile completo dell'intestazione: dimensione, peso, interlinea e margini;
+- `.fs-1`…`.fs-6` cambiano solo la dimensione del carattere, presa dal token dell'intestazione corrispondente (`.fs-N` vale `var(--bsi-heading-N-font-size)`). Interlinea, peso e margini restano quelli dell'elemento.
+
+Le classi cambiano solo l'aspetto: per le tecnologie assistive il testo non diventa un'intestazione. Se il testo è un titolo di sezione, usa l'elemento `<h1>`…`<h6>` del livello giusto.
 
 {% comment %}Example name: Stili intestazioni{% endcomment %}
 {% capture example %}
@@ -102,6 +105,13 @@ sono disponibili anche classi di tipo `.h1`, `.h2`, `.h3`, `.h4`, `.h5`, `.h6`.
 <p class="h4">Testo con classe .h4</p>
 <p class="h5">Testo con classe .h5</p>
 <p class="h6">Testo con classe .h6</p>
+{% endcapture %}{% include example.html content=example %}
+
+{% comment %}Example name: Dimensione dei titoli{% endcomment %}
+{% capture example %}
+<p class="fs-1">Testo con la dimensione di h1</p>
+<p class="fs-3">Testo con la dimensione di h3</p>
+<p class="fs-6">Testo con la dimensione di h6</p>
 {% endcapture %}{% include example.html content=example %}
 
 Queste le dimensioni nel dettaglio (dimensione del testo, peso del font e interlinea):
