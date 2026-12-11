@@ -461,7 +461,7 @@ Le voci del menu su mobile hanno sempre sfondo bianco e link nel colore primario
                   <div class="dropdown-menu" role="region" aria-labelledby="megamenu-1">
                     <div class="megamenu-content">
                       <div class="row">
-                        <div class="col-xs-12 col-lg-4 px-0">
+                        <div class="col-12 col-lg-4 px-0">
                           <div class="row">
                             <div class="col-12 it-vertical it-description pb-lg-3">
                               <div class="description-content px-4 ps-sm-5 ms-3">
@@ -607,7 +607,7 @@ Per modificare il colore di sfondo e testi di Header Nav bisogna aggiungere la c
                   <div class="dropdown-menu" role="region" aria-labelledby="megamenu-2">
                     <div class="megamenu-content">
                       <div class="row">
-                        <div class="col-xs-12 col-lg-4 px-0">
+                        <div class="col-12 col-lg-4 px-0">
                           <div class="row">
                             <div class="col-12 it-vertical it-description pb-lg-3">
                               <div class="description-content px-4 ps-sm-5 ms-3">
@@ -746,7 +746,7 @@ Per modificare il colore di sfondo e testi di Header Nav bisogna aggiungere la c
                   <div class="dropdown-menu" role="region" aria-labelledby="megamenu-4">
                     <div class="megamenu-content">
                       <div class="row">
-                        <div class="col-xs-12 col-lg-4 px-0">
+                        <div class="col-12 col-lg-4 px-0">
                           <div class="row">
                             <div class="col-12 it-vertical it-description pb-lg-3">
                               <div class="description-content px-4 ps-sm-5 ms-3">
@@ -1025,7 +1025,7 @@ Al menu di navigazione principale può essere aggiunto anche un menu di navigazi
                       <div class="dropdown-menu" role="region" aria-labelledby="megamenu-5">
                         <div class="megamenu-content">
                           <div class="row">
-                            <div class="col-xs-12 col-lg-4 px-0">
+                            <div class="col-12 col-lg-4 px-0">
                               <div class="row">
                                 <div class="col-12 it-vertical it-description pb-lg-3">
                                   <div class="description-content px-4 ps-sm-5 ms-3">
@@ -1262,7 +1262,7 @@ Verrà creata un'ombra per enfatizzare l'Header rispetto alla pagina in cui è c
                       <div class="dropdown-menu" role="region" aria-labelledby="megamenu-6">
                         <div class="megamenu-content">
                           <div class="row">
-                            <div class="col-xs-12 col-lg-4 px-0">
+                            <div class="col-12 col-lg-4 px-0">
                               <div class="row">
                                 <div class="col-12 it-vertical it-description pb-lg-3">
                                   <div class="description-content px-4 ps-sm-5 ms-3">

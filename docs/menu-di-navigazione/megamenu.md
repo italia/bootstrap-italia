@@ -58,7 +58,7 @@ Permette di includere **immagine e testo descrittivo** per una introduzione ai c
             <div class="dropdown-menu" role="region" aria-labelledby="megamenu-completo-A1">
               <div class="megamenu-content">
                 <div class="row">
-                  <div class="col-xs-12 col-lg-4 px-0">
+                  <div class="col-12 col-lg-4 px-0">
                     <div class="row">
                       <div class="col-12 it-vertical it-description pb-lg-3">
                         <div class="description-content px-2 ms-1">
@@ -143,7 +143,7 @@ Permette di includere **immagine e testo descrittivo** per una introduzione ai c
             <div class="dropdown-menu" role="region" aria-labelledby="megamenu-completo-A2">
               <div class="megamenu-content">
                 <div class="row">
-                  <div class="col-xs-12 col-lg-4 px-0">
+                  <div class="col-12 col-lg-4 px-0">
                     <div class="row">
                       <div class="col-12 it-vertical it-description pb-lg-3">
                         <div class="description-content px-2 ms-1">
@@ -802,7 +802,7 @@ Questi seguono le liste di link, posizionati in basso o in una colonna destra, a
                     </div>
                   </div>
                 </div>
-                <div class="col-xs-12 col-lg-4 px-0">
+                <div class="col-12 col-lg-4 px-0">
                   <div class="it-footer-link-wrapper-vertical">
                     <div class="d-flex flex-column justify-content-around">
                       <a class="it-footer-link" href="#">

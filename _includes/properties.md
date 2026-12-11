@@ -18,7 +18,7 @@ La descrizione delle custom properties è in inglese perché risiede nei files `
 <h3 class="no_toc">Properties statiche</h3>
 
 <div class="table-responsive" style="font-size: 1rem">
-  <table class="table table-simple">
+  <table class="table">
     <thead>
       <tr>
         <th>Variabile CSS</th>
