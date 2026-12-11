@@ -154,9 +154,11 @@
       &:hover {
         --#{$prefix}tab-icon-color: var(--#{$prefix}icon-secondary-hover);
       }
-      .disabled & {
-        fill: var(--#{$prefix}icon-disabled);
-      }
+    }
+
+    &.disabled .icon,
+    &.disabled .icon:hover {
+      --#{$prefix}tab-icon-color: var(--#{$prefix}icon-disabled);
     }
   }
 
