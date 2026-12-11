@@ -87,6 +87,10 @@ Alcuni esempi:
   - Versione 2: `--bs-gray-100`…`--bs-gray-900` (nelle beta della versione 3 `--bsi-gray-100`…`--bsi-gray-900`)
   - Versione 3: i token `--bsi-color-*`, ad esempio `--bsi-color-background-muted` (il grigio 100), `--bsi-color-background-subtle` (300) e `--bsi-color-text-base` (900), vedi [Colori]({{ site.baseurl }}/docs/personalizzare-la-libreria/colori/).
 
+- **Custom properties di Bootstrap senza effetto**
+  - Versione 2: `--bs-modal-box-shadow`, `--bs-progress-box-shadow`, `--bs-border-color-translucent`, `--bs-dropdown-inner-border-radius`
+  - Versione 3: rimosse, senza sostituto. Nessuna regola le applicava: la modale e la barra di avanzamento non hanno ombra, il bordo traslucido non lo legge più nessun componente e il raggio interno del menu a tendina serviva solo a un menu senza padding verticale.
+
 Le CSS custom properties di ogni componente sono documentate nella tabella Properties delle relative schede di dettaglio. 
 
 ### Classi di utility dei colori
