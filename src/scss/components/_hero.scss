@@ -109,6 +109,11 @@
     color: var(--#{$prefix}hero-text-color);
   }
 
+  // Space above the buttons also when the element before has no bottom margin
+  .it-hero-text-wrapper .it-btn-container {
+    margin-top: var(--#{$prefix}spacing-m);
+  }
+
   .it-hero-text-wrapper .it-category {
     display: block;
     margin-bottom: var(--#{$prefix}spacing-xxs);
