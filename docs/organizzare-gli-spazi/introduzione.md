@@ -192,25 +192,65 @@ Alcuni componenti Bootstrap Italia utilizzano `z-index`, la proprietà CSS che a
 terzo livello di asse per organizzare graficamente il contenuto. Utilizziamo una scala graduale z-index predefinita che
 è stata progettata per stratificare correttamente navigazione, tooltip, popover, finestre modali e altro ancora.
 
-Questi valori partono da un numero arbitrario, alto e abbastanza specifico, per evitare idealmente conflitti. Abbiamo un
-set standard di questi valori attraverso i quali i componenti coesistano a diversi livelli (tooltip, popover, navbar,
-dropdown, finestre modali) in modo da potersi comportare coerentemente tra loro.
+Ogni componente legge il proprio livello da una custom property, che puoi ridefinire. Se ne cambi uno, controlla che resti nell'ordine rispetto agli altri.
 
-Si scoraggia di personalizzare singolarmente questi valori; se dovessi cambiarne uno, probabilmente dovrai cambiarli tutti.
-
-```scss
-$zindex-dropdown: 1000 !default;
-$zindex-sticky: 1020 !default;
-$zindex-fixed: 1030 !default;
-$zindex-modal-backdrop: 1040 !default;
-$zindex-modal: 1050 !default;
-$zindex-popover: 1060 !default;
-$zindex-tooltip: 1070 !default;
-```
+<div class="table-responsive mb-4">
+  <table class="table">
+    <thead>
+      <tr>
+        <th scope="col">Elemento</th>
+        <th scope="col">Custom property</th>
+        <th scope="col">Valore</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Menu a tendina</td>
+        <td><code>--bsi-dropdown-zindex</code></td>
+        <td>8</td>
+      </tr>
+      <tr>
+        <td>Tooltip</td>
+        <td><code>--bsi-tooltip-zindex</code></td>
+        <td>10</td>
+      </tr>
+      <tr>
+        <td>Elementi sticky (<code>.sticky-top</code>, <code>.sticky-bottom</code>, componente Sticky)</td>
+        <td>Nessuna</td>
+        <td>1020</td>
+      </tr>
+      <tr>
+        <td>Elementi fissi (<code>.fixed-top</code>, <code>.fixed-bottom</code>)</td>
+        <td>Nessuna</td>
+        <td>1030</td>
+      </tr>
+      <tr>
+        <td>Sfondo di modale e menu mobile</td>
+        <td><code>--bsi-backdrop-zindex</code></td>
+        <td>1050</td>
+      </tr>
+      <tr>
+        <td>Modale e menu mobile</td>
+        <td><code>--bsi-modal-zindex</code>, <code>--bsi-navbar-collapsable-zindex</code></td>
+        <td>1055</td>
+      </tr>
+      <tr>
+        <td>Popover</td>
+        <td><code>--bsi-popover-zindex</code></td>
+        <td>1070</td>
+      </tr>
+      <tr>
+        <td>Cookiebar</td>
+        <td>Nessuna</td>
+        <td>1100</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 Per gestire i bordi sovrapposti all'interno dei componenti (es.: pulsanti e input nei gruppi di input) occorre utilizzare i valori
-di `z-index` a una sola cifra di `1`,` 2` e `3` per default, hover e stati attivi. Al passaggio del mouse/focus/active
-portiamo un particolare elemento in primo piano con un valore più alto di 'z-index` per mostrare il loro confine sugli
+di `z-index` a una sola cifra, `1`, `2` e `3`, per default, hover e stati attivi. Al passaggio del mouse/focus/active
+portiamo un particolare elemento in primo piano con un valore più alto di `z-index` per mostrare il loro confine sugli
 elementi di pari livello.
 
 ---
