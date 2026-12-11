@@ -39,9 +39,6 @@
   //   --#{$prefix}body-text-align: #{$body-text-align};
   // }
   // --#{$prefix}body-bg: #{$body-bg};
-  // Still read by modal, popover and toast borders (via _variables.scss).
-  // Border radii use the Design Tokens Italia scale (--#{$prefix}radius-*) below.
-  --#{$prefix}border-color-translucent: #{$border-color-translucent};
 
   // ----------------------------------------------------------- //
 

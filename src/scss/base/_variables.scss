@@ -117,8 +117,6 @@ $border-widths: (
   5: 5px,
 );
 
-$border-color-translucent: rgba($black, 0.175);
-
 // Typography
 
 $font-family-base: var(--#{$prefix}font-sans-serif);
@@ -325,9 +323,6 @@ $accordion-icon-active-color: $accordion-button-active-color;
 $accordion-button-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='#{$accordion-icon-color}'><path fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/></svg>");
 $accordion-button-active-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='#{$accordion-icon-active-color}'><path fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/></svg>");
 // scss-docs-end accordion-variables
-
-// Dropdown
-$dropdown-padding-y: 0.5rem;
 
 //cards
 $card-shadow: 0 2px 20px 0 rgba(0, 0, 0, 0.1);
