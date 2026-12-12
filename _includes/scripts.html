@@ -108,27 +108,8 @@
 </script>
 
 {%- if page.url == '/' -%}
-<script>
-  // Animazione della pagina iniziale: si carica solo qui e solo se chi legge
-  // non ha chiesto di ridurre il movimento. Altrimenti resta l'immagine statica.
-  (function () {
-    if (!document.querySelector('.bd-cover')) return
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
-    var img = '{{ site.baseurl }}/docs/assets/img/cover/cover-animation-'
-    window.manifest = [1, 2, 3, 4, 5, 6, 7].map(function (n) {
-      return { src: img + n + '.webp', id: 'cover-' + n, type: 'image' }
-    })
-    var js = '{{ site.baseurl }}/docs/assets/src/js/'
-    var files = ['vendor/easeljs.min.js', 'vendor/tweenjs.min.js', 'vendor/preloadjs.min.js', 'cover-animation.js?{{ buildTime }}']
-    ;(function load(i) {
-      if (i === files.length) return initCoverAnimation()
-      var s = document.createElement('script')
-      s.src = js + files[i]
-      s.onload = function () { load(i + 1) }
-      document.body.appendChild(s)
-    })(0)
-  })()
-</script>
+<!-- Cover animata della pagina iniziale: il componente gestisce pausa e prefers-reduced-motion -->
+<script type="module" src="{{ site.baseurl }}/docs/assets/src/js/dsi-cover.js?{{ buildTime }}"></script>
 {%- endif -%}
 
 {%- endif -%} {%- if page.layout == "docs" -%} {% comment %}La ricerca è gestita con Algolia DocSearch
