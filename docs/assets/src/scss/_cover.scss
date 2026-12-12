@@ -22,43 +22,18 @@
   }
 }
 
-// Illustrazione animata della pagina iniziale (vedi cover-animation.js).
-// L'immagine statica è il poster durante il caricamento e resta l'unica
-// immagine con prefers-reduced-motion; il canvas la sostituisce quando parte.
+// Cover animata della pagina iniziale (vedi dsi-cover.js): il componente
+// disegna l'SVG e il pulsante di pausa, allineato a destra sotto la grafica;
+// l'immagine figlia fa da poster finché il componente non è pronto, e resta
+// se gli script non partono. La cover segue il testo, allineata a sinistra.
 
 .bd-cover {
-  max-width: 600px;
-  margin: 1.5rem auto;
-}
-
-.bd-cover-media {
-  position: relative;
-  aspect-ratio: 4 / 3;
-
-  img,
-  canvas {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-  }
-
-  canvas {
-    visibility: hidden;
-  }
-}
-
-.bd-cover.is-playing .bd-cover-media {
-  canvas {
-    visibility: visible;
-  }
+  max-width: 720px;
+  margin: var(--#{$prefix}spacing-m) 0;
 
   img {
-    visibility: hidden;
+    display: block;
+    width: 100%;
+    height: auto;
   }
-}
-
-.bd-cover-toggle:not([hidden]) {
-  display: block;
-  margin-left: auto;
 }
