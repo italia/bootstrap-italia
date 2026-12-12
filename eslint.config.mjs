@@ -30,7 +30,6 @@ export default [{
             define: true,
             require: true,
             options: true,
-            createjs: true,
             anchors: true,
             ClipboardJS: true,
             tsParticles: true,
