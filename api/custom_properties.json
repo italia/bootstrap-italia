@@ -176,7 +176,7 @@
                 "_accordion.scss"
             ],
             "other_values": [],
-            "value": "#{escape-svg($accordion-button-active-icon)}",
+            "value": "#{escape-svg($_accordion-button-active-icon)}",
             "variable-name": "--bsi-accordion-btn-active-icon"
         },
         {
@@ -203,7 +203,7 @@
                 "_accordion.scss"
             ],
             "other_values": [],
-            "value": "#{$accordion-button-focus-border-color}",
+            "value": "#{$_accordion-button-focus-border-color}",
             "variable-name": "--bsi-accordion-btn-focus-border-color"
         },
         {
@@ -212,7 +212,7 @@
                 "_accordion.scss"
             ],
             "other_values": [],
-            "value": "#{$accordion-button-focus-box-shadow}",
+            "value": "#{$_accordion-button-focus-box-shadow}",
             "variable-name": "--bsi-accordion-btn-focus-box-shadow"
         },
         {
@@ -221,7 +221,7 @@
                 "_accordion.scss"
             ],
             "other_values": [],
-            "value": "#{escape-svg($accordion-button-icon)}",
+            "value": "#{escape-svg($_accordion-button-icon)}",
             "variable-name": "--bsi-accordion-btn-icon"
         },
         {
@@ -1251,11 +1251,12 @@
                 "_buttons.scss"
             ],
             "other_values": [
+                "color-mix(in srgb, color-mix(in srgb, var(--bsi-color-background-secondary) 80%, black) 80%, gray)",
+                "color-mix(in srgb, color-mix(in srgb, var(--bsi-color-border-inverse) 80%, black) 80%, gray)",
                 "color-mix(in srgb, var(--bsi-color-border-danger-hover) 70%, black)",
                 "color-mix(in srgb, var(--bsi-color-border-primary-hover) 70%, black)",
                 "color-mix(in srgb, var(--bsi-color-border-success-hover) 70%, black)",
                 "color-mix(in srgb, var(--bsi-color-border-warning-hover) 70%, black)",
-                "var(--bsi-btn-boxshadow-color-desaturated)",
                 "var(--bsi-color-border-danger)",
                 "var(--bsi-color-border-danger-active)",
                 "var(--bsi-color-border-inverse)",
@@ -1844,15 +1845,6 @@
             "variable-name": "--bsi-dropdown-header-padding-y"
         },
         {
-            "description": "Controls the inner border radius for first and last items, using radius tokens.",
-            "files": [
-                "_dropdown.scss"
-            ],
-            "other_values": [],
-            "value": "var(--bsi-radius-smooth)",
-            "variable-name": "--bsi-dropdown-inner-border-radius"
-        },
-        {
             "description": "Controls the dropdown item padding left and right, using spacing tokens.",
             "files": [
                 "_dropdown.scss",
@@ -2073,7 +2065,7 @@
                 "/forms/_forms.scss"
             ],
             "other_values": [],
-            "value": "#{escape-svg($form-select-indicator)}",
+            "value": "#{escape-svg($_form-select-indicator)}",
             "variable-name": "--bsi-form-select-indicator"
         },
         {
@@ -3105,8 +3097,7 @@
                 "_timeline.scss"
             ],
             "other_values": [
-                "#{$value}",
-                "var(--bsi-#{$color})"
+                "#{$value}"
             ],
             "value": "var(--bsi-color-background-secondary)",
             "variable-name": "--bsi-timeline-point-color"
@@ -3491,17 +3482,6 @@
             "other_values": [],
             "value": "0",
             "variable-name": "--bsi-modal-border-width"
-        },
-        {
-            "description": "Controls the box shadow for the modal, using elevation tokens.",
-            "files": [
-                "_modal.scss"
-            ],
-            "other_values": [
-                "0 0.5rem 1rem rgba(0, 0, 0, 0.15)"
-            ],
-            "value": "var(--bsi-elevation-medium)",
-            "variable-name": "--bsi-modal-box-shadow"
         },
         {
             "description": "Controls the footer background for the modal.",
@@ -4528,15 +4508,6 @@
             "variable-name": "--bsi-progress-border-radius"
         },
         {
-            "description": "Controls the progress box shadow.",
-            "files": [
-                "_progress-bars.scss"
-            ],
-            "other_values": [],
-            "value": "inset 0 1px 2px rgba(0, 0, 0, 0.075)",
-            "variable-name": "--bsi-progress-box-shadow"
-        },
-        {
             "description": "Controls the progress label color, using color tokens.",
             "files": [
                 "_progress-bars.scss"
@@ -4706,359 +4677,8 @@
                 "_root.scss"
             ],
             "other_values": [],
-            "value": "hsl(210, 100%, 40%)",
-            "variable-name": "--bsi-primary"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "hsl(210, 17%, 44%)",
-            "variable-name": "--bsi-secondary"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "hsl(160, 100%, 25%)",
-            "variable-name": "--bsi-success"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "hsl(210, 17%, 44%)",
-            "variable-name": "--bsi-info"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "hsl(36, 100%, 30%)",
-            "variable-name": "--bsi-warning"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "hsl(350, 60%, 50%)",
-            "variable-name": "--bsi-danger"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "hsl(255, 32.2033898305%, 92.625%)",
-            "variable-name": "--bsi-light"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "hsl(210, 54%, 20%)",
-            "variable-name": "--bsi-dark"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "hsl(0, 0%, 0%)",
-            "variable-name": "--bsi-black"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "hsl(0, 0%, 100%)",
-            "variable-name": "--bsi-white"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "hsl(0, 0%, 96%)",
-            "variable-name": "--bsi-100"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "hsl(0, 0%, 90%)",
-            "variable-name": "--bsi-200"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "hsl(0, 0%, 83%)",
-            "variable-name": "--bsi-300"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "hsl(0, 0%, 64%)",
-            "variable-name": "--bsi-400"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "hsl(0, 0%, 45%)",
-            "variable-name": "--bsi-500"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "hsl(0, 0%, 32%)",
-            "variable-name": "--bsi-600"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "hsl(0, 0%, 25%)",
-            "variable-name": "--bsi-700"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "hsl(0, 0%, 15%)",
-            "variable-name": "--bsi-800"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "hsl(0, 0%, 10%)",
-            "variable-name": "--bsi-900"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "0, 102, 204",
-            "variable-name": "--bsi-primary-rgb"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "93.126, 112.2, 131.274",
-            "variable-name": "--bsi-secondary-rgb"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "0, 127.5, 85",
-            "variable-name": "--bsi-success-rgb"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "93.126, 112.2, 131.274",
-            "variable-name": "--bsi-info-rgb"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "153, 91.8, 0",
-            "variable-name": "--bsi-warning-rgb"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "204, 51, 76.5",
-            "variable-name": "--bsi-danger-rgb"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "233.165625, 230.1375, 242.25",
-            "variable-name": "--bsi-light-rgb"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "23.46, 51, 78.54",
-            "variable-name": "--bsi-dark-rgb"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "0, 0, 0",
-            "variable-name": "--bsi-black-rgb"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "255, 255, 255",
-            "variable-name": "--bsi-white-rgb"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "244.8, 244.8, 244.8",
-            "variable-name": "--bsi-100-rgb"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "229.5, 229.5, 229.5",
-            "variable-name": "--bsi-200-rgb"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "211.65, 211.65, 211.65",
-            "variable-name": "--bsi-300-rgb"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "163.2, 163.2, 163.2",
-            "variable-name": "--bsi-400-rgb"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "114.75, 114.75, 114.75",
-            "variable-name": "--bsi-500-rgb"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "81.6, 81.6, 81.6",
-            "variable-name": "--bsi-600-rgb"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "63.75, 63.75, 63.75",
-            "variable-name": "--bsi-700-rgb"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "38.25, 38.25, 38.25",
-            "variable-name": "--bsi-800-rgb"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "25.5, 25.5, 25.5",
-            "variable-name": "--bsi-900-rgb"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "linear-gradient(180deg, rgba(255, 255, 255, 0.15), rgba(255, 255, 255, 0))",
+            "value": "linear-gradient(180deg, color-mix(in srgb, var(--bsi-color-white) 15%, transparent), transparent)",
             "variable-name": "--bsi-gradient"
-        },
-        {
-            "description": "",
-            "files": [
-                "_root.scss"
-            ],
-            "other_values": [],
-            "value": "rgba(0, 0, 0, 0.175)",
-            "variable-name": "--bsi-border-color-translucent"
         },
         {
             "description": "Base theme color",
@@ -5149,6 +4769,42 @@
             "other_values": [],
             "value": "#d9dadb",
             "variable-name": "--bsi-color-slate-85"
+        },
+        {
+            "description": "Black, for backdrops and the .text-black and .bg-black utilities",
+            "files": [
+                "_root.scss"
+            ],
+            "other_values": [],
+            "value": "#000000",
+            "variable-name": "--bsi-color-black"
+        },
+        {
+            "description": "White",
+            "files": [
+                "_root.scss"
+            ],
+            "other_values": [],
+            "value": "#ffffff",
+            "variable-name": "--bsi-color-white"
+        },
+        {
+            "description": "Alias of --#{$prefix}color-black",
+            "files": [
+                "_root.scss"
+            ],
+            "other_values": [],
+            "value": "var(--bsi-color-black)",
+            "variable-name": "--bsi-black"
+        },
+        {
+            "description": "Alias of --#{$prefix}color-white",
+            "files": [
+                "_root.scss"
+            ],
+            "other_values": [],
+            "value": "var(--bsi-color-white)",
+            "variable-name": "--bsi-white"
         },
         {
             "description": "3-extra-large value of the spacing scale (96px / 6rem)",
@@ -7720,7 +7376,7 @@
                 "/forms/_form-toggles.scss"
             ],
             "other_values": [],
-            "value": "var(--bsi-color-background-secondary-light)",
+            "value": "var(--bsi-color-slate-52)",
             "variable-name": "--bsi-toggle-track-background"
         },
         {
@@ -7767,15 +7423,6 @@
             "other_values": [],
             "value": "var(--bsi-color-background-inverse)",
             "variable-name": "--bsi-toggle-knob-background"
-        },
-        {
-            "description": "Controls the shadow/aura color behind the knob.",
-            "files": [
-                "/forms/_form-toggles.scss"
-            ],
-            "other_values": [],
-            "value": "#{color.adjust($primary, $alpha: -0.85)}",
-            "variable-name": "--bsi-toggle-knob-shadow-color"
         },
         {
             "description": "Controls the left offset of the knob when checked.",
