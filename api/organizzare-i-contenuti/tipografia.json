@@ -20,11 +20,15 @@
         "content": "\n<p class=\"h1\">Testo con classe .h1</p>\n<p class=\"h2\">Testo con classe .h2</p>\n<p class=\"h3\">Testo con classe .h3</p>\n<p class=\"h4\">Testo con classe .h4</p>\n<p class=\"h5\">Testo con classe .h5</p>\n<p class=\"h6\">Testo con classe .h6</p>\n"
     },
     {
+        "name": "Dimensione dei titoli",
+        "content": "\n<p class=\"fs-1\">Testo con la dimensione di h1</p>\n<p class=\"fs-3\">Testo con la dimensione di h3</p>\n<p class=\"fs-6\">Testo con la dimensione di h6</p>\n"
+    },
+    {
         "name": "Intestazione h1 in evidenza",
         "content": "\n<h1 class=\"display-1\">Intestazione di tipo h1 in evidenza</h1>\n"
     },
     {
-        "name": "tipografia-7",
+        "name": "tipografia-8",
         "content": "\n\n<h4>Intestazione <small class=\"text-muted\">con testo secondario</small></h4>\n"
     },
     {

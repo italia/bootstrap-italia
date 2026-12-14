@@ -1,10 +1,14 @@
 [
     {
         "name": "Testo",
-        "content": "\n\n<p class=\"p-3 mb-2 text-primary\">.text-primary</p>\n<p class=\"p-3 mb-2 text-secondary\">.text-secondary</p>\n<p class=\"p-3 mb-2 text-success\">.text-success</p>\n<p class=\"p-3 mb-2 text-danger\">.text-danger</p>\n<p class=\"p-3 mb-2 text-warning\">.text-warning</p>\n\n<p class=\"p-3 mb-2 text-muted\">.text-muted</p>\n\n<p class=\"p-3 mb-2 text-white bg-dark\">.text-white</p>\n"
+        "content": "\n\n<p class=\"p-3 mb-2 text-primary\">.text-primary</p>\n<p class=\"p-3 mb-2 text-secondary\">.text-secondary</p>\n<p class=\"p-3 mb-2 text-success\">.text-success</p>\n<p class=\"p-3 mb-2 text-danger\">.text-danger</p>\n<p class=\"p-3 mb-2 text-warning\">.text-warning</p>\n\n<p class=\"p-3 mb-2 text-dark\">.text-dark</p>\n\n<p class=\"p-3 mb-2 text-black\">.text-black</p>\n\n<p class=\"p-3 mb-2 text-muted\">.text-muted</p>\n\n<p class=\"p-3 mb-2 text-body\">.text-body</p>\n\n<p class=\"p-3 mb-2 text-white bg-dark\">.text-white</p>\n"
     },
     {
         "name": "Sfondo",
-        "content": "\n\n\n<div class=\"p-3 mb-2 bg-primary text-white\">.bg-primary</div>\n\n<div class=\"p-3 mb-2 bg-secondary text-white\">.bg-secondary</div>\n\n<div class=\"p-3 mb-2 bg-success text-white\">.bg-success</div>\n\n<div class=\"p-3 mb-2 bg-danger text-white\">.bg-danger</div>\n\n<div class=\"p-3 mb-2 bg-warning text-white\">.bg-warning</div>\n\n<div class=\"p-3 mb-2 bg-white text-dark\">.bg-white</div>\n"
+        "content": "\n\n\n<div class=\"p-3 mb-2 bg-primary text-white\">.bg-primary</div>\n\n<div class=\"p-3 mb-2 bg-secondary text-white\">.bg-secondary</div>\n\n<div class=\"p-3 mb-2 bg-success text-white\">.bg-success</div>\n\n<div class=\"p-3 mb-2 bg-danger text-white\">.bg-danger</div>\n\n<div class=\"p-3 mb-2 bg-warning text-white\">.bg-warning</div>\n\n<div class=\"p-3 mb-2 bg-light text-dark\">.bg-light</div>\n\n<div class=\"p-3 mb-2 bg-dark text-white\">.bg-dark</div>\n\n<div class=\"p-3 mb-2 bg-black text-white\">.bg-black</div>\n\n<div class=\"p-3 mb-2 bg-white text-dark\">.bg-white</div>\n"
+    },
+    {
+        "name": "Sfondo con gradiente",
+        "content": "\n<div class=\"p-3 mb-2 bg-primary bg-gradient text-white\">.bg-primary.bg-gradient</div>\n\n<div class=\"p-3 mb-2 bg-secondary bg-gradient text-white\">.bg-secondary.bg-gradient</div>\n\n<div class=\"p-3 mb-2 bg-dark bg-gradient text-white\">.bg-dark.bg-gradient</div>\n"
     }
 ]
