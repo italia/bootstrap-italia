@@ -5,26 +5,6 @@
 @use 'config' as *; // Variabili primitive
 @use 'functions' as *; // Funzioni custom (hsb, etc.)
 
-// ============================================================================
-// PRIMARY COLOR (usa hsb)
-// ============================================================================
-
-$primary: hsb($primary-h, $primary-s, $primary-b); // color-blue-40
-
-// ============================================================================
-// ALTRI COLORI CHE USANO HSB
-// ============================================================================
-
-$blue: hsb(210, 100, 90);
-
-// ============================================================================
-// NEUTRAL COLOR VARIATIONS
-// ============================================================================
-
-$neutral-1-a8: hsb($neutral-1-h, $neutral-1-s - 30, $neutral-1-b + 14);
-$neutral-1-a2: hsb($neutral-1-h, $neutral-1-s - 71, $neutral-1-b + 56);
-$neutral-1-a1: hsb($neutral-1-h, $neutral-1-s - 73, $neutral-1-b + 63);
-
 // Other vars ===============================================================
 
 // Options
@@ -70,12 +50,6 @@ $position-values: (
   100: 100%,
 );
 // scss-docs-end position-map
-
-// Body
-//
-// Settings for the `<body>` element.
-
-$body-color: $gray-900;
 
 // Components
 //

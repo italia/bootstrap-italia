@@ -48,7 +48,7 @@
       display: inline-block;
       padding: 0.25rem 0.5rem 0.25rem 1.5rem;
       font-size: 1rem;
-      color: $gray-800;
+      color: var(--#{$prefix}color-gray-15);
 
       &:hover {
         color: var(--#{$prefix}color-link);
