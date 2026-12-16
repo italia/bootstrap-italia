@@ -17,13 +17,6 @@ $primary: hsb($primary-h, $primary-s, $primary-b); // color-blue-40
 
 $blue: hsb(210, 100, 90);
 
-$red-accessible: $red;
-$green-accessible: $green;
-
-// Info Colors
-$success: $green-accessible;
-$danger: $red-accessible;
-
 // ============================================================================
 // NEUTRAL COLOR VARIATIONS
 // ============================================================================
@@ -176,31 +169,6 @@ $input-focus-width: $input-btn-focus-width;
 $input-focus-border-color: $gray-secondary;
 
 // scss-docs-end form-input-variables
-
-// Form validation
-
-// scss-docs-start form-feedback-variables
-$form-feedback-valid-color: $success;
-$form-feedback-invalid-color: $danger;
-
-$form-feedback-icon-valid-color: $form-feedback-valid-color;
-$form-feedback-icon-valid: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'><path fill='#{$form-feedback-icon-valid-color}' d='M2.3 6.73.6 4.53c-.4-1.04.46-1.4 1.1-.8l1.1 1.4 3.4-3.8c.6-.63 1.6-.27 1.2.7l-4 4.6c-.43.5-.8.4-1.1.1z'/></svg>");
-$form-feedback-icon-invalid-color: $form-feedback-invalid-color;
-$form-feedback-icon-invalid: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' width='12' height='12' fill='none' stroke='#{$form-feedback-icon-invalid-color}'><circle cx='6' cy='6' r='4.5'/><path stroke-linejoin='round' d='M5.8 3.6h.4L6 6.5z'/><circle cx='6' cy='8.2' r='.6' fill='#{$form-feedback-icon-invalid-color}' stroke='none'/></svg>");
-// scss-docs-end form-feedback-variables
-
-// scss-docs-start form-validation-states
-$form-validation-states: (
-  'valid': (
-    'color': $form-feedback-valid-color,
-    'icon': $form-feedback-icon-valid,
-  ),
-  'invalid': (
-    'color': $form-feedback-invalid-color,
-    'icon': $form-feedback-icon-invalid,
-  ),
-) !default;
-// scss-docs-end form-validation-states
 
 // Tables
 //
