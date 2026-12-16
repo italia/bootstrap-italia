@@ -1,10 +1,5 @@
 // base/_config.scss
 // Variabili di configurazione primitive (NON dipendono da funzioni custom)
 
-@use 'sass:map';
-
 // Prefix for :root CSS variables
 $prefix: bsi- !default;
-
-// Characters which are escaped by the escape-svg function
-$escaped-characters: (('<', '%3c'), ('>', '%3e'), ('#', '%23'), ('(', '%28'), (')', '%29'));

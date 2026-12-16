@@ -113,17 +113,14 @@ Questa variabile CSS rende semplice modificare la proporzione a seconda del brea
 </div>
 {% endcapture %}{% include example.html content=example %}
 
-## Sass map
+## Aggiungere proporzioni
 
-All'interno del file `src\scss\_variables.scss` è possibile modificare e aggiungere proporzioni predefinite. Questa è la mappa utilizzata di default. Modifica la mappa a piacimento e ricompila il CSS per utilizzarla.
+Le classi `.ratio-1x1`, `.ratio-3x2`, `.ratio-4x3`, `.ratio-16x9` e `.ratio-21x9` nascono da una mappa Sass interna, che non si modifica in compilazione. Per una proporzione diversa imposta `--bsi-aspect-ratio` sull'elemento `.ratio`, come in [Proporzioni custom](#proporzioni-custom), anche con una classe tua:
 
-```scss
-$aspect-ratios: (
-  '1x1': 100%,
-  '4x3': calc(3 / 4 * 100%),
-  '16x9': calc(9 / 16 * 100%),
-  '21x9': calc(9 / 21 * 100%),
-);
+```css
+.ratio-2x1 {
+  --bsi-aspect-ratio: 50%;
+}
 ```
 
 ## Breaking change
