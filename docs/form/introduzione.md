@@ -442,7 +442,7 @@ Di seguito un esempio di form validato con Just Validate.
 
 ### Validazione nativa del browser
 
-Senza JustValidate si può usare la validazione del browser, con gli attributi HTML come `required`, `type="email"` o `min`. Il form ha l'attributo `novalidate`, per non mostrare i messaggi del browser, e all'invio riceve la classe `was-validated`: da quel momento i campi `.form-control` e le `select` prendono bordo e icona secondo le pseudo-classi `:valid` e `:invalid`. Checkbox, radio e toggle non sono coperti.
+Senza JustValidate si può usare la validazione del browser, con gli attributi HTML come `required`, `type="email"` o `min`. Il form ha l'attributo `novalidate`, per non mostrare i messaggi del browser, e all'invio riceve la classe `was-validated`: da quel momento i campi `.form-control` e le `select` prendono bordo e icona secondo le pseudo-classi `:valid` e `:invalid`. Checkbox e radio non validi hanno il bordo del controllo rosso (`--bsi-color-border-danger`); lo stesso bordo compare con la classe `.is-invalid` o con `aria-invalid="true"` sull'`input`, per esempio con JustValidate. Se il controllo è selezionato, il segno di spunta e il pallino restano del colore di selezione, e l'etichetta resta del colore del testo: l'errore lo indicano il bordo e il messaggio. I toggle non sono coperti.
 
 {% comment %}Example name: Con validazione nativa {% endcomment %}
 {% capture example %}
@@ -469,6 +469,21 @@ Senza JustValidate si può usare la validazione del browser, con gli attributi H
         </select>
       </div>
     </div>
+  </div>
+  <fieldset class="mb-4">
+    <legend>Come preferisci essere contattato?</legend>
+    <div class="form-check form-check-inline">
+      <input name="nativeValidationContact" type="radio" id="nativeValidationContactEmail" required>
+      <label for="nativeValidationContactEmail">Email</label>
+    </div>
+    <div class="form-check form-check-inline">
+      <input name="nativeValidationContact" type="radio" id="nativeValidationContactPhone">
+      <label for="nativeValidationContactPhone">Telefono</label>
+    </div>
+  </fieldset>
+  <div class="form-check mb-4">
+    <input id="nativeValidationPrivacy" type="checkbox" required>
+    <label for="nativeValidationPrivacy">Ho letto l'informativa sulla privacy</label>
   </div>
   <button class="btn btn-primary" type="submit">Invia</button>
 </form>
