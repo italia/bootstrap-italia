@@ -1,12 +1,11 @@
 @use '../config' as *;
-@use '../variables' as *;
 
 @mixin reset-text {
   font-family: var(--#{$prefix}font-sans);
   // We deliberately do NOT reset font-size or overflow-wrap / word-wrap.
   font-style: normal;
-  font-weight: $font-weight-normal;
-  line-height: $line-height-base;
+  font-weight: var(--#{$prefix}font-weight-base);
+  line-height: var(--#{$prefix}body-leading);
   text-align: left; // Fallback for where `start` is not supported
   text-align: start;
   text-decoration: none;

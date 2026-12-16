@@ -6,6 +6,13 @@
 
 // Utilities
 
+// Anchors of the position utilities (.top-*, .bottom-*, .start-*, .end-*)
+$_position-values: (
+  0: 0,
+  50: 50%,
+  100: 100%,
+);
+
 $utilities: () !default;
 // stylelint-disable-next-line scss/dollar-variable-default
 $utilities: map.merge(
@@ -75,21 +82,21 @@ $utilities: map.merge(
       ),
     'top': (
       property: top,
-      values: $position-values,
+      values: $_position-values,
     ),
     'bottom': (
       property: bottom,
-      values: $position-values,
+      values: $_position-values,
     ),
     'start': (
       property: left,
       class: start,
-      values: $position-values,
+      values: $_position-values,
     ),
     'end': (
       property: right,
       class: end,
-      values: $position-values,
+      values: $_position-values,
     ),
     'translate-middle': (
       property: transform,
@@ -148,12 +155,6 @@ $utilities: map.merge(
         'border-opacity': 1,
       ),
       values: $utilities-border-colors,
-    ),
-    'border-width': (
-      css-var: true,
-      css-variable-name: border-width,
-      class: border,
-      values: $border-widths,
     ),
     'border-opacity': (
       css-var: true,
@@ -540,12 +541,12 @@ $utilities: map.merge(
       property: font-weight,
       class: fw,
       values: (
-        light: $font-weight-light,
-        lighter: $font-weight-lighter,
-        normal: $font-weight-normal,
-        bold: $font-weight-bold,
-        semibold: $font-weight-semibold,
-        bolder: $font-weight-bolder,
+        light: var(--#{$prefix}font-weight-thin),
+        lighter: lighter,
+        normal: var(--#{$prefix}font-weight-base),
+        bold: var(--#{$prefix}font-weight-strong),
+        semibold: var(--#{$prefix}font-weight-solid),
+        bolder: bolder,
       ),
     ),
     'line-height': (
@@ -553,9 +554,9 @@ $utilities: map.merge(
       class: lh,
       values: (
         1: 1,
-        sm: $line-height-sm,
-        base: $line-height-base,
-        lg: $line-height-lg,
+        sm: 1.25,
+        base: var(--#{$prefix}body-leading),
+        lg: 2,
       ),
     ),
     'text-align': (

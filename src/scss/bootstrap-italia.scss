@@ -2,7 +2,9 @@
 // @use 'bootstrap-italia' with (…). Forwarded first, so that no other
 // module loads them before the configuration reaches them.
 @forward 'base/config' show $prefix;
-@forward 'base/variables';
+@forward 'base/variables' show $grid-breakpoints, $container-max-widths, $grid-gutter-widths, $grid-columns, $grid-row-columns, $grid-gutter-width, $spacer,
+  $spacers, $enable-grid-classes, $enable-cssgrid, $enable-container-classes, $enable-transitions, $enable-reduced-motion, $enable-smooth-scroll,
+  $enable-button-pointers, $enable-negative-margins, $enable-important-utilities;
 // ------------------------------
 
 // Banner
