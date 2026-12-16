@@ -1,5 +1,4 @@
 @use '../base/config' as *;
-@use '../base/variables' as *;
 @use 'form-control' as *;
 @use '../base/mixins/breakpoints' as *;
 
@@ -101,7 +100,7 @@
     .icon,
     .avatar {
       flex-shrink: 0;
-      margin-right: $v-gap * 2;
+      margin-right: var(--#{$prefix}spacing-s);
     }
 
     // List item text
