@@ -1,6 +1,4 @@
 @use '../base/config' as *;
-@use '../base/variables' as *;
-@use '../base/mixins/gradients' as *;
 @use '../base/mixins/transition' as *;
 @use '../base/mixins/breakpoints' as *;
 
@@ -11,8 +9,6 @@
 
 // Variables
 //
-
-$_progress-bar-animation-timing: 1s linear infinite;
 
 // Properties
 //
@@ -28,34 +24,6 @@ $_progress-bar-animation-timing: 1s linear infinite;
 
 // Styles
 //
-
-// Disable animation if transitions are disabled
-// scss-docs-start progress-keyframes
-@if $enable-transitions {
-  @keyframes progress-bar-stripes {
-    0% {
-      background-position-x: calc(var(--#{$prefix}progress-height) * 4);
-    }
-  }
-}
-
-// scss-docs-end progress-keyframes
-.progress-bar-striped {
-  @include gradient-striped();
-  background-size: var(--#{$prefix}progress-height) var(--#{$prefix}progress-height);
-}
-
-@if $enable-transitions {
-  .progress-bar-animated {
-    animation: $_progress-bar-animation-timing progress-bar-stripes;
-
-    @if $enable-reduced-motion {
-      @media (prefers-reduced-motion: reduce) {
-        animation: none;
-      }
-    }
-  }
-}
 
 // Indeterminate animation
 @keyframes progressBarIndeterminate {

@@ -57,17 +57,6 @@
     })
   }
 
-  // Activate animated progress bar
-  makeArray(document.querySelectorAll('.bd-toggle-animated-progress > .progress-bar-striped')).forEach(function (progressBar) {
-    progressBar.addEventListener('click', function () {
-      if (progressBar.classList.contains('progress-bar-animated')) {
-        progressBar.classList.remove('progress-bar-animated')
-      } else {
-        progressBar.classList.add('progress-bar-animated')
-      }
-    })
-  })
-
   anchors.options = {
     icon: '#',
   }
