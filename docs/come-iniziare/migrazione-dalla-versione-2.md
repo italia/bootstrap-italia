@@ -169,6 +169,8 @@ Alcuni file Sass della versione 2 non ci sono più nella versione 3. Se il tuo p
 
 Le classi definite solo nei file senza corrispondente, come `.form-range` e `.col-form-label`, nella versione 3 non hanno stili.
 
+Anche le classi di validazione di Bootstrap `.valid-feedback`, `.invalid-feedback`, `.valid-tooltip` e `.invalid-tooltip` non hanno più stili propri: resta solo un margine a sinistra su `.valid-feedback` e `.invalid-feedback`. I messaggi si scrivono con `form-feedback text-danger` o `form-feedback text-success`, vedi [Validazione]({{ site.baseurl }}/docs/form/introduzione/#validazione). Con loro è stata rimossa la mappa `$form-validation-states`, insieme alle variabili `$form-feedback-*`, `$success`, `$danger`, `$red`, `$green`, `$red-accessible` e `$green-accessible`.
+
 ### Convenzioni di naming
 
 Bootstrap Italia 3 adotta convenzioni chiare per distinguere classi CSS e variabili:
@@ -255,7 +257,7 @@ Le personalizzazioni passano dalle CSS custom properties, dichiarate dopo gli st
 Alcune variabili Sass decidono quali classi e media query vengono generate e non hanno un equivalente a runtime. Sono le uniche che si possono configurare, con `with`:
 
 - breakpoint e griglia: `$grid-breakpoints`, `$container-max-widths`, `$grid-gutter-widths`, `$grid-columns`, `$grid-row-columns`, `$grid-gutter-width`;
-- mappe da cui nascono le classi: `$spacer`, `$spacers`, `$form-validation-states`, `$utilities`;
+- mappe da cui nascono le classi: `$spacer`, `$spacers`, `$utilities`;
 - prefisso delle custom properties: `$prefix` (predefinito `bsi-`);
 - opzioni: `$enable-grid-classes`, `$enable-cssgrid`, `$enable-container-classes`, `$enable-transitions`, `$enable-reduced-motion`, `$enable-smooth-scroll`, `$enable-button-pointers`, `$enable-negative-margins`, `$enable-important-utilities`.
 
