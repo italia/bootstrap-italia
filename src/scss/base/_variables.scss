@@ -59,8 +59,6 @@ $spacers: (
 ) !default;
 // scss-docs-end spacer-variables-maps
 
-$component-active-bg: $primary;
-
 // Position
 //
 // Define the edge positioning anchors of the position utilities.
@@ -132,32 +130,6 @@ $aspect-ratios: (
 $line-height-base: 1.5;
 $line-height-sm: 1.25;
 $line-height-lg: 2;
-
-// Input
-
-$input-btn-padding-x: 0.75rem;
-
-$input-btn-focus-width: 0.25rem;
-$input-btn-focus-color-opacity: 0.25;
-$input-btn-focus-color: rgba($component-active-bg, $input-btn-focus-color-opacity);
-$input-btn-focus-blur: 0;
-$input-btn-focus-box-shadow: 0 0 $input-btn-focus-blur $input-btn-focus-width $input-btn-focus-color;
-
-// Buttons
-$btn-focus-box-shadow: $input-btn-focus-box-shadow;
-
-// Forms
-
-// scss-docs-start form-input-variables
-$input-padding-x: $input-btn-padding-x;
-
-$input-disabled-border-color: null;
-
-$input-focus-width: $input-btn-focus-width;
-
-$input-focus-border-color: $gray-secondary;
-
-// scss-docs-end form-input-variables
 
 // Grid breakpoints
 // Define the minimum dimensions at which your layout will change,
