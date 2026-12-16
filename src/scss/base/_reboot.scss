@@ -52,11 +52,11 @@ body {
 // 1. Reset Firefox's gray color
 
 hr {
-  margin: $hr-margin-y 0;
-  color: $hr-color; // 1
+  margin: 1rem 0;
+  color: inherit; // 1
   border: 0;
   border-top: var(--#{$prefix}border-width) solid;
-  opacity: $hr-opacity;
+  opacity: 0.25;
 }
 
 // Reset margins on paragraphs
@@ -219,20 +219,18 @@ table {
 }
 
 caption {
-  padding-top: $table-cell-padding-y;
-  padding-bottom: $table-cell-padding-y;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
   color: var(--#{$prefix}color-text-muted);
   text-align: left;
 }
 
-// 1. Removes font-weight bold by inheriting
-// 2. Matches default `<td>` alignment by inheriting `text-align`.
-// 3. Fix alignment for Safari
+// 1. Matches default `<td>` alignment by inheriting `text-align`.
+// 2. Fix alignment for Safari
 
 th {
-  font-weight: $table-th-font-weight; // 1
-  text-align: inherit; // 2
-  text-align: -webkit-match-parent; // 3
+  text-align: inherit; // 1
+  text-align: -webkit-match-parent; // 2
 }
 
 thead,
