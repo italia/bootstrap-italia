@@ -1,6 +1,5 @@
 @use 'sass:map';
 @use 'sass:meta';
-@use 'sass:color';
 @use 'sass:math';
 @use 'sass:list';
 @use 'sass:string';
@@ -100,14 +99,6 @@ $_escaped-characters: (('<', '%3c'), ('>', '%3e'), ('#', '%23'), ('(', '%28'), (
 
   @return $string;
 }
-
-// scss-docs-start color-functions
-// Shade a color: mix a color with black
-@function shade-color($color, $weight) {
-  @return color.mix(black, $color, $weight);
-}
-
-// scss-docs-end color-functions
 
 @function divide($dividend, $divisor, $precision: 10) {
   $sign: 0;
