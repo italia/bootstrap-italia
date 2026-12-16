@@ -124,13 +124,6 @@ $grid-gutter-widths: (
   xxl: 28px,
 ) !default;
 
-$transition-base: all 0.2s ease-in-out;
-$transition-fade: opacity 0.15s linear;
-// scss-docs-start collapse-transition
-$transition-collapse: height 0.35s ease;
-$transition-collapse-width: width 0.35s ease;
-// scss-docs-end collapse-transition
-
 $aspect-ratios: (
   '1x1': 100%,
   '3x2': calc(2 / 3 * 100%),

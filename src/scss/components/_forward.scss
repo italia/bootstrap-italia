@@ -1,5 +1,4 @@
 @use '../base/config' as *;
-@use '../base/variables' as *;
 
 // Component: forward
 //
@@ -18,7 +17,7 @@
 .forward {
   display: block;
   text-align: center;
-  transition: $transition-base;
+  transition: all var(--#{$prefix}transition-instant) ease-in-out;
   &:hover {
     text-decoration: none;
   }
