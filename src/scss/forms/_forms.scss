@@ -10,13 +10,10 @@
 //
 
 $_form-select-disabled-bg: hsl(0, 0%, 90%); // was $gray-200
-$_form-select-padding-x: $input-padding-x;
+$_form-select-padding-x: 0.75rem;
 $_form-select-disabled-color: null;
-$_form-select-disabled-border-color: $input-disabled-border-color;
 $_form-select-indicator-color: $gray-600;
 $_form-select-indicator: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path fill='none' stroke='#{$_form-select-indicator-color}' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/></svg>");
-$_form-select-focus-border-color: $input-focus-border-color;
-$_form-select-focus-box-shadow: 0 0 0 $input-focus-width $input-btn-focus-color;
 $_input-disabled-bg: $gray-disabled;
 
 // Properties
@@ -144,10 +141,9 @@ select {
   background-size: 16px 12px;
   appearance: none;
 
+  // No ring on click, as for checkbox and radio: the keyboard ring comes from the focus tokens
   &:focus {
-    border-color: $_form-select-focus-border-color;
     outline: 0;
-    box-shadow: $_form-select-focus-box-shadow;
   }
 
   &[multiple],
@@ -165,7 +161,6 @@ select {
   }
 
   &:disabled {
-    border-color: $_form-select-disabled-border-color;
     background-color: $_form-select-disabled-bg;
     color: $_form-select-disabled-color;
 
