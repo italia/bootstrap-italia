@@ -1,11 +1,8 @@
-@use '../config' as *;
-@use '../variables' as *;
-
 .vr {
   display: inline-block;
   align-self: stretch;
   width: 1px;
   min-height: 1em;
   background-color: currentcolor;
-  opacity: $hr-opacity;
+  opacity: 0.25;
 }

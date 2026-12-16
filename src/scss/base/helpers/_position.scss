@@ -1,5 +1,4 @@
 @use 'sass:map';
-@use '../config' as *;
 @use '../variables' as *;
 @use '../mixins/breakpoints' as *;
 
@@ -10,7 +9,7 @@
   top: 0;
   right: 0;
   left: 0;
-  z-index: $zindex-fixed;
+  z-index: 1030;
 }
 
 .fixed-bottom {
@@ -18,7 +17,7 @@
   right: 0;
   bottom: 0;
   left: 0;
-  z-index: $zindex-fixed;
+  z-index: 1030;
 }
 
 // Responsive sticky top and bottom
@@ -29,13 +28,13 @@
     .sticky#{$infix}-top {
       position: sticky;
       top: 0;
-      z-index: $zindex-sticky;
+      z-index: 1020;
     }
 
     .sticky#{$infix}-bottom {
       position: sticky;
       bottom: 0;
-      z-index: $zindex-sticky;
+      z-index: 1020;
     }
   }
 }

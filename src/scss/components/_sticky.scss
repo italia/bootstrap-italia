@@ -1,6 +1,3 @@
-@use '../base/config' as *;
-@use '../base/variables' as *;
-
 // Component: sticky
 //
 // Description: Component styles for sticky
@@ -17,10 +14,10 @@
 
 .bs-is-sticky {
   position: sticky !important;
-  z-index: $zindex-sticky !important;
+  z-index: 1020 !important;
 }
 
 .bs-is-fixed {
   position: fixed !important;
-  z-index: $zindex-fixed !important; /* per fare in modo che uno sticky non finisca sopra un fixed (es. l'header) */
+  z-index: 1030 !important; /* per fare in modo che uno sticky non finisca sopra un fixed (es. l'header) */
 }
