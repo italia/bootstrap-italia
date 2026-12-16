@@ -1,5 +1,4 @@
 @use '../base/config' as *;
-@use '../base/variables' as *;
 
 // Component: imgresponsive
 //
@@ -30,7 +29,7 @@
       &.custom-object-fit {
         background-size: cover;
         background-position: center;
-        background-color: $neutral-1-a1;
+        background-color: var(--#{$prefix}color-slate-93);
         img {
           visibility: hidden;
         }

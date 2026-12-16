@@ -6,37 +6,5 @@
 // Prefix for :root CSS variables
 $prefix: bsi- !default;
 
-// ============================================================================
-// COLORI BASE (valori letterali HSL/HSB)
-// ============================================================================
-
-// Grays
-$gray-600: hsl(0, 0%, 32%); // color-gray-32
-$gray-800: hsl(0, 0%, 15%); // color-gray-15
-$gray-900: hsl(0, 0%, 10%); // color-gray-10
-
-// ============================================================================
-// COMPONENTI HSB DEL PRIMARY (numeri puri)
-// ============================================================================
-
-$primary-h: 210;
-$primary-s: 100;
-$primary-b: 80;
-
-// ============================================================================
-// COLORI DIRETTI (che non usano funzioni HSB)
-// ============================================================================
-
-$gray-disabled: hsl(210, 3%, 85%); // color-background-disabled
-
-// ============================================================================
-// COMPONENTI HSB ACCENT COLORS (numeri puri)
-// ============================================================================
-
-// Neutral
-$neutral-1-h: 210;
-$neutral-1-s: 70;
-$neutral-1-b: 30;
-
 // Characters which are escaped by the escape-svg function
 $escaped-characters: (('<', '%3c'), ('>', '%3e'), ('#', '%23'), ('(', '%28'), (')', '%29'));

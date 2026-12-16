@@ -13,6 +13,7 @@
 
 $_cookiebar-z-index: 1100; // was $zindex-cookiebar
 $_cookiebar-btn-color: hsb(210, 5, 95); // was $neutral-2-a1
+$_cookiebar-background: var(--#{$prefix}color-slate-36); // was $neutral-1-a8
 
 // Properties
 //
@@ -28,7 +29,7 @@ $_cookiebar-btn-color: hsb(210, 5, 95); // was $neutral-2-a1
   position: fixed;
   width: 100%;
   z-index: $_cookiebar-z-index;
-  background-color: $neutral-1-a8;
+  background-color: $_cookiebar-background;
   padding: $v-gap * 3 $v-gap * 4;
 
   &.cookiebar-top {

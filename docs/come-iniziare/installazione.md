@@ -79,7 +79,7 @@ Per importare solo i componenti necessari e ridurre le dimensioni del bundle fin
 
 Quando si importano i moduli selettivamente, è necessario usare `as *` per rendere disponibili variabili, funzioni e mixin nel contesto corrente. 
 
-**Alternative:** Puoi usare un namespace custom (ad esempio, `as bsi`) per maggiore chiarezza, o omettere `as` per usare come namespace il nome del file (per esempio `variables.$primary`).
+**Alternative:** Puoi usare un namespace custom (ad esempio, `as bsi`) per maggiore chiarezza, o omettere `as` per usare come namespace il nome del file (per esempio `variables.$grid-breakpoints`).
 {% endcapture %}{% include callout.html content=callout type="warning" %}
 
 #### Metodo legacy (deprecato)

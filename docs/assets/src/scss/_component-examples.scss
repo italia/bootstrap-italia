@@ -1,4 +1,3 @@
-@use 'sass:color';
 @use 'src/scss/base/config' as *;
 @use 'src/scss/base/variables' as *;
 @use 'src/scss/base/mixins/container' as *;
@@ -9,8 +8,10 @@
 .bd-example-row {
   .row {
     background-image:
-      linear-gradient(45deg, $neutral-1-a2 25%, transparent 25%), linear-gradient(-45deg, $neutral-1-a2 25%, transparent 25%),
-      linear-gradient(45deg, transparent 75%, $neutral-1-a2 75%), linear-gradient(-45deg, transparent 75%, $neutral-1-a2 75%);
+      linear-gradient(45deg, var(--#{$prefix}color-slate-85) 25%, transparent 25%),
+      linear-gradient(-45deg, var(--#{$prefix}color-slate-85) 25%, transparent 25%),
+      linear-gradient(45deg, transparent 75%, var(--#{$prefix}color-slate-85) 75%),
+      linear-gradient(-45deg, transparent 75%, var(--#{$prefix}color-slate-85) 75%);
     background-size: 20px 20px;
     background-position:
       0 0,
@@ -21,8 +22,8 @@
     > [class^='col-'] {
       padding-top: 0.75rem;
       padding-bottom: 0.75rem;
-      background-color: rgba($primary, 0.75);
-      border: 1px solid $primary;
+      background-color: color-mix(in srgb, var(--#{$prefix}color-blue-40) 75%, transparent);
+      border: 1px solid var(--#{$prefix}color-blue-40);
       color: var(--#{$prefix}color-text-inverse);
     }
 
@@ -40,8 +41,8 @@
 }
 
 .bd-highlight {
-  background-color: rgba($primary, 0.75);
-  border: 1px solid $primary;
+  background-color: color-mix(in srgb, var(--#{$prefix}color-blue-40) 75%, transparent);
+  border: 1px solid var(--#{$prefix}color-blue-40);
   color: white;
 }
 
@@ -93,7 +94,7 @@
 .bd-example-container-header {
   height: 3rem;
   margin-bottom: 0.5rem;
-  background-color: color.scale($blue, $lightness: 50%);
+  background-color: #73b9ff; // was color.scale($blue, $lightness: 50%)
   border-radius: 0.25rem;
 }
 
@@ -101,14 +102,14 @@
   float: right;
   width: 4rem;
   height: 8rem;
-  background-color: color.scale($blue, $lightness: 25%);
+  background-color: #2d96ff; // was color.scale($blue, $lightness: 25%)
   border-radius: 0.25rem;
 }
 
 .bd-example-container-body {
   height: 8rem;
   margin-right: 4.5rem;
-  background-color: color.scale($primary, $lightness: 25%);
+  background-color: rgb(10%, 55%, 100%); // was color.scale($primary, $lightness: 25%)
   border-radius: 0.25rem;
 }
 

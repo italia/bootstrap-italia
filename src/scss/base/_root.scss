@@ -29,11 +29,15 @@
   --#{$prefix}color-slate-52: #{tokens.$it-color-slate-52}; // Neutral color
   --#{$prefix}color-slate-62: #{tokens.$it-color-slate-62}; // Neutral color
   --#{$prefix}color-slate-85: #{tokens.$it-color-slate-85}; // Neutral color
+  --#{$prefix}color-slate-93: #{tokens.$it-color-slate-93}; // Neutral color (image placeholder, upload avatar)
+  --#{$prefix}color-gray-15: #{tokens.$it-color-gray-15}; // Neutral color, base value (docs sidebar)
+  --#{$prefix}color-blue-40: #{tokens.$it-color-blue-40}; // Default theme color, base value (docs examples)
+  --#{$prefix}color-blue-48: #{tokens.$it-color-blue-48}; // Blue (active transfer buttons)
   --#{$prefix}color-black: #{tokens.$it-color-black-100}; // Black, for backdrops and the .text-black and .bg-black utilities
   --#{$prefix}color-white: #{tokens.$it-color-white}; // White
   --#{$prefix}black: var(--#{$prefix}color-black); // Alias of --#{$prefix}color-black
   --#{$prefix}white: var(--#{$prefix}color-white); // Alias of --#{$prefix}color-white
-  // Only the palette colors that components read directly, plus black and
+  // Only the palette colors that components and the docs read directly, plus black and
   // white. For the other Design Tokens Italia colors, install
   // design-tokens-italia and use its CSS custom properties (--it-color-*).
 

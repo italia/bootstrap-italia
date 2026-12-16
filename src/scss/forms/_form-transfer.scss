@@ -1,5 +1,4 @@
 @use '../base/config' as *;
-@use '../base/functions' as *;
 @use '../base/variables' as *;
 @use '../base/mixins/breakpoints' as *;
 
@@ -9,8 +8,8 @@
 $_transfer-descr-size: 0.75rem;
 $_transfer-header-line-w: 65px;
 $_transfer-height: 240px;
-$_transfer-descr-color: $neutral-1-a8;
-$_transfer-active-color: hsb(210, 85, 84); // was $primary-a5
+$_transfer-descr-color: var(--#{$prefix}color-slate-36); // was $neutral-1-a8
+$_transfer-active-color: var(--#{$prefix}color-blue-48); // was $primary-a5
 
 //mobile
 .it-transfer-wrapper {

@@ -11,7 +11,7 @@
 // Variables
 //
 
-$_upload-background: hsl(210, 3%, 85%); // was $lightgrey-a1
+$_upload-background: var(--#{$prefix}color-background-secondary-lighter); // was $lightgrey-a1, the track of .progress
 
 // Styles
 //
@@ -290,7 +290,7 @@ $_upload-background: hsl(210, 3%, 85%); // was $lightgrey-a1
     height: 32px;
     border: 2px solid var(--#{$prefix}color-border-inverse);
     border-radius: 50%;
-    background: $neutral-1-a1;
+    background: var(--#{$prefix}color-slate-93);
     pointer-events: none;
     z-index: 1;
 
