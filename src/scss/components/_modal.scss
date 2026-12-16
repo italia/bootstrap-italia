@@ -13,6 +13,9 @@
 // Variables
 //
 
+// Largest top and bottom margin of the scrollable dialog (no spacing token has this value)
+$_modal-scrollable-margin: 64px;
+
 // Properties
 //
 
@@ -420,7 +423,7 @@
     // fixed 128px (2 * 64px) of height to top/bottom margins.
     &.it-dialog-scrollable {
       .modal-dialog {
-        --#{$prefix}modal-margin: #{min($v-gap * 8, 10vh)};
+        --#{$prefix}modal-margin: #{min($_modal-scrollable-margin, 10vh)};
       }
     }
   }

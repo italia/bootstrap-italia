@@ -1,6 +1,5 @@
 @use '../base/config' as *;
 @use '../base/functions' as *;
-@use '../base/variables' as *;
 @use '../base/mixins/breakpoints' as *;
 
 // Component: cookiebar
@@ -13,6 +12,7 @@
 
 $_cookiebar-z-index: 1100; // was $zindex-cookiebar
 $_cookiebar-btn-color: hsb(210, 5, 95); // was $neutral-2-a1
+$_cookiebar-max-width: 832px;
 $_cookiebar-background: var(--#{$prefix}color-slate-36); // was $neutral-1-a8
 
 // Properties
@@ -30,7 +30,7 @@ $_cookiebar-background: var(--#{$prefix}color-slate-36); // was $neutral-1-a8
   width: 100%;
   z-index: $_cookiebar-z-index;
   background-color: $_cookiebar-background;
-  padding: $v-gap * 3 $v-gap * 4;
+  padding: var(--#{$prefix}spacing-m) var(--#{$prefix}spacing-l);
 
   &.cookiebar-top {
     bottom: auto;
@@ -53,7 +53,7 @@ $_cookiebar-background: var(--#{$prefix}color-slate-36); // was $neutral-1-a8
 
   .cookiebar-buttons {
     text-align: right;
-    margin-top: $v-gap * 4;
+    margin-top: var(--#{$prefix}spacing-l);
     padding: 0;
     line-height: 1.25em;
   }
@@ -74,7 +74,7 @@ $_cookiebar-background: var(--#{$prefix}color-slate-36); // was $neutral-1-a8
       cursor: pointer;
     }
     &:last-child {
-      margin-left: $v-gap * 4;
+      margin-left: var(--#{$prefix}spacing-l);
     }
     &:not(.cookiebar-confirm) {
       color: $_cookiebar-btn-color; // Missing in the UI kit
@@ -97,14 +97,14 @@ $_cookiebar-background: var(--#{$prefix}color-slate-36); // was $neutral-1-a8
 //Tablet vertical
 @include media-breakpoint-up(md) {
   .cookiebar {
-    padding: $v-gap * 4 $v-gap * 6;
+    padding: var(--#{$prefix}spacing-l) var(--#{$prefix}spacing-xxl);
     &.show {
       display: flex;
       justify-content: space-between;
     }
     p {
       width: 60%;
-      margin-right: $v-gap * 3;
+      margin-right: var(--#{$prefix}spacing-m);
       br {
         display: block;
       }
@@ -120,7 +120,7 @@ $_cookiebar-background: var(--#{$prefix}color-slate-36); // was $neutral-1-a8
 //Tablet horizontal / small desktop
 @include media-breakpoint-up(lg) {
   .cookiebar {
-    max-width: $v-gap * 104;
+    max-width: $_cookiebar-max-width;
     left: 50%;
     right: auto;
     transform: translateX(-50%);
