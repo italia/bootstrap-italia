@@ -1,8 +1,5 @@
 @use '../base/config' as *;
-@use '../base/variables' as *;
-@use '../base/functions' as *;
 @use '../base/mixins/transition' as *;
-@use '../base/mixins/breakpoints' as *;
 
 // Component: Accordion
 //
@@ -18,21 +15,6 @@ $_accordion-chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
 $_accordion-plus: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M20,12.5h-7.5V20h-1v-7.5H4v-1h7.5V4h1v7.5H20V12.5z'/%3E%3C/svg%3E");
 $_accordion-minus: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M20,12.5H4v-1h16V12.5z'/%3E%3C/svg%3E");
 
-// Icon colors and focus values, Sass because they go into the SVG data URIs
-$_accordion-color: $body-color;
-
-$_accordion-button-color: $_accordion-color;
-$_accordion-button-active-color: shade-color($primary, 10%);
-
-$_accordion-button-focus-border-color: $input-focus-border-color;
-$_accordion-button-focus-box-shadow: $btn-focus-box-shadow;
-
-$_accordion-icon-color: $_accordion-button-color;
-$_accordion-icon-active-color: $_accordion-button-active-color;
-
-$_accordion-button-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='#{$_accordion-icon-color}'><path fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/></svg>");
-$_accordion-button-active-icon: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='#{$_accordion-icon-active-color}'><path fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/></svg>");
-
 // Properties
 //
 
@@ -47,14 +29,8 @@ $_accordion-button-active-icon: url("data:image/svg+xml,<svg xmlns='http://www.w
   --#{$prefix}accordion-border-width: 0; // Controls the border width for the accordion wrapper.
   --#{$prefix}accordion-body-padding-x: var(--#{$prefix}spacing-m); // Controls the horizontal padding for the accordion body, using spacing tokens.
   --#{$prefix}accordion-body-padding-y: var(--#{$prefix}spacing-s); // Controls the vertical padding for the accordion body, using spacing tokens.
-  --#{$prefix}accordion-btn-active-icon: #{escape-svg($_accordion-button-active-icon)}; // Controls the icon for the active accordion button.
   --#{$prefix}accordion-btn-bg: var(--#{$prefix}accordion-background); // Controls the background color for the accordion button.
   --#{$prefix}accordion-btn-color: var(--#{$prefix}color-text-primary); // Controls the text color for the accordion button, using color tokens.
-  --#{$prefix}accordion-btn-focus-border-color: #{$_accordion-button-focus-border-color}; // Controls the border color for the accordion button on focus.
-  --#{$prefix}accordion-btn-focus-box-shadow: #{$_accordion-button-focus-box-shadow}; // Controls the box shadow for the accordion button on focus.
-  --#{$prefix}accordion-btn-icon: #{escape-svg($_accordion-button-icon)}; // Controls the icon for the accordion button.
-  --#{$prefix}accordion-btn-icon-transform: rotate(-180deg); // Controls the transform for the accordion button icon when active.
-  --#{$prefix}accordion-btn-icon-transition: transform 0.2s ease-in-out; // Controls the transition for the accordion button icon.
   --#{$prefix}accordion-btn-icon-width: 1.25rem; // Controls the width of the accordion button icon.
   --#{$prefix}accordion-btn-line-height: var(--#{$prefix}font-leading-1); // Controls the line height for the accordion button, using font tokens.
   --#{$prefix}accordion-btn-padding-x: var(--#{$prefix}spacing-m); // Controls the horizontal padding for the accordion button, using spacing tokens.
@@ -86,24 +62,15 @@ $_accordion-button-active-icon: url("data:image/svg+xml,<svg xmlns='http://www.w
   &:not(.collapsed) {
     background-color: var(--#{$prefix}accordion-active-bg);
     color: var(--#{$prefix}accordion-active-color);
-
-    &::after {
-      background-image: var(--#{$prefix}accordion-btn-active-icon);
-      transform: var(--#{$prefix}accordion-btn-icon-transform);
-    }
   }
 
-  // Accordion icon
+  // Icon box: the chevron itself is drawn by .accordion-header .accordion-button::after
   &::after {
     content: '';
     flex-shrink: 0;
     width: var(--#{$prefix}accordion-btn-icon-width);
     height: var(--#{$prefix}accordion-btn-icon-width);
     margin-left: auto;
-    background-image: var(--#{$prefix}accordion-btn-icon);
-    background-repeat: no-repeat;
-    background-size: var(--#{$prefix}accordion-btn-icon-width);
-    @include transition(var(--#{$prefix}accordion-btn-icon-transition));
   }
 
   &:hover {
@@ -112,9 +79,7 @@ $_accordion-button-active-icon: url("data:image/svg+xml,<svg xmlns='http://www.w
 
   &:focus {
     z-index: 3;
-    border-color: var(--#{$prefix}accordion-btn-focus-border-color);
     outline: 0;
-    box-shadow: var(--#{$prefix}accordion-btn-focus-box-shadow);
   }
 }
 

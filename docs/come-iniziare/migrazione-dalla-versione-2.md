@@ -91,6 +91,10 @@ Alcuni esempi:
   - Versione 2: `--bs-modal-box-shadow`, `--bs-progress-box-shadow`, `--bs-border-color-translucent`, `--bs-dropdown-inner-border-radius`
   - Versione 3: rimosse, senza sostituto. Nessuna regola le applicava: la modale e la barra di avanzamento non hanno ombra, il bordo traslucido non lo legge più nessun componente e il raggio interno del menu a tendina serviva solo a un menu senza padding verticale.
 
+- **Icona e focus dell'accordion**
+  - Versione 2: `--bs-accordion-btn-icon`, `--bs-accordion-btn-active-icon`, `--bs-accordion-btn-icon-transform`, `--bs-accordion-btn-icon-transition`, `--bs-accordion-btn-focus-border-color`, `--bs-accordion-btn-focus-box-shadow` (nelle beta della versione 3 `--bsi-accordion-btn-…`)
+  - Versione 3: rimosse, senza sostituto. Con il markup documentato (`.accordion-header .accordion-button`) non avevano effetto: lo chevron è disegnato come maschera e segue il colore del testo del pulsante (`--bsi-accordion-btn-color`, `--bsi-accordion-active-color`), il focus da tastiera usa l'anello `--bsi-focus-*`. Resta `--bsi-accordion-btn-icon-width`, che regola la dimensione dei segni più e meno della variante con l'icona a sinistra.
+
 Le CSS custom properties di ogni componente sono documentate nella tabella Properties delle relative schede di dettaglio. 
 
 ### Classi di utility dei colori
