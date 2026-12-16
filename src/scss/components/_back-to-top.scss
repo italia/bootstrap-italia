@@ -1,5 +1,4 @@
 @use '../base/config' as *;
-@use '../base/variables' as *;
 @use '../base/mixins/breakpoints' as *;
 
 /*back to top*/
@@ -41,7 +40,7 @@
   transform: scale(0.7);
   transform-origin: center center;
   transition:
-    $transition-base,
+    all var(--#{$prefix}transition-instant) ease-in-out,
     transform 0.25s cubic-bezier(0.75, -0.5, 0, 1.75),
     visibility 0.3s linear,
     opacity 0.3s ease-in-out;
@@ -67,7 +66,7 @@
     opacity: 1;
     transform: scale(1);
     transition:
-      $transition-base,
+      all var(--#{$prefix}transition-instant) ease-in-out,
       transform 0.05s ease-out,
       visibility 0s linear,
       opacity 0.1s ease-in-out;
