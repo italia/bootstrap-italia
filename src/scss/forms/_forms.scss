@@ -439,6 +439,14 @@ input::-webkit-datetime-edit {
       border-color: var(--#{$prefix}color-border-secondary-hover);
     }
 
+    // Invalid state: only the border turns red, the fill of a checked box
+    // stays the checked color. The label keeps its color: the error is
+    // carried by the border and the feedback message.
+    &:is(.is-invalid, [aria-invalid='true']):not(:disabled) + label::after,
+    .was-validated &:invalid + label::after {
+      border-color: var(--#{$prefix}color-border-danger);
+    }
+
     // Disabled state
     &:disabled + label {
       opacity: 1;
@@ -521,6 +529,13 @@ input::-webkit-datetime-edit {
     // Hover state
     + label:hover::before {
       border-color: var(--#{$prefix}color-border-secondary-hover);
+    }
+
+    // Invalid state: red outer circle, the dot of a checked radio stays the
+    // checked color (see the checkbox above).
+    &:is(.is-invalid, [aria-invalid='true']):not(:disabled) + label::before,
+    .was-validated &:invalid + label::before {
+      border-color: var(--#{$prefix}color-border-danger);
     }
 
     // Disabled state
