@@ -108,7 +108,6 @@ p.it-card-text a {
   }
 
   &.form-check-group {
-    :focus:not([data-focus-mouse='true']),
     [type='checkbox']:focus + label,
     [type='radio']:focus + label {
       width: 100%;
