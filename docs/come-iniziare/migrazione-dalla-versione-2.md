@@ -87,9 +87,9 @@ Alcuni esempi:
   - Versione 2: `--bs-gray-100`…`--bs-gray-900` (nelle beta della versione 3 `--bsi-gray-100`…`--bsi-gray-900`)
   - Versione 3: i token `--bsi-color-*`, ad esempio `--bsi-color-background-muted` (il grigio 100), `--bsi-color-background-subtle` (300) e `--bsi-color-text-base` (900), vedi [Colori]({{ site.baseurl }}/docs/personalizzare-la-libreria/colori/).
 
-- **Custom properties di Bootstrap senza effetto**
+- **Custom properties di Bootstrap rimosse senza sostituto**
   - Versione 2: `--bs-modal-box-shadow`, `--bs-progress-box-shadow`, `--bs-border-color-translucent`, `--bs-dropdown-inner-border-radius`
-  - Versione 3: rimosse, senza sostituto. Nessuna regola le applicava: la modale e la barra di avanzamento non hanno ombra, il bordo traslucido non lo legge più nessun componente e il raggio interno del menu a tendina serviva solo a un menu senza padding verticale.
+  - Versione 3: rimosse, senza sostituto. Le ombre della modale e della barra di avanzamento e il raggio interno del menu a tendina non li applicava nessuna regola: la modale e la barra di avanzamento non hanno ombra e il raggio interno serviva solo a un menu senza padding verticale. `--bs-border-color-translucent` dava il colore al bordo della modale e alla freccia del popover: nella versione 3 la modale non ha bordo e il popover, freccia compresa, usa `--bsi-popover-border-color`.
 
 - **Icona e focus dell'accordion**
   - Versione 2: `--bs-accordion-btn-icon`, `--bs-accordion-btn-active-icon`, `--bs-accordion-btn-icon-transform`, `--bs-accordion-btn-icon-transition`, `--bs-accordion-btn-focus-border-color`, `--bs-accordion-btn-focus-box-shadow` (nelle beta della versione 3 `--bsi-accordion-btn-…`)
