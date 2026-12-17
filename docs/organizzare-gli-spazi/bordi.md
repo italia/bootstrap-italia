@@ -35,6 +35,35 @@ logica aggiuntiva o sottrattiva.
 {% endcapture %}{% include example.html content=example %}
 </div>
 
+### Spessore
+
+Le classi dei bordi usano lo spessore del token `--bsi-border-base` (1px). Per un bordo più spesso aggiungi una di queste classi a `.border` o a una classe dei lati:
+
+- `.border-double`: 2px, il token `--bsi-border-double`;
+- `.border-thick`: 4px, il token `--bsi-border-thick`;
+- `.border-broad`: 8px, il token `--bsi-border-broad`.
+
+<div class="bd-example-border-utils">
+{% comment %}Example name: Spessore{% endcomment %}
+{% capture example %}
+<span class="border"></span>
+<span class="border border-double"></span>
+<span class="border border-thick"></span>
+<span class="border border-broad"></span>
+<span class="border-start border-thick"></span>
+{% endcapture %}{% include example.html content=example %}
+</div>
+
+Per un altro spessore imposta `--bsi-border-base` sull'elemento, con una classe tua o con l'attributo `style`. Una regola `border-width` non basta, perché le classi dei bordi usano `!important`.
+
+```css
+.border-3px {
+  --bsi-border-base: 3px;
+}
+```
+
+Lo spessore passa anche agli elementi contenuti: se dentro usi altre classi dei bordi, prendono lo stesso spessore.
+
 ## Colore dei bordi
 
 Cambia il colore del bordo scegliendo dalla palette del tema utilizzato.
@@ -83,4 +112,6 @@ Classi per arrotondare facilmente gli angoli di un elemento.
 
 {% capture callout %}
 Le custom properties `--bsi-border-radius`, `--bsi-border-radius-sm`, `-lg`, `-xl`, `-2xl` e `-pill` sono state rimosse: i raggi dei bordi usano i token `--bsi-radius-smooth`, `--bsi-radius-rounded` e `--bsi-radius-circle`. Al posto di `--bsi-border-radius` usa `--bsi-radius-smooth`. Le classi `.rounded-top`, `.rounded-end`, `.rounded-bottom` e `.rounded-start`, così come popover, cookiebar e transfer, leggono ora `--bsi-radius-smooth`.
+
+Le classi `.border-1`…`.border-5` sono state rimosse. Per lo spessore usa `.border-double`, `.border-thick` o `.border-broad`, vedi [Spessore](#spessore).
 {% endcapture %}{% include callout-breaking.html version="3.0.0" content=callout type="danger" %}

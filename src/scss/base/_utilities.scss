@@ -13,6 +13,16 @@ $_position-values: (
   100: 100%,
 );
 
+// Border widths of Design Tokens Italia for .border-double, -thick, -broad:
+// they set --bsi-border-base, the token that .border and the side classes
+// read. Base is left out: it is the default, and .border-base would make
+// --bsi-border-base refer to itself.
+$_border-widths: (
+  double: var(--#{$prefix}border-double),
+  thick: var(--#{$prefix}border-thick),
+  broad: var(--#{$prefix}border-broad),
+);
+
 $utilities: () !default;
 // stylelint-disable-next-line scss/dollar-variable-default
 $utilities: map.merge(
@@ -155,6 +165,12 @@ $utilities: map.merge(
         'border-opacity': 1,
       ),
       values: $utilities-border-colors,
+    ),
+    'border-width': (
+      css-var: true,
+      css-variable-name: border-base,
+      class: border,
+      values: $_border-widths,
     ),
     'border-opacity': (
       css-var: true,

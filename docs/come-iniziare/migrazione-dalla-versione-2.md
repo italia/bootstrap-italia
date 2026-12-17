@@ -146,7 +146,7 @@ Le mappe `$theme-colors`, `$colors` e `$grays` non generano più classi (vedi [C
 
 Le mappe e le costanti che generano classi senza essere configurabili non sono più esposte da `base/_variables.scss`: `$position-values`, `$aspect-ratios`, `$escaped-characters`, `$font-weight-lighter`…`$font-weight-bolder` e `$line-height-base`, `-sm`, `-lg`. Le classi che ne derivano restano uguali; `.fw-light`, `.fw-normal`, `.fw-semibold`, `.fw-bold` e `.lh-base` leggono i token (`--bsi-font-weight-thin`, `-base`, `-solid`, `-strong`, `--bsi-body-leading`). Il punto d'ingresso `bootstrap-italia.scss` inoltra solo le [variabili Sass di configurazione](#variabili-sass-di-configurazione).
 
-Le classi `.border-1`…`.border-5` sono state rimosse insieme alla mappa `$border-widths`: impostavano `--bsi-border-width`, che `.border` non legge, quindi non avevano effetto. Per uno spessore diverso scrivi `border-width` sull'elemento.
+Le classi `.border-1`…`.border-5` sono state rimosse insieme alla mappa `$border-widths`. Nella versione 2 davano lo spessore del bordo di `.border` e delle classi dei lati; nelle beta della versione 3 non avevano effetto. Al loro posto ci sono `.border-double` (2px), `.border-thick` (4px) e `.border-broad` (8px), che seguono gli spessori di Design Tokens Italia; per gli altri spessori vedi [Bordi]({{ site.baseurl }}/docs/organizzare-gli-spazi/bordi/#spessore).
 
 Sono stati rimossi anche mixin e funzioni che non venivano più usati:
 
