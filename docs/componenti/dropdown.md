@@ -37,8 +37,7 @@ Altresì è da notare che, su **Safari e VoiceOver (macOS/iOS)**, se il componen
 
 ## Dropdown button
 
-Ogni singolo `.btn` può essere trasformato in un pulsante per l'apertura di dropdown con del semplice markdown HTML.
-Il design di default dei dropdown richiede l'applicazione della classe `.btn-dropdown`. I link o le voci all'interno del dropdown devono essere contenute in un elemento `.link-list`. Nelle liste di link il testo della voce va racchiuso in uno `<span>`, sia nei link (`<a class="list-item">`) sia nei pulsanti (`<button type="button" class="list-item">`): colore, hover e sottolineatura sono applicati a quell'elemento. Fanno eccezione le liste dell'header slim e del footer, che hanno stili propri.
+Ogni `.btn` con l'attributo `data-bs-toggle="dropdown"` può aprire un dropdown. Il pulsante di apertura può avere l'aspetto di un link, con la classe `.btn-dropdown` (testo sottolineato, senza sfondo e senza padding, alto quanto la riga con l'icona), oppure di un pulsante pieno, con una delle varianti di colore. Le voci all'interno del dropdown devono essere contenute in un elemento `.link-list`. Nelle liste di link il testo della voce va racchiuso in uno `<span>`, sia nei link (`<a class="list-item">`) sia nei pulsanti (`<button type="button" class="list-item">`): colore, hover e sottolineatura sono applicati a quell'elemento. Fanno eccezione le liste dell'header slim e del footer, che hanno stili propri.
 
 {% comment %}Example name: Base, con pulsante{% endcomment %}
 {% capture example %}
@@ -62,7 +61,7 @@ Il design di default dei dropdown richiede l'applicazione della classe `.btn-dro
 
 ### Dropdown button varianti
 
-Ovviamente sono disponibili [tutte le varianti]({{ site.baseurl }}/docs/componenti/buttons/#varianti-di-colore) già disponibili per i pulsanti. Di seguito, un esempio di utilizzo con classi `.btn-primary`, `.btn-secondary` e `.btn-danger`:
+Per un pulsante di apertura pieno usa, al posto di `.btn-dropdown`, una delle [varianti di colore]({{ site.baseurl }}/docs/componenti/buttons/#varianti-di-colore) dei pulsanti: il pulsante ha il padding e l'altezza degli altri pulsanti. Di seguito, un esempio con le classi `.btn-primary`, `.btn-secondary` e `.btn-danger`:
 
 {% comment %}Example name: Con varianti di pulsanti{% endcomment %}
 {% capture example %}
@@ -109,6 +108,31 @@ Ovviamente sono disponibili [tutte le varianti]({{ site.baseurl }}/docs/componen
         <li><a class="dropdown-item list-item" href="#"><span>Azione 2</span></a></li>
         <li><a class="dropdown-item list-item" href="#"><span>Azione 3</span></a></li>
       </ul>
+    </div>
+  </div>
+</div>
+{% endcapture %}{% include example.html content=example %}
+
+Accanto a pulsanti pieni, metti il pulsante link (`.btn-dropdown`) in un contenitore flex con gli elementi centrati in verticale (`.d-flex` e `.align-items-center`) e aggiungi `.d-flex` anche al contenitore `.dropdown`: senza, la riga di testo del contenitore lo rende più alto del pulsante e il link scende di qualche pixel.
+
+{% comment %}Example name: Accanto ad altri pulsanti{% endcomment %}
+{% capture example %}
+
+<div class="d-flex flex-wrap align-items-center gap-4">
+  <button type="button" class="btn btn-primary">Etichetta pulsante</button>
+  <div class="dropdown d-flex">
+    <button class="btn btn-dropdown btn-icon dropdown-toggle" type="button" id="dropdownMenuRow" data-bs-toggle="dropdown" aria-expanded="false">
+      Apri dropdown
+      <svg class="icon-expand icon icon-sm icon-primary"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-expand"></use></svg>
+    </button>
+    <div class="dropdown-menu" role="group" aria-labelledby="dropdownMenuRow">
+      <div class="link-list-wrapper">
+        <ul class="link-list">
+          <li><a class="dropdown-item list-item" href="#"><span>Azione 1</span></a></li>
+          <li><a class="dropdown-item list-item" href="#"><span>Azione 2</span></a></li>
+          <li><a class="dropdown-item list-item" href="#"><span>Azione 3</span></a></li>
+        </ul>
+      </div>
     </div>
   </div>
 </div>
@@ -573,7 +597,7 @@ Le opzioni possono essere passate tramite gli attributi data o tramite JavaScrip
 - Per quanto riguarda le icone le classi che ne controllano il colore potrebbero aver cambiato nome, ad esempio `.icon-white` diventa `.icon-inverse`.
 - Aggiunta classe `.dropdown-item` alla voce attiva nell'esempio di menu voci attive ed a tutti agli elementi dei menu dropdown laddove mancava.
 - Corretto markup dell'intestazione nel Menu con intestazioni e separatori, `<div>` diventa `<h4>`. Sarà da far attenzione alla corretta gerarchia in pagina di questa intestazione scegliendone il livello a seconda del contesto. 
-- Aggiunta la classe `.btn-icon` al pulsante di apertura con icona (`.dropdown-toggle`), per allineare icona e testo e avere la stessa altezza degli altri pulsanti con icona.
+- Aggiunta la classe `.btn-icon` al pulsante di apertura con icona (`.dropdown-toggle`), per allineare icona e testo. Con le varianti di colore il pulsante ha anche la stessa altezza degli altri pulsanti con icona.
 - Aggiunto `role="group"` al contenitore `.dropdown-menu` degli esempi, insieme ad `aria-labelledby` riferito al pulsante di apertura. Nelle varianti di colore sono stati aggiunti anche l'`id` al pulsante e `aria-labelledby` al menu.
 - Tolto `aria-haspopup="true"` dai pulsanti di apertura degli esempi: il menu è una lista di link, non un `role="menu"`. L'attributo va usato solo con `role="menu"` e voci `role="menuitem"`, come spiegato nel paragrafo sull'accessibilità.
 {% endcapture %}{% include callout-breaking.html content=callout version="3.0.0" type="danger" %}
