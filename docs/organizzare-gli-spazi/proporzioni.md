@@ -126,5 +126,7 @@ Le classi `.ratio-1x1`, `.ratio-3x2`, `.ratio-4x3`, `.ratio-16x9` e `.ratio-21x9
 ## Breaking change
 
 {% capture callout %}
-La variabile per il controllo della proporzione custom è ora `--bsi-aspect-ratio`, non `--bs-aspect-ratio`.
-{% endcapture %}{% include callout-breaking.html content=callout version="3.0.0" type="danger" %}
+
+- La variabile per il controllo della proporzione custom è ora `--bsi-aspect-ratio`, non `--bs-aspect-ratio`.
+- La mappa Sass `$aspect-ratios` non si modifica più in compilazione. Per una proporzione diversa usa `--bsi-aspect-ratio`, vedi [Aggiungere proporzioni](#aggiungere-proporzioni).
+  {% endcapture %}{% include callout-breaking.html content=callout version="3.0.0" type="danger" %}
