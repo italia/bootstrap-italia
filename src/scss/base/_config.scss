@@ -1,5 +1,7 @@
 // base/_config.scss
-// Variabili di configurazione primitive (NON dipendono da funzioni custom)
+// Prefix of the custom properties. Every module reads it, so it has a file
+// of its own with no dependencies. Configurable with
+// @use 'bootstrap-italia' with ($prefix: ...).
 
 // Prefix for :root CSS variables
 $prefix: bsi- !default;
