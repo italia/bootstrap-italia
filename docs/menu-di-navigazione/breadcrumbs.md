@@ -86,5 +86,5 @@ Quando la versione su sfondo scuro viene utilizzata su un fondo di colore differ
 
 {% capture callout %}
 - Per la versione su sfondo scuro il colore delle icone dovrà essere impostato manualmente con la classe `.icon-inverse` per renderle visibili su sfondo scuro.
-- Il separatore non è più generato dal CSS e sono state rimosse le custom properties `--bsi-breadcrumb-divider`, `--bsi-breadcrumb-divider-flipped`, `--bsi-breadcrumb-divider-color` e `--bsi-breadcrumb-item-padding-x`. Il separatore si scrive nel markup: se una `.breadcrumb` non lo ha, aggiungi `<span class="separator" aria-hidden="true">/</span>` dopo il link di ogni voce tranne l'ultima, come negli esempi. Il colore del separatore si cambia con `--bsi-breadcrumb-separator-color`.
+- Il separatore generato dal CSS non c'è più. In versione 2 compariva solo nelle `.breadcrumb` senza `.breadcrumb-container`, un markup non documentato da Bootstrap Italia. Con il markup documentato, che ha già `<span class="separator" aria-hidden="true">` in ogni voce, non cambia niente; altrimenti aggiungi lo span dopo il link di ogni voce tranne l'ultima, come negli esempi.
 {% endcapture %}{% include callout.html content=callout version="3.0.0" type="danger" %}
