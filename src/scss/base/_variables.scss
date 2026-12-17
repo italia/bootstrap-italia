@@ -1,4 +1,9 @@
 // base/_variables.scss
+// Build configuration: options, grid and spacers that decide which classes
+// and media queries are generated. Every variable here is public and
+// configurable with @use 'bootstrap-italia' with (...). Values that are
+// not configurable stay private in the file that reads them; colors,
+// typography and spacing are custom properties.
 @use 'sass:list';
 @use 'sass:map';
 @use 'sass:math';
