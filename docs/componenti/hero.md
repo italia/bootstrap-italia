@@ -17,7 +17,7 @@ Gli elementi da cui è composto sono:
 - Uno o più pulsanti (call to action)
 - Immagine di background
 
-Poiché il componente occupa in larghezza l'intera pagina, consulta la **[pagina di esempio]**({{ site.baseurl }}/docs/esempi/hero/){:target="\_blank"} per visualizzare tutte le varianti in un contesto reale.
+Poiché il componente occupa in larghezza l'intera pagina, consulta la [**pagina di esempio**]({{ site.baseurl }}/docs/esempi/hero/) per visualizzare tutte le varianti in un contesto reale.
 
 {% capture callout %}
 
