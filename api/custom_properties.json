@@ -171,15 +171,6 @@
             "variable-name": "--bsi-accordion-body-padding-y"
         },
         {
-            "description": "Controls the icon for the active accordion button.",
-            "files": [
-                "_accordion.scss"
-            ],
-            "other_values": [],
-            "value": "#{escape-svg($_accordion-button-active-icon)}",
-            "variable-name": "--bsi-accordion-btn-active-icon"
-        },
-        {
             "description": "Controls the background color for the accordion button.",
             "files": [
                 "_accordion.scss"
@@ -196,51 +187,6 @@
             "other_values": [],
             "value": "var(--bsi-color-text-primary)",
             "variable-name": "--bsi-accordion-btn-color"
-        },
-        {
-            "description": "Controls the border color for the accordion button on focus.",
-            "files": [
-                "_accordion.scss"
-            ],
-            "other_values": [],
-            "value": "#{$_accordion-button-focus-border-color}",
-            "variable-name": "--bsi-accordion-btn-focus-border-color"
-        },
-        {
-            "description": "Controls the box shadow for the accordion button on focus.",
-            "files": [
-                "_accordion.scss"
-            ],
-            "other_values": [],
-            "value": "#{$_accordion-button-focus-box-shadow}",
-            "variable-name": "--bsi-accordion-btn-focus-box-shadow"
-        },
-        {
-            "description": "Controls the icon for the accordion button.",
-            "files": [
-                "_accordion.scss"
-            ],
-            "other_values": [],
-            "value": "#{escape-svg($_accordion-button-icon)}",
-            "variable-name": "--bsi-accordion-btn-icon"
-        },
-        {
-            "description": "Controls the transform for the accordion button icon when active.",
-            "files": [
-                "_accordion.scss"
-            ],
-            "other_values": [],
-            "value": "rotate(-180deg)",
-            "variable-name": "--bsi-accordion-btn-icon-transform"
-        },
-        {
-            "description": "Controls the transition for the accordion button icon.",
-            "files": [
-                "_accordion.scss"
-            ],
-            "other_values": [],
-            "value": "transform 0.2s ease-in-out",
-            "variable-name": "--bsi-accordion-btn-icon-transition"
         },
         {
             "description": "Controls the width of the accordion button icon.",
@@ -1030,35 +976,6 @@
             "variable-name": "--bsi-breadcrumb-border-radius"
         },
         {
-            "description": "Controls the divider character for the breadcrumb.",
-            "files": [
-                "_breadcrumb.scss"
-            ],
-            "other_values": [],
-            "value": "'/'",
-            "variable-name": "--bsi-breadcrumb-divider"
-        },
-        {
-            "description": "Controls the divider color for the breadcrumb, using color tokens.",
-            "files": [
-                "_breadcrumb.scss"
-            ],
-            "other_values": [
-                "var(--bsi-color-text-inverse)"
-            ],
-            "value": "var(--bsi-color-border-secondary)",
-            "variable-name": "--bsi-breadcrumb-divider-color"
-        },
-        {
-            "description": "Controls the flipped divider for the breadcrumb.",
-            "files": [
-                "_breadcrumb.scss"
-            ],
-            "other_values": [],
-            "value": "var(--bsi-breadcrumb-divider)",
-            "variable-name": "--bsi-breadcrumb-divider-flipped"
-        },
-        {
             "description": "Controls the font size for the breadcrumb, using font tokens.",
             "files": [
                 "_breadcrumb.scss"
@@ -1066,15 +983,6 @@
             "other_values": [],
             "value": "var(--bsi-label-font-size)",
             "variable-name": "--bsi-breadcrumb-font-size"
-        },
-        {
-            "description": "Controls the horizontal padding for breadcrumb items, using spacing tokens.",
-            "files": [
-                "_breadcrumb.scss"
-            ],
-            "other_values": [],
-            "value": "var(--bsi-spacing-xs)",
-            "variable-name": "--bsi-breadcrumb-item-padding-x"
         },
         {
             "description": "Controls the link color for the breadcrumb, using color tokens.",
@@ -2793,14 +2701,15 @@
             "variable-name": "--bsi-hero-category-font-size"
         },
         {
-            "description": "Controls the height of the hero",
+            "description": "Controls the minimum height of the hero (400px from the lg breakpoint)",
             "files": [
                 "_hero.scss"
             ],
             "other_values": [
-                "300px"
+                "230px",
+                "400px"
             ],
-            "value": "400px",
+            "value": "300px",
             "variable-name": "--bsi-hero-height"
         },
         {
@@ -2821,8 +2730,7 @@
                 "_hero.scss"
             ],
             "other_values": [
-                "96px",
-                "var(--bsi-spacing-xl)"
+                "96px"
             ],
             "value": "4.5rem",
             "variable-name": "--bsi-hero-overlap-spacing-inset"
@@ -2853,7 +2761,10 @@
             "files": [
                 "_hero.scss"
             ],
-            "other_values": [],
+            "other_values": [
+                "var(--bsi-spacing-3xl)",
+                "var(--bsi-spacing-m)"
+            ],
             "value": "calc(var(--bsi-spacing-l) + var(--bsi-spacing-s))",
             "variable-name": "--bsi-hero-padding-y"
         },
@@ -3563,7 +3474,7 @@
                 "_modal.scss"
             ],
             "other_values": [
-                "#{min($v-gap * 8, 10vh)}",
+                "#{min($_modal-scrollable-margin, 10vh)}",
                 "0",
                 "0.5rem",
                 "1.5rem"
@@ -3710,6 +3621,7 @@
             ],
             "other_values": [
                 "var(--bsi-color-text-inverse)",
+                "var(--bsi-icon-disabled)",
                 "var(--bsi-icon-primary)",
                 "var(--bsi-icon-secondary-hover)"
             ],
@@ -4769,6 +4681,42 @@
             "other_values": [],
             "value": "#d9dadb",
             "variable-name": "--bsi-color-slate-85"
+        },
+        {
+            "description": "Neutral color (image placeholder, upload avatar)",
+            "files": [
+                "_root.scss"
+            ],
+            "other_values": [],
+            "value": "#ebeced",
+            "variable-name": "--bsi-color-slate-93"
+        },
+        {
+            "description": "Neutral color, base value (docs sidebar)",
+            "files": [
+                "_root.scss"
+            ],
+            "other_values": [],
+            "value": "#262626",
+            "variable-name": "--bsi-color-gray-15"
+        },
+        {
+            "description": "Default theme color, base value (docs examples)",
+            "files": [
+                "_root.scss"
+            ],
+            "other_values": [],
+            "value": "#0066cc",
+            "variable-name": "--bsi-color-blue-40"
+        },
+        {
+            "description": "Blue (active transfer buttons)",
+            "files": [
+                "_root.scss"
+            ],
+            "other_values": [],
+            "value": "#207ad5",
+            "variable-name": "--bsi-color-blue-48"
         },
         {
             "description": "Black, for backdrops and the .text-black and .bg-black utilities",
