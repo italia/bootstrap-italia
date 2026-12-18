@@ -17,7 +17,7 @@
 .it-hero-wrapper {
   --#{$prefix}hero-background-color: var(--#{$prefix}color-background-primary); // Controls the hero background color, using color tokens
   --#{$prefix}hero-category-font-size: var(--#{$prefix}label-font-size); // Controls the font size of the category text in the hero, using text tokens
-  --#{$prefix}hero-height: 400px; // Controls the height of the hero
+  --#{$prefix}hero-height: 300px; // Controls the minimum height of the hero (400px from the lg breakpoint)
   --#{$prefix}hero-overlap-negative-spacing: -3rem; // Controls the negative spacing for overlapping content below the hero
   --#{$prefix}hero-overlap-spacing-inset: 4.5rem; // Controls the inset spacing for overlapping content within the hero
   --#{$prefix}hero-overlay-background: transparent; // Controls the overlay background color for the hero
@@ -35,6 +35,7 @@
   position: relative;
   display: flex;
   align-items: flex-end;
+  min-height: var(--#{$prefix}hero-height);
   background-color: var(--#{$prefix}hero-background-color);
 
   @include media-breakpoint-down(sm) {
@@ -42,6 +43,7 @@
     &.it-wrapped-container {
       display: flex;
       flex-direction: column;
+      min-height: 0;
     }
   }
 
@@ -50,11 +52,6 @@
       align-items: flex-end;
       min-height: 0 !important;
     }
-  }
-
-  @include media-breakpoint-up(md) {
-    --#{$prefix}hero-height: 300px;
-    min-height: var(--#{$prefix}hero-height); // Adds min-height to the hero
   }
 
   @include media-breakpoint-up(lg) {
