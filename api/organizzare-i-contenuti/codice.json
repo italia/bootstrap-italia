@@ -13,7 +13,7 @@
     },
     {
         "name": "Input utente",
-        "content": "\nPer cambiare directory, digitare <kbd>cd</kbd> seguito dal nome della directory.<br>\nPer modificare le impostazioni, premi <kbd>ctrl</kbd> + <kbd>i</kbd>.\n"
+        "content": "\n<p>Per cambiare directory, digitare <kbd>cd</kbd> seguito dal nome della directory.</p>\n<p>Per modificare le impostazioni, premi <kbd>ctrl</kbd> + <kbd>i</kbd>.</p>\n<p>Per copiare il testo selezionato, premi <kbd><kbd>ctrl</kbd> + <kbd>c</kbd></kbd>.</p>\n"
     },
     {
         "name": "Output di esempio",
