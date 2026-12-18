@@ -34,7 +34,7 @@
 .it-hero-wrapper {
   position: relative;
   display: flex;
-  align-items: flex-end;
+  align-items: center;
   min-height: var(--#{$prefix}hero-height);
   background-color: var(--#{$prefix}hero-background-color);
 
@@ -43,6 +43,7 @@
     &.it-wrapped-container {
       display: flex;
       flex-direction: column;
+      align-items: flex-end;
       min-height: 0;
     }
   }
@@ -56,9 +57,9 @@
 
   @include media-breakpoint-up(lg) {
     --#{$prefix}hero-height: 400px;
+    --#{$prefix}hero-padding-y: var(--#{$prefix}spacing-3xl);
     --#{$prefix}hero-overlap-negative-spacing: -40px;
     --#{$prefix}hero-overlap-spacing-inset: 96px;
-    align-items: center;
 
     .it-hero-text-wrapper {
       max-width: 50vw;
@@ -66,7 +67,13 @@
   }
 
   &.it-hero-small-size {
-    --#{$prefix}hero-height: 300px;
+    --#{$prefix}hero-height: 230px;
+    --#{$prefix}hero-padding-y: var(--#{$prefix}spacing-m);
+
+    @include media-breakpoint-up(lg) {
+      --#{$prefix}hero-height: 300px;
+      --#{$prefix}hero-padding-y: calc(var(--#{$prefix}spacing-l) + var(--#{$prefix}spacing-s));
+    }
   }
 
   .img-responsive-wrapper {
@@ -156,9 +163,6 @@
     margin-bottom: var(--#{$prefix}hero-overlap-negative-spacing);
     .it-hero-text-wrapper {
       padding-bottom: var(--#{$prefix}hero-overlap-spacing-inset);
-      @include media-breakpoint-up(lg) {
-        --#{$prefix}hero-overlap-spacing-inset: var(--#{$prefix}spacing-xl);
-      }
     }
   }
 }

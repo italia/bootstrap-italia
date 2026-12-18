@@ -51,8 +51,9 @@ Nel caso di un componente hero con sola immagine utilizzare il tag `section` con
 {% endcapture %}{% include example.html content=example %}
 
 ### Versione small
-Per ottenere il componente Hero nella sua versione più piccola:  
-aggiungere alla section `.it-hero-wrapper` la classe `.it-hero-small-size`.
+Per ottenere il componente Hero nella sua versione più piccola, aggiungere alla section `.it-hero-wrapper` la classe `.it-hero-small-size`.
+
+La classe dimezza lo spazio sopra e sotto il contenuto testuale e riduce l'altezza minima: da 300px a 230px e, da 992px in su, da 400px a 300px.
 
 {% comment %}Example name: Con immagine, piccolo{% endcomment %}
 {% capture example %}
