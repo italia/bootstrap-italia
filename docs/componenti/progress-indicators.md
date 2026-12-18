@@ -141,8 +141,30 @@ Le Progress Bar sono costruite con due elementi HTML, CSS in linea per impostare
 
 #### Accessibilità
 
-Per rendere accessibile l’elemento `.progress-bar` sono necessari alcuni attributi `role` e `ARIA`.
+L'elemento `.progress-bar` deve avere `role="progressbar"` e un nome accessibile: usa `aria-labelledby` per collegarlo a un testo visibile che lo descrive, se disponibile; altrimenti specifica un nome con `aria-label`.
+
+Imposta `aria-valuenow`, `aria-valuemin` e `aria-valuemax` per comunicare il valore corrente e i limiti della progressione. In alternativa alla percentuale numerica annunciata dallo screen reader, puoi specificare `aria-valuetext` quando una descrizione testuale, come “Caricamento quasi completato”, rende il valore più comprensibile.
+
+Se la barra indica il caricamento di una regione della pagina, imposta `aria-busy="true"` sulla regione e collega la regione alla barra con `aria-describedby`. Quando il contenuto è disponibile, imposta `aria-busy="false"` o rimuovi l'attributo.
 {% endcapture %}{% include callout.html content=callout type="accessibility" %}
+
+Esempio di regione in caricamento: il nome della progress bar è associato a un testo visibile e il valore è accompagnato da una descrizione testuale.
+
+```html
+<section aria-busy="true" aria-describedby="progressbar-profile" aria-labelledby="heading-profile">
+  <h2 id="heading-profile">Profilo</h2>
+</section>
+<p id="progressbar-profile-label">Caricamento profilo</p>
+<div
+  id="progressbar-profile"
+  role="progressbar"
+  aria-labelledby="progressbar-profile-label"
+  aria-valuenow="75"
+  aria-valuemin="0"
+  aria-valuemax="100"
+  aria-valuetext="Caricamento quasi completato"
+></div>
+```
 
 ### Esempio
 
@@ -158,22 +180,22 @@ Per rendere accessibile l’elemento `.progress-bar` sono necessari alcuni attri
 
 Per aggiungere etichette con testo che indica il progresso racchiudere la Progress Bar in un `<div>` con classe `.progress-bar-wrapper` e aggiungere un `<div>` interno con classe `.progress-bar-label`.
 
-Non dimenticare il testo esplicativo dedicato agli Screen Reader all'interno di questo elemento.
+Collega l'etichetta visibile alla barra con `aria-labelledby`, così da fornire alla progressbar un nome accessibile.
 
 {% comment %}Example name: Barra di progresso, con etichetta{% endcomment %}
 {% capture example %}
 
 <div class="progress-bar-wrapper">
-  <div class="progress-bar-label"><span class="visually-hidden">Progresso </span>35%</div>
+  <div class="progress-bar-label" id="progressbar-label">Caricamento: 35%</div>
   <div class="progress">
-    <div class="progress-bar" role="progressbar" style="width: 50%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100" aria-label="Caricamento"></div>
+    <div class="progress-bar" role="progressbar" style="width: 50%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100" aria-labelledby="progressbar-label"></div>
   </div>
 </div>
 {% endcapture %}{% include example.html content=example %}
 
 ### Progresso Indeterminato
 
-Quando non è possibile stabilire una percentuale di progressione utilizzare una Progress Bar di tipo indeterminato, aggiungendo una classe `.progress-indeterminate` al contenitore `.progress` ed eliminando gli attributi `aria-` dalla Progress Bar.
+Quando non è possibile stabilire una percentuale di progressione utilizzare una Progress Bar di tipo indeterminato, aggiungendo una classe `.progress-indeterminate` al contenitore `.progress` e omettendo `aria-valuenow`. La barra deve comunque avere un nome accessibile tramite `aria-label` o `aria-labelledby`.
 
 {% comment %}Example name: Progresso indeterminato{% endcomment %}
 {% capture example %}
@@ -218,7 +240,7 @@ La Progress Bar può essere integrata in un pulsante Primario o Secondario con c
       <button type="button" class="btn btn-primary btn-progress disabled" disabled>
         Label pulsante <svg class="icon icon-inverse"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-github"></use></svg>
         <span class="progress">
-        <span class="progress-bar" role="progressbar" style="width: 50%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"></span>
+        <span class="progress-bar" role="progressbar" style="width: 50%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100" aria-label="Caricamento"></span>
       </span>
       </button>
     </div>
@@ -227,7 +249,7 @@ La Progress Bar può essere integrata in un pulsante Primario o Secondario con c
       <button type="button" class="btn btn-secondary btn-progress disabled" disabled>
         Label pulsante <svg class="icon icon-inverse"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-github"></use></svg>
         <span class="progress">
-        <span class="progress-bar" role="progressbar" style="width: 50%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"></span>
+        <span class="progress-bar" role="progressbar" style="width: 50%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100" aria-label="Caricamento"></span>
       </span>
       </button>
     </div>
