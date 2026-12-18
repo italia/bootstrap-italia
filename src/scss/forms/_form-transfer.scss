@@ -38,7 +38,8 @@ $_transfer-active-color: var(--#{$prefix}color-blue-48); // was $primary-a5
     }
 
     input.semi-checked:not(:checked) + label::before {
-      top: 13px;
+      top: 15px;
+      top: calc(15px + max(0px, (1lh - 20px) / 2));
       left: 4px;
       width: 12px;
       height: 2px;
@@ -76,8 +77,8 @@ $_transfer-active-color: var(--#{$prefix}color-blue-48); // was $primary-a5
 
       // Same as above, with the top padding too.
       [type='checkbox'] {
-        top: var(--#{$prefix}spacing-m);
-        top: calc(var(--#{$prefix}spacing-m) + max(0px, calc((1lh - 20px) / 2)));
+        top: calc(var(--#{$prefix}spacing-m) + 2px);
+        top: calc(var(--#{$prefix}spacing-m) + 2px + max(0px, calc((1lh - 20px) / 2)));
       }
 
       [type='checkbox'] + label {
