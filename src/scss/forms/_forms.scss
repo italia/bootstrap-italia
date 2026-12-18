@@ -313,17 +313,27 @@ input::-webkit-datetime-edit {
 
   // The input is invisible, but screen readers draw their focus outline on
   // it: give it the box of the control drawn by the label (20x20, top left).
+  // The control moves down to stay centred on the first line when the
+  // leading grows (see the checkbox shape below): the input takes the font
+  // size and leading of the label, so 1lh is the same and it follows.
   [type='checkbox'],
   [type='radio'] {
     position: absolute;
     top: 0;
+    top: max(0px, calc((1lh - 20px) / 2));
     left: 0;
     width: 20px;
     height: 20px;
     min-height: 0; // reset the form-control-height of text inputs
     margin-top: 0;
     margin-left: 0;
+    font-size: var(--#{$prefix}label-font-size);
+    line-height: var(--#{$prefix}label-leading);
     opacity: 0;
+
+    @include media-breakpoint-up(sm) {
+      font-size: var(--#{$prefix}label-font-size-l);
+    }
 
     + label {
       position: relative;
