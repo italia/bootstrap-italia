@@ -29,6 +29,14 @@ $_transfer-active-color: var(--#{$prefix}color-blue-48); // was $primary-a5
   .form-check {
     padding: 0 var(--#{$prefix}spacing-m);
     position: relative;
+
+    // The invisible input is placed from the padding edge of .form-check,
+    // the control is drawn by the label inside the padding: move the input
+    // onto the control, so the screen reader focus outline matches it.
+    [type='checkbox'] {
+      left: var(--#{$prefix}spacing-m);
+    }
+
     input.semi-checked:not(:checked) + label::before {
       top: 13px;
       left: 4px;
@@ -65,6 +73,13 @@ $_transfer-active-color: var(--#{$prefix}color-blue-48); // was $primary-a5
     .form-check {
       padding: var(--#{$prefix}spacing-m) var(--#{$prefix}spacing-m) var(--#{$prefix}spacing-xxs);
       margin-top: 0;
+
+      // Same as above, with the top padding too.
+      [type='checkbox'] {
+        top: var(--#{$prefix}spacing-m);
+        top: calc(var(--#{$prefix}spacing-m) + max(0px, calc((1lh - 20px) / 2)));
+      }
+
       [type='checkbox'] + label {
         display: flex;
         justify-content: space-between;
