@@ -93,7 +93,7 @@ Per chiudere la modale, si può utilizzare un pulsante con classe `.btn-close`.
 
 #### Accessibilità pulsante di chiusura
 
-**Assicurati di inserire del testo per gli screen readers**, utilizzando l'attributo `aria-label`.
+**Assicurati di inserire del testo per i lettori di schermo**, utilizzando l'attributo `aria-label`.
 {% endcapture %}{% include callout.html content=callout type="accessibility" %}
 
 {% comment %}Example name: Pulsante di chiusura, dettaglio{% endcomment %}

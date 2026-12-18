@@ -10,7 +10,7 @@ toc: true
 
 Il Rating è composto da un `<fieldset>` con classe `.rating` contenente 5 `<input type="radio">` con valori da 1 a 5.
 
-Le `<label>` contengono la descrizione per Screen Reader. L'icona della stella è generata via CSS.
+Le `<label>` contengono la descrizione per i lettori di schermo. L'icona della stella è generata via CSS.
 
 {% comment %}Example name: Base{% endcomment %}
 {% capture example %}
@@ -47,14 +47,14 @@ Per visualizzare una label descrittiva aggiungere la classe `.rating-label` al `
 
 #### Accessibilità
 
-Il tag `<legend>` contiene testo aggiuntivo per Screen Reader all'interno di uno `<span class="visually-hidden">`.
+Il tag `<legend>` contiene testo aggiuntivo per i lettori di schermo all'interno di uno `<span class="visually-hidden">`.
 
 La label con il numero di stelle dev'essere contenuta in uno `<span>` semplice.
 {% endcapture %}{% include callout.html content=callout type="accessibility" %}
 
 {% comment %}Example name: Con etichetta{% endcomment %}
 {% capture example %}
-<fieldset class="rating rating-label">
+<fieldset class="rating">
   <legend><span class="visually-hidden">Valutazione</span> <span>4 stelle</span> <span class="visually-hidden">su 5</span></legend>
   <input type="radio" id="star1b" name="ratingB" value="1" />
   <label class = "full" for="star1b">
@@ -90,7 +90,7 @@ Si consiglia di utilizzare l'attributo `disabled` sugli input radio.
 
 #### Accessibilità versione sola lettura
 
-Per rendere accessibile il contenuto è necessario aggiungere un tag `<legend>` con classe `.visually-hidden` e nascondere sia gli `<input>` sia le `<label>` utilizzando `aria-hidden="true"` su entrambi — altrimenti gli screen reader continuano ad annunciare ogni singola stella oltre all'annuncio aggregato della legend.
+Per rendere accessibile il contenuto è necessario aggiungere un tag `<legend>` con classe `.visually-hidden` e nascondere sia gli `<input>` sia le `<label>` utilizzando `aria-hidden="true"` su entrambi — altrimenti i lettori di schermo continuano ad annunciare ogni singola stella oltre all'annuncio aggregato della legend.
 {% endcapture %}{% include callout.html content=callout type="accessibility" %}
 
 {% comment %}Example name: Sola lettura{% endcomment %}

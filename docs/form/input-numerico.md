@@ -21,7 +21,7 @@ La larghezza del campo predefinita è quella del suo contenitore, per limitare l
 {% capture example %}
 <div class="w-100">
   <div class="form-group">
-    <label for="inputNumber" class="input-number-label active">Input Number inserito in una colonna a tutta larghezza</label>
+    <label for="inputNumber" class="active">Input Number inserito in una colonna a tutta larghezza</label>
     <div class="input-group input-number">
       <input type="number" class="form-control" data-bs-input id="inputNumber" name="inputNumber" value="100" step="any" />
       <span class="input-group-text align-buttons flex-column">
@@ -38,7 +38,7 @@ La larghezza del campo predefinita è quella del suo contenitore, per limitare l
 
 <div class="w-50 mt-5">
   <div class="form-group">
-    <label for="inputNumber1" class="input-number-label active">Input Number inserito in una colonna di larghezza 50%</label>
+    <label for="inputNumber1" class="active">Input Number inserito in una colonna di larghezza 50%</label>
     <div class="input-group input-number">
       <input type="number" class="form-control" data-bs-input id="inputNumber1" name="inputNumber1" value="100" step="any" />
       <span class="input-group-text align-buttons flex-column">
@@ -62,7 +62,7 @@ Aggiungendo gli attributi HTML `min=""`, `max=""` e `step=""` all'input è possi
 {% capture example %}
 <div>
   <div class="form-group">
-    <label for="inputNumber2" class="input-number-label active">Min, Max & Step</label>
+    <label for="inputNumber2" class="active">Min, Max & Step</label>
     <div class="input-group input-number">
       <input type="number" class="form-control" data-bs-input id="inputNumber2" name="inputNumber2" value="100" min="-2000" max="15000" step="500" />
       <span class="input-group-text align-buttons flex-column">
@@ -140,7 +140,7 @@ Aggiungere anche l'attributo `disabled` al campo e ai pulsanti.
 {% capture example %}
 <div>
   <div class="form-group">
-    <label for="inputNumber5" class="input-number-label active">Disabled</label>
+    <label for="inputNumber5" class="active">Disabled</label>
     <div class="input-group input-number disabled">
       <input type="number" class="form-control" data-bs-input id="inputNumber5" name="inputNumber5" value="50" min="0" max="100" step="1" disabled />
       <span class="input-group-text align-buttons flex-column">
@@ -165,7 +165,7 @@ e `disabled` ai pulsanti.
 {% capture example %}
 <div>
   <div class="form-group">
-    <label for="inputNumberReadOnly" class="input-number-label active">Contenuto in sola lettura</label>
+    <label for="inputNumberReadOnly" class="active">Contenuto in sola lettura</label>
     <div class="input-group input-number">
       <input type="number" class="form-control" data-bs-input id="inputNumberReadOnly" name="inputNumberReadOnly" value="50" min="0" max="100" step="1" readonly />
       <span class="input-group-text align-buttons flex-column">
@@ -191,7 +191,7 @@ sufficiente aggiungere la classe `input-number-adaptive`.
 {% capture example %}
 <div class="w-100">
   <div class="form-group">
-    <label for="inputNumber6" class="input-number-label active">Adattivo</label>
+    <label for="inputNumber6" class="active">Adattivo</label>
     <div class="input-group input-number input-number-adaptive">
       <input type="number" class="form-control" data-bs-input id="inputNumber6" name="inputNumber6" value="99999" step="any">
       <span class="input-group-text align-buttons flex-column">

@@ -52,11 +52,11 @@ Affinché i campi `checkbox` e `radio` risultino disabilitati occorrerà aggiung
 <fieldset>
   <legend>Gruppo di radio</legend>
   <div class="form-check">
-    <input name="gruppo3" type="radio" class="with-gap" id="radio7" checked disabled>
+    <input name="gruppo3" type="radio" id="radio7" checked disabled>
     <label for="radio7" class="disabled">Opzione 1 selezionato</label>
   </div>
   <div class="form-check">
-    <input name="gruppo3" type="radio" class="with-gap" id="radio8" disabled>
+    <input name="gruppo3" type="radio" id="radio8" disabled>
     <label for="radio8" class="disabled">Opzione 2 non selezionato</label>
   </div>
 </fieldset>

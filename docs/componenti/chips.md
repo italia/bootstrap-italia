@@ -8,7 +8,7 @@ toc: true
 
 Una chip è composta da un tag `div` con classe `.chip`. Contiene una label e, opzionalmente, un pulsante di chiusura/rimozione, un'icona o un avatar.
 
-La versione con sola label centra il testo al suo interno e richiede una classe aggiuntiva `.chip-simple`.
+La versione con sola label centra il testo al suo interno.
 
 Aggiungendo la classe `.chip-lg` al contenitore si ottiene una versione più grande della chip.
 
@@ -244,7 +244,7 @@ I gruppi di chip vengono visualizzati in linea.
     </div>
     <span class="chip-label">Etichetta</span>
     <button data-bs-dismiss='chip'>
-      <svg class="icon icon-md"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-close"></use></svg>
+      <svg class="icon icon-sm"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-close"></use></svg>
       <span class="visually-hidden">Elimina etichetta</span>
     </button>
   </div>
@@ -292,7 +292,7 @@ I gruppi di chip vengono visualizzati in linea.
 {% capture callout %}
 - È stata rimossa la classe `.chip-simple`.
 - Nelle chip con pulsante di chiusura il tag `<label>` diventa `<span>`.
-- Alle icone del pulsante di chiusura per le chip con classe `.chip-lg` viene aggiunta la classe `.icon-md`. 
+- Alle icone del pulsante di chiusura per le chip con classe `.chip-lg` viene aggiunta la classe `.icon-sm`.
 - Il pulsante di chiusura richiede ora `data-bs-dismiss="chip"` (in precedenza, dove funzionava, si usava `data-bs-dismiss="alert"` insieme alla classe `alert` aggiunta al contenitore — entrambi da rimuovere). Le chip disabilitate usano `class="disabled"` + `aria-disabled="true"` sul bottone, non più l'attributo `disabled` nativo, per restare raggiungibili da tastiera.
 - I chip con link (`<a>`) non supportano il pulsante di chiusura: un elemento interattivo non può contenerne validamente un altro. Gli esempi `chip-lg` con chiusura in "Gruppi di Chip con link" sono stati rimossi.
 {% endcapture %}{% include callout-breaking.html content=callout version="3.0.0" type="danger" %}

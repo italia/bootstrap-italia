@@ -58,7 +58,7 @@ Permette di includere **immagine e testo descrittivo** per una introduzione ai c
             <div class="dropdown-menu" role="region" aria-labelledby="megamenu-completo-A1">
               <div class="megamenu-content">
                 <div class="row">
-                  <div class="col-xs-12 col-lg-4 px-0">
+                  <div class="col-12 col-lg-4 px-0">
                     <div class="row">
                       <div class="col-12 it-vertical it-description pb-lg-3">
                         <div class="description-content px-2 ms-1">
@@ -143,7 +143,7 @@ Permette di includere **immagine e testo descrittivo** per una introduzione ai c
             <div class="dropdown-menu" role="region" aria-labelledby="megamenu-completo-A2">
               <div class="megamenu-content">
                 <div class="row">
-                  <div class="col-xs-12 col-lg-4 px-0">
+                  <div class="col-12 col-lg-4 px-0">
                     <div class="row">
                       <div class="col-12 it-vertical it-description pb-lg-3">
                         <div class="description-content px-2 ms-1">
@@ -233,7 +233,7 @@ Variante base che può contenere liste di link organizzate in tre colonne ed eve
 {% comment %}Example name: Base{% endcomment %}
 {% capture example %}
 
-<nav class="navbar navbar-expand-lg has-megamenu" aria-label="Menu principale">
+<nav class="navbar navbar-expand-lg" aria-label="Menu principale">
   <button type="button" aria-label="Mostra o nascondi il menu" class="custom-navbar-toggler" aria-controls="navbar-D" data-bs-toggle="navbarcollapsible" data-bs-target="#navbar-D" >
       <span>
         <svg role="img" class="icon"><use href="{{site.baseurl}}/dist/svg/sprites.svg#it-burger"></use></svg>
@@ -348,7 +348,7 @@ Come nella variante completa è possibile aggiungere un link "Esplora la sezione
 {% comment %}Example name: Base, con link esplora la sezione{% endcomment %}
 {% capture example %}
 
-<nav class="navbar navbar-expand-lg has-megamenu" aria-label="Menu principale">
+<nav class="navbar navbar-expand-lg" aria-label="Menu principale">
   <button type="button" aria-label="Mostra o nascondi il menu" class="custom-navbar-toggler" aria-controls="navbar-E" data-bs-toggle="navbarcollapsible" data-bs-target="#navbar-E">
       <span>
         <svg role="img" class="icon"><use href="{{site.baseurl}}/dist/svg/sprites.svg#it-burger"></use></svg>
@@ -467,7 +467,7 @@ Nel caso le voci da mostrare fossero numerose, è possibile aggiungere un link "
 {% comment %}Example name: Base, con link esplora tutti{% endcomment %}
 {% capture example %}
 
-<nav class="navbar navbar-expand-lg has-megamenu" aria-label="Menu principale">
+<nav class="navbar navbar-expand-lg" aria-label="Menu principale">
   <button type="button" aria-label="Mostra o nascondi il menu" class="custom-navbar-toggler" aria-controls="navbar-F" data-bs-toggle="navbarcollapsible" data-bs-target="#navbar-F">
       <span>
         <svg role="img" class="icon"><use href="{{site.baseurl}}/dist/svg/sprites.svg#it-burger"></use></svg>
@@ -605,7 +605,7 @@ Questi seguono le liste di link, posizionati in basso o in una colonna destra, a
 {% comment %}Example name: Base, con call to action in basso{% endcomment %}
 {% capture example %}
 
-<nav class="navbar navbar-expand-lg has-megamenu" aria-label="Menu principale">
+<nav class="navbar navbar-expand-lg" aria-label="Menu principale">
   <button type="button" aria-label="Mostra o nascondi il menu" class="custom-navbar-toggler" aria-controls="navbar-G" data-bs-toggle="navbarcollapsible" data-bs-target="#navbar-G">
       <span>
         <svg role="img" class="icon"><use href="{{site.baseurl}}/dist/svg/sprites.svg#it-burger"></use></svg>
@@ -729,7 +729,7 @@ Questi seguono le liste di link, posizionati in basso o in una colonna destra, a
 {% comment %}Example name: Base, con call to action a destra{% endcomment %}
 {% capture example %}
 
-<nav class="navbar navbar-expand-lg has-megamenu" aria-label="Menu principale">
+<nav class="navbar navbar-expand-lg" aria-label="Menu principale">
   <button type="button" aria-label="Mostra o nascondi il menu" class="custom-navbar-toggler" aria-controls="navbar-H" data-bs-toggle="navbarcollapsible" data-bs-target="#navbar-H">
       <span>
         <svg role="img" class="icon"><use href="{{site.baseurl}}/dist/svg/sprites.svg#it-burger"></use></svg>
@@ -802,7 +802,7 @@ Questi seguono le liste di link, posizionati in basso o in una colonna destra, a
                     </div>
                   </div>
                 </div>
-                <div class="col-xs-12 col-lg-4 px-0">
+                <div class="col-12 col-lg-4 px-0">
                   <div class="it-footer-link-wrapper-vertical">
                     <div class="d-flex flex-column justify-content-around">
                       <a class="it-footer-link" href="#">

@@ -88,7 +88,7 @@ Per ottenere un Overlay Panel con icona centrata in verticale ed orizzontale agg
 
 #### Accessibilità
 
-Ricordarsi di aggiungere un testo alternativo per Screen Reader che comunichi lo stesso messaggio dell'icona.
+Ricordarsi di aggiungere un testo alternativo per i lettori di schermo che comunichi lo stesso messaggio dell'icona.
 {% endcapture %}{% include callout.html content=callout type="accessibility" %}
 
 {% comment %}Example name: Con icona{% endcomment %}

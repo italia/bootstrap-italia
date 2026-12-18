@@ -69,7 +69,7 @@ Il testo è contenuto all'interno di un tag `<p>` e può essere preceduto da un'
         <p class="it-card-text">Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.</p>
       </div>
       <!--finally the card footer metadata-->
-      <footer class="it-card-related it-card-footer">
+      <footer class="it-card-footer">
         <time class="it-card-date" datetime="{{ 'now' | date: "%Y" }}-04-22">22 aprile {{ 'now' | date: "%Y" }}</time>
       </footer>
     </article>
@@ -95,7 +95,7 @@ Il testo è contenuto all'interno di un tag `<p>` e può essere preceduto da un'
         <p class="it-card-text">Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.</p>
       </div>
       <!--finally the card footer metadata-->
-      <footer class="it-card-related it-card-footer">
+      <footer class="it-card-footer">
         <time class="it-card-date" datetime="{{ 'now' | date: "%Y" }}-04-22">22 aprile {{ 'now' | date: "%Y" }}</time>
       </footer>
     </article>
@@ -148,7 +148,7 @@ Se si vuole iniziare con il dimmer disabilitato è necessario utilizzare l'attri
         <p class="it-card-text">Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.</p>
       </div>
       <!--finally the card footer metadata-->
-      <footer class="it-card-related it-card-footer">
+      <footer class="it-card-footer">
         <time class="it-card-date" datetime="{{ 'now' | date: "%Y" }}-04-22">22 aprile {{ 'now' | date: "%Y" }}</time>
       </footer>
     </article>
@@ -174,7 +174,7 @@ Se si vuole iniziare con il dimmer disabilitato è necessario utilizzare l'attri
         <p class="it-card-text">Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.</p>
       </div>
       <!--finally the card footer metadata-->
-      <footer class="it-card-related it-card-footer">
+      <footer class="it-card-footer">
         <time class="it-card-date" datetime="{{ 'now' | date: "%Y" }}-04-22">22 aprile {{ 'now' | date: "%Y" }}</time>
       </footer>
     </article>
@@ -226,7 +226,7 @@ Aggiungendo la classe `.dimmer-primary` al wrapper del dimmer si ottiene una ver
         <p class="it-card-text">Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.</p>
       </div>
       <!--finally the card footer metadata-->
-      <footer class="it-card-related it-card-footer">
+      <footer class="it-card-footer">
         <time class="it-card-date" datetime="{{ 'now' | date: "%Y" }}-04-22">22 aprile {{ 'now' | date: "%Y" }}</time>
       </footer>
     </article>
@@ -252,7 +252,7 @@ Aggiungendo la classe `.dimmer-primary` al wrapper del dimmer si ottiene una ver
         <p class="it-card-text">Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.</p>
       </div>
       <!--finally the card footer metadata-->
-      <footer class="it-card-related it-card-footer">
+      <footer class="it-card-footer">
         <time class="it-card-date" datetime="{{ 'now' | date: "%Y" }}-04-22">22 aprile {{ 'now' | date: "%Y" }}</time>
       </footer>
     </article>
@@ -310,7 +310,7 @@ I pulsanti vanno inseriti in un `<div>` con classi `.dimmer-buttons` e `.bg-dark
         <p class="it-card-text">Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.</p>
       </div>
       <!--finally the card footer metadata-->
-      <footer class="it-card-related it-card-footer">
+      <footer class="it-card-footer">
         <time class="it-card-date" datetime="{{ 'now' | date: "%Y" }}-04-22">22 aprile {{ 'now' | date: "%Y" }}</time>
       </footer>
     </article>
@@ -336,7 +336,7 @@ I pulsanti vanno inseriti in un `<div>` con classi `.dimmer-buttons` e `.bg-dark
         <p class="it-card-text">Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.</p>
       </div>
       <!--finally the card footer metadata-->
-      <footer class="it-card-related it-card-footer">
+      <footer class="it-card-footer">
         <time class="it-card-date" datetime="{{ 'now' | date: "%Y" }}-04-22">22 aprile {{ 'now' | date: "%Y" }}</time>
       </footer>
     </article>
@@ -391,7 +391,7 @@ Aggiungendo la classe `.dimmer-primary` al wrapper del dimmer si ottiene una ver
         <p class="it-card-text">Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.</p>
       </div>
       <!--finally the card footer metadata-->
-      <footer class="it-card-related it-card-footer">
+      <footer class="it-card-footer">
         <time class="it-card-date" datetime="{{ 'now' | date: "%Y" }}-04-22">22 aprile {{ 'now' | date: "%Y" }}</time>
       </footer>
     </article>
@@ -417,7 +417,7 @@ Aggiungendo la classe `.dimmer-primary` al wrapper del dimmer si ottiene una ver
         <p class="it-card-text">Questo è un testo breve che riassume il contenuto della pagina di destinazione in massimo tre o quattro righe, senza troncamento.</p>
       </div>
       <!--finally the card footer metadata-->
-      <footer class="it-card-related it-card-footer">
+      <footer class="it-card-footer">
         <time class="it-card-date" datetime="{{ 'now' | date: "%Y" }}-04-22">22 aprile {{ 'now' | date: "%Y" }}</time>
       </footer>
     </article>
@@ -465,6 +465,10 @@ const dimmer = new Dimmer(dimmerEl)
 {% include properties.md properties=site.data.cprops.dimmer selector=".dimmer" %}
 
 ## Breaking change 
+
+{% capture callout %}
+- Nelle card degli esempi è stata rimossa la classe `.it-card-related` dal `<footer>`: resta `.it-card-footer`.
+{% endcapture %}{% include callout-breaking.html content=callout version="3.0.0" type="danger" %}
 
 {% capture callout %}
 Implementato negli esempi il nuovo componente card definito dalle classi `.it-card` e relativi modificatori.  

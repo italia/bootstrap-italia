@@ -60,7 +60,7 @@ Per allineare orizzontalmente gli interruttori aggiungi la classe `.form-check-i
       <label for="toggleEsempio3binline">
         Label dell'interruttore 2
         <input type="checkbox" id="toggleEsempio3binline">
-        <span class="lever leverRight"></span>
+        <span class="lever"></span>
       </label>
     </div>
   </div>

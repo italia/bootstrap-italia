@@ -12,12 +12,12 @@ I callout posso essere utilizzati per evidenziare alcune parti del testo che ric
 
 Il callout basico è costituito da un contenitore `<div>` con classe `.callout`, un contenitore `<div>` con classe `.callout-inner` contenente a sua volta un titolo contenuto in un `<div>` con classe `.callout-title`. A seguire il testo del contenuto principale del callout incluso in uno o più tag `<p>`.
 
-Al titolo può essere aggiunta un'icona a scelta fra quelle disponibili, avendo cura di nasconderla agli screen reader con la proprietà `aria-hidden="true"`.
+Al titolo può essere aggiunta un'icona a scelta fra quelle disponibili, avendo cura di nasconderla ai lettori di schermo con la proprietà `aria-hidden="true"`.
 {% capture callout %}
 
 #### Accessibilità
 
-Nel caso l'icona comunicasse visivamente contenuti non disponibili nel testo (ad esempio un allarme o una conferma) questa andrà affiancata da un testo riservato agli screen reader: `<span class="visually-hidden">Testo alternativo</span>`
+Nel caso l'icona comunicasse visivamente contenuti non disponibili nel testo (ad esempio un allarme o una conferma) questa andrà affiancata da un testo riservato ai lettori di schermo: `<span class="visually-hidden">Testo alternativo</span>`
 {% endcapture %}{% include callout.html content=callout type="accessibility" %}
 
 ### Callout Base
@@ -211,7 +211,7 @@ Il pulsante di controllo del collapse può essere affiancato da un link per down
 {% comment %}Example name: Approfondimento{% endcomment %}
 {% capture example %}
 
-<div class="callout callout-more note">
+<div class="callout callout-more">
   <div class="callout-title"><svg class="icon"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-info-circle"></use></svg><span>Approfondimento</span></div>
   <p>Quisque suscipit interdum augue non volutpat. Cras tristique arcu tortor. Mauris eu magna nibh. Curabitur malesuada neque in lectus sagittis accumsan. In vitae justo eros. Maecenas pellentesque lacinia ipsum vitae rhoncus. Vestibulum pretium tempor turpis, nec gravida eros viverra in. Proin dictum nibh ut semper tristique.</p>
   <p>Maecenas at erat id <strong>sem interdum efficitur eu sed nunc.</strong> Mauris sit amet erat eget augue molestie malesuada ut sed ex. In sed dignissim elit. Donec efficitur, sem eget vestibulum auctor, sem erat interdum magna, eu commodo odio mauris semper dolor.</p>

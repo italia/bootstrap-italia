@@ -8,7 +8,7 @@ toc: true
 
 ## Panoramica
 
-I collegamenti della paginazione sono contenuti per praticità in un elemento `<nav class="pagination-wrapper">` per dare la possibilità agli screenreader, e altre tecnologie assistive, di identificarli come una sezione di navigazione.
+I collegamenti della paginazione sono contenuti per praticità in un elemento `<nav class="pagination-wrapper">` per dare la possibilità ai lettori di schermo, e altre tecnologie assistive, di identificarli come una sezione di navigazione.
 
 {% capture callout %}
 
@@ -51,7 +51,7 @@ Per indicare la pagina attiva corrente utilizzare l'attributo `aria-current="pag
 
 La classe `.disabled` usa `pointer-events: none` per provare a disabilitare l'attivazione dei comportamenti di default dei link `<a>`, ma tale funzionalità non è gestita in alcuni browsers. Oltre a questo, la navigazione attraverso tastiera rimane abilitata, per cui utenti che utilizzano tecnologie assistive saranno comunque in grado di attivare tali link. Per ovviare a questo problema, è possibile aggiungere l'attributo `tabindex="-1"`, e utilizzare JavaScript per disabilitare le loro funzionalità.
 
-È inoltre consigliabile applicare `aria-hidden="true"` ai link disabilitati per evitare che vengano considerati nel conteggio degli elementi totali in lista fornito dagli screen reader.
+È inoltre consigliabile applicare `aria-hidden="true"` ai link disabilitati per evitare che vengano considerati nel conteggio degli elementi totali in lista fornito dai lettori di schermo.
 
 In alternativa per la paginazione si può sostituire il link disabilitato con uno `<span>` avente classe `.page-link` e contenuto in un `<li>` con classe `.nolink` (es.: `<li class="page-item"><span class="page-link">1</span></li>`).
 {% endcapture %}{% include callout.html content=callout type="warning" %}
@@ -366,7 +366,7 @@ La paginazione in versione "Simple mode" è ottimizzata per i dispositivi mobile
 ### Link testuali
 
 Le icone _chevron_ utilizzate come link di navigazione possono essere sostituite da link testuali come "precedente" e "successiva". In tal caso al tag `<a>` contenente il testo dovrà essere aggiunta la classe `.text`. Es: `<a class="page-link text" href="#">Precedente</a>`.
-Notare come sia stato inserito il testo "Pagina" in un elemento `<span class="visually-hidden">` invisibile su schermo ma enunciabile dagli screen reader per facilitare la comprensione agli utenti che utilizzano tecnologie assistive.
+Notare come sia stato inserito il testo "Pagina" in un elemento `<span class="visually-hidden">` invisibile su schermo ma enunciabile dai lettori di schermo per facilitare la comprensione agli utenti che utilizzano tecnologie assistive.
 
 {% comment %}Example name: Con link testuali{% endcomment %}
 {% capture example %}
