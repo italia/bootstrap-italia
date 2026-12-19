@@ -121,7 +121,7 @@
   }
 
   //top position
-  &[data-popper-placement='top-start'] {
+  &[data-popper-placement^='top'] {
     border-radius: $dropdown-menu-radius $dropdown-menu-radius 0 0;
     //notch
     &:before {
@@ -130,8 +130,9 @@
     }
   }
 
-  //bottom end position
-  &[data-popper-placement='bottom-end'] {
+  //end positions
+  &[data-popper-placement='bottom-end'],
+  &[data-popper-placement='top-end'] {
     &:before {
       left: auto;
       right: calc($dropdown-menu-notch-position-x / 2);
