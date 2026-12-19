@@ -44,6 +44,7 @@ class NavScroll extends BaseComponent {
     this._isCollapseOpened = false
     this._callbackQueue = []
     this._scrollCb = null
+    this._activeLink = null
 
     const menuWrapper = SelectorEngine.findOne(SELECTOR_MENU_WRAPPER, this._element)
     if (menuWrapper && !menuWrapper.hasAttribute('tabindex')) {
@@ -222,6 +223,8 @@ class NavScroll extends BaseComponent {
 
     const scrollPadding = this._getScrollPadding()
 
+    let activeLink = null
+
     SelectorEngine.find(SELECTOR_PAGE_SECTION).forEach((pageSec, idx) => {
       if (pageSec.offsetTop - sectionsContainerTop <= scrollDistance + scrollPadding) {
         SelectorEngine.find(SELECTOR_LINK_ACTIVE, this._element).forEach((link) => {
@@ -234,10 +237,31 @@ class NavScroll extends BaseComponent {
           })
           currActive.classList.add(CLASS_NAME_ACTIVE)
           this._decorateToggler(currActive.innerText)
+          activeLink = currActive
         }
       }
     })
+
+    if (activeLink !== this._activeLink) {
+      this._activeLink = activeLink
+      this._scrollToActiveLink()
+    }
+
     this._updateProgress(this._sectionContainer)
+  }
+
+  /**
+   * When the menu has its own scroll, keep the active link visible.
+   */
+  _scrollToActiveLink() {
+    if (!this._activeLink) {
+      return
+    }
+    const menu = this._element.getBoundingClientRect()
+    const link = this._activeLink.getBoundingClientRect()
+    if (link.top < menu.top || link.bottom > menu.bottom) {
+      this._element.scrollTop += link.top - menu.top - (menu.height - link.height) / 2
+    }
   }
 
   _getCollapsible() {
