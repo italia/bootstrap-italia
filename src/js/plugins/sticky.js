@@ -22,6 +22,8 @@ const CLASS_NAME_WRAPPER = 'bs-it-sticky-wrapper'
 const CLASS_NAME_STICKY = 'bs-is-sticky'
 const CLASS_NAME_FIXED = 'bs-is-fixed'
 
+const CSS_VAR_TOP = '--bs-sticky-top'
+
 const DATA_TARGET_MOBILE = 'data-bs-target-mobile'
 
 const SELECTOR_DATA_TOGGLE = '[data-bs-toggle="sticky"]'
@@ -166,6 +168,7 @@ class Sticky extends BaseComponent {
       }
       this._prevTop = this._element.style.top
       this._element.style.top = this._getPositionTop() + 'px'
+      this._element.style.setProperty(CSS_VAR_TOP, this._element.style.top)
       EventHandler.trigger(this._element, EVENT_STICKY_ON)
     }
   }
@@ -181,6 +184,7 @@ class Sticky extends BaseComponent {
         this._element.classList.remove(this._config.stickyClassName)
       }
       this._element.style.top = this._prevTop
+      this._element.style.removeProperty(CSS_VAR_TOP)
       this._isSticky = false
       EventHandler.trigger(this._element, EVENT_STICKY_OFF)
     }
