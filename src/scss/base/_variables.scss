@@ -1209,17 +1209,17 @@ $figure-caption-color: $gray-600 !default;
 
 // Breadcrumbs
 $breadcrumb-font-size: null !default;
-$breadcrumb-padding: 0.5em;
+$breadcrumb-padding: 0.5em !default;
 $breadcrumb-padding-y: 0 !default;
 $breadcrumb-padding-x: 0 !default;
 $breadcrumb-item-padding-x: 0.5rem !default;
 $breadcrumb-margin-bottom: 1rem !default;
 $breadcrumb-bg: transparent !default;
-$breadcrumb-link-font-weight: 600;
+$breadcrumb-link-font-weight: 600 !default;
 $breadcrumb-link-color: $color-text-secondary !default;
-$breadcrumb-link-x-padding: 0.5em;
+$breadcrumb-link-x-padding: 0.5em !default;
 $breadcrumb-bg-dark: $neutral-1-a8 !default; // Missing in the UI kit
-$breadcrumb-border-radius: 0;
+$breadcrumb-border-radius: 0 !default;
 $breadcrumb-divider-color: $gray-600 !default;
 $breadcrumb-active-color: $gray-600 !default;
 $breadcrumb-divider: '/' !default;
