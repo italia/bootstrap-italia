@@ -367,7 +367,7 @@ Le opzioni possono essere passate tramite attributi data o tramite JavaScript. P
           <tr>
               <td><code>trigger</code></td>
               <td>stringa</td>
-              <td><code>'hover focus'</code></td>
+              <td><code>'click'</code></td>
               <td>Come viene attivato il popover: clic, hover, focus, manuale. Puoi passare più trigger; separali
                   con uno spazio. <code>'manual'</code> indica che il popover verrà attivato a livello di programmazione
                   tramite
