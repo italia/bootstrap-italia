@@ -66,9 +66,12 @@ Trasforma il testo con una delle classi per la scrittura in maiuscolo.
 <p class="text-lowercase">Testo tutto minuscolo.</p>
 <p class="text-uppercase">Testo tutto maiuscolo.</p>
 <p class="text-capitalize">Testo con prime lettere MaiuscOLE.</p>
+<p class="text-uppercase"><span class="text-none">Testo senza trasformazioni</span> in un paragrafo tutto maiuscolo.</p>
 {% endcapture %}{% include example.html content=example %}
 
 Nota come la classe `text-capitalize` cambi solamente la prima lettera di ogni parola lasciando le altre inalterate.
+
+Usa la classe `text-none` per annullare una trasformazione, ad esempio quella ereditata da un elemento contenitore.
 
 ## Carattere grassetto e corsivo
 
