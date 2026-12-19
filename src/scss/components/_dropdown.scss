@@ -177,12 +177,12 @@
   &.show {
     display: block;
     //menu on bottom
-    &[data-popper-placement='bottom-start'] {
+    &[data-popper-placement^='bottom'] {
       animation: dropdownFadeIn forwards $dropdown-menu-animation-speed;
     }
     //menu on top
-    &[data-popper-placement='top-start'] {
-      animation: dropdownFadeInTop forwards $dropdown-menu-animation-speed;
+    &[data-popper-placement^='top'] {
+      animation: dropdownFadeInAbove forwards $dropdown-menu-animation-speed;
     }
     //-menu on left
     &[data-popper-placement='left-start'] {
@@ -378,6 +378,18 @@
   }
 }
 //menu on top animation
+//Popper anchors these menus by their bottom edge, so margin-top would not move them
+@keyframes dropdownFadeInAbove {
+  0% {
+    opacity: 0;
+    margin-bottom: 0;
+  }
+  100% {
+    opacity: 1;
+    margin-bottom: $dropdown-menu-vertical-shift;
+  }
+}
+//menu on left and right animation
 @keyframes dropdownFadeInTop {
   0% {
     opacity: 0;
