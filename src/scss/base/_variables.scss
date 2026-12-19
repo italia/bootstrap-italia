@@ -873,6 +873,7 @@ $input-transition:
 
 $input-border: $gray-secondary !default;
 $input-label-color: $color-text-base !default; // UI kit
+$input-label-active-transform: translateY(-85%) !default;
 $input-color-placeholder: $color-text-muted !default; // UI Kit
 $input-focus-border-color: $gray-secondary !default;
 
