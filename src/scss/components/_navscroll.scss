@@ -128,6 +128,14 @@
   .navbar {
     &.it-navscroll-wrapper {
       background: $navscroll-bg-color-desk;
+      // long lists scroll inside the sticky menu instead of overflowing the viewport
+      &.affix-top,
+      &.bs-is-sticky,
+      .bs-is-sticky & {
+        align-items: flex-start; // when centered, the top of the list can't be reached
+        max-height: calc(100vh - var(--bs-sticky-top, 0px));
+        overflow-y: auto;
+      }
       .it-back-button {
         display: none !important;
       }
