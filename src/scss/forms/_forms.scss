@@ -48,7 +48,7 @@ fieldset {
     padding: 0 $input-spacing-x;
     z-index: 2;
     &.active {
-      transform: translateY(-85%);
+      transform: $input-label-active-transform;
       font-weight: 600;
       font-size: $small-font-size;
       color: $input-label-color;
