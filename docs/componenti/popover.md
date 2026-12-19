@@ -68,7 +68,7 @@ Sono disponibili quattro opzioni: allineato in alto, a destra, in basso e a sini
   <div class="row">
     <div class="col-12 col-md-4"></div>
     <div class="col-12 col-md-4">
-      <button type="button" class="btn btn-secondary fade show" data-container="body" data-bs-toggle="popover" data-bs-placement="top" title="Titolo del Popover" data-bs-content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vel finibus augue." style="width:100%;">
+      <button type="button" class="btn btn-secondary fade show" data-bs-toggle="popover" data-bs-placement="top" title="Titolo del Popover" data-bs-content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vel finibus augue." style="width:100%;">
         Popover in alto
       </button>
     </div>
@@ -76,13 +76,13 @@ Sono disponibili quattro opzioni: allineato in alto, a destra, in basso e a sini
   </div>
   <div class="row mt-4">
     <div class="col-12 col-md-4">
-      <button type="button" class="btn btn-secondary fade show" data-container="body" data-bs-toggle="popover" data-bs-placement="right" title="Titolo del Popover" data-bs-content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vel finibus augue." style="width:100%;">
+      <button type="button" class="btn btn-secondary fade show" data-bs-toggle="popover" data-bs-placement="right" title="Titolo del Popover" data-bs-content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vel finibus augue." style="width:100%;">
         Popover a destra
       </button>
     </div>
     <div class="col-12 col-md-4"></div>
     <div class="col-12 col-md-4 mt-4 mt-md-0">
-      <button type="button" class="btn btn-secondary fade show" data-container="body" data-bs-toggle="popover" data-bs-placement="left" title="Titolo del Popover" data-bs-content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vel finibus augue." style="width:100%;">
+      <button type="button" class="btn btn-secondary fade show" data-bs-toggle="popover" data-bs-placement="left" title="Titolo del Popover" data-bs-content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vel finibus augue." style="width:100%;">
         Popover a sinistra
       </button>
     </div>
@@ -90,7 +90,7 @@ Sono disponibili quattro opzioni: allineato in alto, a destra, in basso e a sini
   <div class="row mt-4">
     <div class="col-12 col-md-4"></div>
     <div class="col-12 col-md-4">
-      <button type="button" class="btn btn-secondary fade show" data-container="body" data-bs-toggle="popover" data-bs-placement="bottom" title="Titolo del Popover" data-bs-content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vel finibus augue." style="width:100%;">
+      <button type="button" class="btn btn-secondary fade show" data-bs-toggle="popover" data-bs-placement="bottom" title="Titolo del Popover" data-bs-content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vel finibus augue." style="width:100%;">
         Popover in basso
       </button>
     </div>
@@ -109,7 +109,7 @@ Il link come HTML nell'attributo `data-bs-content=""` dopo il contenuto testuale
 
 {% comment %}Example name: Con icona e link{% endcomment %}
 {% capture example %}
-<button type="button" class="btn btn-secondary fade show" data-container="body" data-bs-toggle="popover" data-bs-placement="top" data-bs-html="true" title="<svg class='icon'><use href='{{ site.baseurl }}/dist/svg/sprites.svg#it-help-circle'></use></svg> Titolo con icona" data-bs-content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vel finibus augue.<a href='#' class='popover-inner-link'>Leggi tutto<svg class='icon'><use href='{{ site.baseurl }}/dist/svg/sprites.svg#it-arrow-right'></use></svg></a>">
+<button type="button" class="btn btn-secondary fade show" data-bs-toggle="popover" data-bs-placement="top" data-bs-html="true" title="<svg class='icon'><use href='{{ site.baseurl }}/dist/svg/sprites.svg#it-help-circle'></use></svg> Titolo con icona" data-bs-content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vel finibus augue.<a href='#' class='popover-inner-link'>Leggi tutto<svg class='icon'><use href='{{ site.baseurl }}/dist/svg/sprites.svg#it-arrow-right'></use></svg></a>">
 Popover con icona e link
 </button>
 {% endcapture %}{% include example.html content=example %}
@@ -130,7 +130,7 @@ Per aprire il Popover all'hover del mouse sull'elemento, aggiungere l'attributo 
 
 {% comment %}Example name: Modalità hover{% endcomment %}
 {% capture example %}
-<button type="button" class="btn btn-secondary fade show" data-container="body" data-bs-toggle="popover" data-bs-trigger="hover" data-bs-placement="right" data-html="true" title="Popover in Hover" data-bs-content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vel finibus augue.">
+<button type="button" class="btn btn-secondary fade show" data-bs-toggle="popover" data-bs-trigger="hover" data-bs-placement="right" title="Popover in Hover" data-bs-content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vel finibus augue.">
 Apertura in Hover
 </button>
 {% endcapture %}{% include example.html content=example %}
