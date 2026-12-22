@@ -45,7 +45,7 @@ Dove la _dimensione_ è una tra:
 - `5` - (di default) per le classi che impostano `margin` o `padding` a `$spacer * 3`
 - `auto` - per le classi che impostano `margin` ad auto
 
-(Puoi aggiungere dimensioni inserendo nuovi `$spacers` nella mappa variabili di Sass.)
+Se compili il Sass puoi aggiungere dimensioni con la mappa `$spacers`. La tua mappa sostituisce quella predefinita, quindi riscrivi anche le dimensioni che vuoi tenere: vedi [Variabili Sass di configurazione]({{ site.baseurl }}/docs/come-iniziare/installazione/#variabili-sass-di-configurazione).
 
 ## Esempi
 

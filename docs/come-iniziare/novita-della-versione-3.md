@@ -55,14 +55,14 @@ Menu su mobile, modale, form e rating funzionano meglio con tastiera e lettori d
 
 La libreria si carica con `@use` al posto di `@import`, che Dart Sass ha deprecato e toglierà nella versione 3. Se compili il Sass, con `with` configuri la build nello stesso punto in cui carichi la libreria:
 
-```scss
+```text
 @use "bootstrap-italia/src/scss/bootstrap-italia.scss" with (
   $enable-cssgrid: true,
   $enable-negative-margins: true
 );
 ```
 
-- Le variabili che puoi configurare sono 19: breakpoint, griglia, spaziature, prefisso delle variabili CSS e classi da generare. Le trovi in [Variabili Sass di configurazione]({{ site.baseurl }}/docs/come-iniziare/migrazione-dalla-versione-2/#variabili-sass-di-configurazione).
+- Le variabili che puoi configurare sono 19: breakpoint, griglia, spaziature, prefisso delle variabili CSS e classi da generare. Le trovi in [Variabili Sass di configurazione]({{ site.baseurl }}/docs/come-iniziare/installazione/#variabili-sass-di-configurazione).
 - Se passi una variabile che non c'è più, la compilazione si ferma con un errore. Con `@import` restava senza effetto e non te ne accorgevi.
 - Il codice di Bootstrap Italia non dà più avvisi di deprecazione. Quelli che vedi ancora vengono da video.js, la libreria del video player.
 
