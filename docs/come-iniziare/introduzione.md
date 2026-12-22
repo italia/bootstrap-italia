@@ -21,7 +21,7 @@ description: Il framework CSS e JavaScript del Design system .italia per svilupp
 {% capture alpha_warning %}
 ### In fase beta
 
-Bootstrap Italia 3 è ancora in lavorazione e alcune classi o API possono cambiare prima della versione stabile. Se vieni dalla versione 2, consulta la [guida alla migrazione]({{ site.baseurl }}/docs/come-iniziare/migrazione-dalla-versione-2/) e le [breaking change]({{ site.baseurl }}/docs/breaking-change/).
+Bootstrap Italia 3 è ancora in lavorazione e alcune classi o API possono cambiare prima della versione stabile. Se vieni dalla versione 2, parti dalle [novità della versione 3]({{ site.baseurl }}/docs/come-iniziare/novita-della-versione-3/), poi segui la [guida alla migrazione]({{ site.baseurl }}/docs/come-iniziare/migrazione-dalla-versione-2/) e controlla le [breaking change]({{ site.baseurl }}/docs/breaking-change/).
 
 [Partecipa allo sviluppo su GitHub]({{ site.repo }})
 {% endcapture %}{% include callout.html content=alpha_warning type="warning" %}

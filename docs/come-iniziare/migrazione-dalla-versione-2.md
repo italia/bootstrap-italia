@@ -15,40 +15,15 @@ Work in progress.
 
 ## Novità
 
-### Il sistema completo di design tokens e CSS custom properties
+- **Design token**: colori, tipografia e spazi partono dai valori del Design system .italia, gli stessi di UI Kit Italia.
+- **Variabili CSS**: personalizzi la libreria senza ricompilarla. Prendono il posto di quasi tutte le variabili Sass.
+- **Form**: campi, select e toggle hanno un aspetto nuovo, coerente con UI Kit Italia v4.
+- **Accessibilità**: menu su mobile, modale, form e rating funzionano meglio con tastiera e lettori di schermo.
+- **Sass a moduli**: carichi la libreria con `@use` al posto di `@import` e configuri la build con `with`.
+- **Titillium Sans Pro**: puoi usarlo al posto di Titillium Web, che resta il font predefinito.
+- **CSS più leggero**: 27% in meno rispetto alla versione 2.
 
-Bootstrap Italia 3 usa il sistema completo di [design tokens del Design system .italia](https://designers.italia.it/design-system/fondamenti/design-tokens/) come valori predefiniti per le CSS custom properties, sostituendo le variabili Sass delle versioni precedenti:
-
-- Coerenza visiva garantita con le altre risorse del Design system .italia.
-- Allineamento completo (con automazioni) con il repository [Design Tokens Italia](https://github.com/italia/design-tokens-italia/).
-- Personalizzazione semplificata tramite CSS custom properties.
-- Bundle CSS ottimizzato.
-
-[Vai alla scheda dedicata ai design tokens]({{ site.baseurl }}/docs/personalizzare-la-libreria/design-token/)
-
-### La nuova architettura Sass modulare compatibile con Dart Sass v3.0
-
-Bootstrap Italia 3 migra il sistema di build interno degli stili da `@import` a `@use`/`@forward`, adottando un sistema dichiarativo moderno in linea con gli standard Sass e già compatibile con il futuro Dart Sass v3.0.
-
-- Risoluzione dei warning di build relativi alle funzioni e agli import deprecati.
-- Codice sorgente Sass organizzato in moduli espliciti con dipendenze dichiarate, per un più facile controllo dello scope e migliore manutenibilità.
-- Integrazione nativa con Design Tokens Italia tramite variabili Sass in `_root.scss`, senza impatto sul CSS compilato, anzi con bundle CSS ottimizzato.
-
-### Le nuove versioni del carattere Titillium
-
-Bootstrap Italia 3 estende il supporto della [tipografia del Design system .italia](https://designers.italia.it/design-system/fondamenti/tipografia/), mantenendo retro-compatibiltà con le implementazioni precedenti: 
-- Supporto per il carattere tipografico alternativo al Titillium Web (default): [Titillium Sans Pro](https://github.com/chialab/titillium_pro).
-- Introduzione di un sistema parametrico di caricamento.
-
-[Vai alla scheda dedicata ai font]({{ site.baseurl }}/docs/come-iniziare/font/)
-
-### Il nuovo aspetto dei componenti per form
-
-Bootstrap Italia 3 cambia l'aspetto dei componenti per costruire moduli (nello specifico: input, select e toggle) per essere coerenti con il nuovo UI Kit Italia v4.
-
-[Vai alla sezione dedicata ai form]({{ site.baseurl }}/docs/form/introduzione/)
-
---- 
+Per saperne di più, leggi [Novità della versione 3]({{ site.baseurl }}/docs/come-iniziare/novita-della-versione-3/).
 
 ## Breaking change globali
 
