@@ -527,5 +527,156 @@ consentono di aggiungere nuove funzionalità, come la riproduzione di video in V
 l'analisi delle statistiche di visualizzazione del video, le utility per la UI mobile 
 e molto altro ancora.
 
+## Player con Video.js 10 (sperimentale)
+
+{% capture callout %}
+
+##### Funzionalità sperimentale
+
+Questa sezione è una prova: attributi, classi e file possono cambiare. Il player descritto nel resto della pagina, basato su Video.js 8, funziona come prima.
+
+{% endcapture %}{% include callout.html content=callout type="warning" %}
+
+Il player basato su Video.js 10 si attiva con l'attributo `data-bs-player` sul tag `video` e non fa parte del bundle: va caricato a parte, solo nelle pagine che lo usano. Il file JavaScript è un modulo, quindi serve `type="module"`.
+
+```html
+<link href="/bootstrap-italia/dist/css/bootstrap-italia-player.min.css" rel="stylesheet">
+<script type="module" src="/bootstrap-italia/dist/js/bootstrap-italia-player.min.js"></script>
+```
+
+Se pubblichi i file sul tuo server copia anche la cartella `dist/js/player`, che contiene le traduzioni. L'italiano è già compreso nel file principale; le altre lingue si caricano solo se servono, in base all'attributo `lang` della pagina.
+
+<link href="{{ site.baseurl }}/dist/css/bootstrap-italia-player.min.css" rel="stylesheet">
+<script type="module" src="{{ site.baseurl }}/dist/js/bootstrap-italia-player.min.js"></script>
+
+### Video con sottotitoli
+
+Mantieni l'attributo `controls`: se il file del player non si carica o il browser non lo supporta, restano disponibili i comandi del browser.
+
+{% capture player_example %}
+<div>
+  <video controls data-bs-player playsinline poster="{{site.baseurl}}/docs/assets/video/ElephantsDream.mp4-poster21.jpg">
+    <source src="{{site.baseurl}}/docs/assets/video/ElephantsDream.mp4" type="video/mp4">
+    <track kind="captions" src="{{site.baseurl}}/docs/assets/video/subtitles-it.vtt" srclang="it" label="Italiano" default>
+    <track kind="captions" src="{{site.baseurl}}/docs/assets/video/subtitles-en.vtt" srclang="en" label="English">
+    <track kind="captions" src="{{site.baseurl}}/docs/assets/video/subtitles-es.vtt" srclang="es" label="Español">
+  </video>
+  <div class="player-transcription accordion">
+    <div class="accordion-item">
+      <h2 class="accordion-header no_toc" id="player-transcription1-head">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#player-transcription1" aria-expanded="false" aria-controls="player-transcription1">
+          Trascrizione
+        </button>
+      </h2>
+      <div id="player-transcription1" class="accordion-collapse collapse" role="region" aria-labelledby="player-transcription1-head">
+        <div class="accordion-body">
+          Vestibulum hendrerit ultrices nibh, sed pharetra lacus ultrices eget. Morbi et ipsum et sapien dapibus facilisis. Integer eget semper nibh. Proin enim nulla, egestas ac rutrum eget, ullamcorper nec turpis.
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endcapture %}{% include example.html content=player_example %}
+
+### Video di YouTube con overlay di consenso
+
+L'overlay di consenso è lo stesso degli esempi precedenti. Il video si carica con il metodo `setYouTubeVideo(url)`: prima di questa chiamata non parte nessuna richiesta verso YouTube.
+
+Un link con l'attributo `data-bs-player-action`, scritto subito dopo il `video`, viene spostato dentro il player e compare insieme ai comandi. Puoi usarlo per portare alla pagina in cui si revoca il consenso.
+
+{% capture player_example %}
+<script>
+  const loadYouTubePlayer = async (id, videoUrl) => {
+    const { Player } = await import("{{ site.baseurl }}/dist/js/bootstrap-italia-player.min.js");
+    Player.getOrCreateInstance(document.getElementById(id)).setYouTubeVideo(videoUrl);
+  }
+</script>
+<div class="acceptoverlayable">
+  <div class="acceptoverlay acceptoverlay-primary fade show">
+    <div class="acceptoverlay-inner">
+      <div class="acceptoverlay-icon">
+        <svg class="icon icon-xl"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-video"></use></svg>
+      </div>
+      <p>Accetta i cookie di YouTube per vedere il video. Puoi gestire le preferenze nella <a href="#">cookie policy</a>.</p>
+      <div class="acceptoverlay-buttons bg-dark">
+        <button type="button" class="btn btn-primary" data-bs-accept-from="youtube.com"
+          onclick="loadYouTubePlayer('player-youtube', 'https://youtu.be/_0j7ZQ67KtY')">Accetta</button>
+        <div class="form-check">
+          <input id="player-remember" type="checkbox" data-bs-accept-remember>
+          <label for="player-remember">Ricorda per tutti i video</label>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div>
+    <video controls data-bs-player playsinline id="player-youtube"></video>
+    <a href="#" data-bs-player-action>
+      <svg class="icon icon-sm" aria-hidden="true"><use href="{{ site.baseurl }}/dist/svg/sprites.svg#it-locked"></use></svg>
+      Gestione cookie
+    </a>
+    <div class="player-transcription accordion">
+      <div class="accordion-item">
+        <h2 class="accordion-header no_toc" id="player-transcription2-head">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#player-transcription2" aria-expanded="false" aria-controls="player-transcription2">
+            Trascrizione
+          </button>
+        </h2>
+        <div id="player-transcription2" class="accordion-collapse collapse" role="region" aria-labelledby="player-transcription2-head">
+          <div class="accordion-body">
+            Vestibulum hendrerit ultrices nibh, sed pharetra lacus ultrices eget. Morbi et ipsum et sapien dapibus facilisis. Integer eget semper nibh. Proin enim nulla, egestas ac rutrum eget, ullamcorper nec turpis.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endcapture %}{% include example.html content=player_example %}
+
+L'indirizzo passato a `import()` deve essere identico a quello del tag `script`, altrimenti il browser carica il file due volte.
+
+### Video.js 8 e Video.js 10 nella stessa pagina
+
+I due player possono convivere: `data-bs-video` usa Video.js 8, `data-bs-player` usa Video.js 10.
+
+{% capture player_example %}
+<div class="row g-4">
+  <div class="col-12 col-md-6">
+    <video controls data-bs-video poster="{{site.baseurl}}/docs/assets/video/ElephantsDream.mp4-poster21.jpg">
+      <source src="{{site.baseurl}}/docs/assets/video/ElephantsDream.mp4" type="video/mp4">
+      <track kind="captions" src="{{site.baseurl}}/docs/assets/video/subtitles-it.vtt" srclang="it" label="Italiano" default>
+      <track kind="captions" src="{{site.baseurl}}/docs/assets/video/subtitles-en.vtt" srclang="en" label="English">
+      <track kind="captions" src="{{site.baseurl}}/docs/assets/video/subtitles-es.vtt" srclang="es" label="Español">
+    </video>
+  </div>
+  <div class="col-12 col-md-6">
+    <video controls data-bs-player playsinline poster="{{site.baseurl}}/docs/assets/video/ElephantsDream.mp4-poster21.jpg">
+      <source src="{{site.baseurl}}/docs/assets/video/ElephantsDream.mp4" type="video/mp4">
+      <track kind="captions" src="{{site.baseurl}}/docs/assets/video/subtitles-it.vtt" srclang="it" label="Italiano" default>
+      <track kind="captions" src="{{site.baseurl}}/docs/assets/video/subtitles-en.vtt" srclang="en" label="English">
+      <track kind="captions" src="{{site.baseurl}}/docs/assets/video/subtitles-es.vtt" srclang="es" label="Español">
+    </video>
+  </div>
+</div>
+{% endcapture %}{% include example.html content=player_example %}
+
+### Differenze rispetto a Video.js 8
+
+- `data-setup`, le classi `vjs-*` e i plugin di Video.js 8 non hanno effetto.
+- Manca la finestra per cambiare l'aspetto dei sottotitoli: vale quello impostato nel browser o nel sistema operativo.
+- Lo streaming HLS e DASH richiede componenti aggiuntivi di Video.js, non compresi in questo file.
+
+### Attivazione tramite codice
+
+```js
+import Player from 'bootstrap-italia/dist/plugins/player';
+
+const player = Player.getOrCreateInstance(document.getElementById('myVideo'));
+
+player.player.store.pause();
+```
+
+La proprietà `player` è l'elemento di Video.js 10. Stato e azioni disponibili sono nella [documentazione di Video.js 10 (Inglese)](https://videojs.org/docs/framework/html/reference/api/player-store).
+
 {% include properties.md properties=site.data.cprops.acceptoverlay title="Accept Overlay" selector=".acceptoverlay" %}
 {% include properties.md properties=site.data.cprops.vjs-theme-bootstrap-italia selector=".vjs-theme-bootstrap-italia" title="Video player" %}
+{% include properties.md properties=site.data.cprops.it-player selector=".it-player" title="Player (Video.js 10)" %}
