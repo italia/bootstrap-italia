@@ -88,7 +88,7 @@ Le classi `.text-*` e `.bg-*` leggono le variabili CSS semantiche `--bsi-color-*
 | `.border-info`, `.icon-info`, `.btn-info`, `.btn-outline-info`, `.alert-info`, `.chip-info` | Le stesse classi con `-secondary` |
 | `.btn-white`, `.btn-light`, `.btn-dark`, `.btn-black` e le stesse con `.btn-outline-` | Rimosse, senza sostituto. Per gli sfondi scuri vedi [Buttons]({{ site.baseurl }}/docs/componenti/buttons/) |
 | `.badge-outline-*` | Rimosse, senza sostituto. I colori sono `.badge-primary`, `.badge-secondary` e gli altri della scheda [Badge]({{ site.baseurl }}/docs/componenti/badge/) |
-{: .table .mb-4}
+{: .table .table-matches .mb-4}
 
 ### Dimensioni del testo: da .fs-1 a .fs-6
 
@@ -102,7 +102,7 @@ Le classi `.fs-1`…`.fs-6` impostano solo la dimensione del carattere e la pren
 | `.fs-4` | circa 22px | 24px | 24px | 28px |
 | `.fs-5` | 20px | 20px | 20px | 24px |
 | `.fs-6` | 16px | 16px | 16px | 18px |
-{: .table .table-sm .mb-4}
+{: .table .table-sm .table-matches .mb-4}
 
 Interlinea, peso e margini restano quelli dell'elemento: se il testo deve avere anche l'aspetto di un titolo usa `.h1`…`.h6`. Controlla le pagine che usano `.fs-1`…`.fs-4` su schermi piccoli.
 
@@ -123,7 +123,7 @@ Interlinea, peso e margini restano quelli dell'elemento: se il testo deve avere 
 | `.point-list-wrapper`, `.point-list` e le altre `.point-list-*` | Il markup della [Timeline]({{ site.baseurl }}/docs/componenti/timeline/), con i colori `.point-aside-*` |
 | `.it-hero-card`, `.it-hero-bottom-overlapping` | Rimosse, senza sostituto |
 | `.form-label`, `.form-switch`, `.form-check-reverse`, `.input-group-sm`, `.input-group-lg`, `.pagination-sm`, `.pagination-lg`, `.navbar-text`, `.navbar-toggler-icon`, `.dropdown-menu-dark` | Classi di Bootstrap mai documentate in Bootstrap Italia: rimosse, senza sostituto |
-{: .table .mb-4}
+{: .table .table-matches .mb-4}
 
 - **Select personalizzata (bootstrap-select)**: sono state rimosse anche le regole collegate su `.btn-light`. Il plugin e il suo markup non facevano parte della libreria già dalla versione 2 e questi stili non erano documentati.
 - **Taglie della select e barre a strisce**: erano classi di Bootstrap, mai documentate in Bootstrap Italia. Con le barre è stata rimossa l'animazione `progress-bar-stripes`.
@@ -175,7 +175,7 @@ Nella versione 2 il primario e le sue tonalità si calcolavano in Sass da `$prim
 | `$box-shadow-sm`, `$box-shadow`, `$box-shadow-lg` | `--bsi-elevation-low`, `--bsi-elevation-medium`, `--bsi-elevation-high` |
 | `$focus-outline-color-in`, `$focus-outline-color-out`, `$focus-outline-color` | `--bsi-focus-inner-color` e `--bsi-focus-outer-color` per i colori, `--bsi-focus-inner-width` e `--bsi-focus-outer-width` per gli spessori dei due anelli |
 | `$input-height` | `--bsi-form-control-height` |
-{: .table .mb-4}
+{: .table .table-matches .mb-4}
 
 Le variabili di componente si ridefiniscono sul selettore del componente. Su `:root` non hanno effetto:
 
@@ -185,7 +185,7 @@ Le variabili di componente si ridefiniscono sul selettore del componente. Su `:r
 | `$header-center-bg-color` | `--bsi-header-center-background` | `.it-header-center-wrapper` |
 | `$card-link-color` | `--bsi-card-link-color` | `.it-card` |
 | `$modal-backdrop-bg`, `$modal-backdrop-opacity` | `--bsi-backdrop-bg`, `--bsi-backdrop-opacity` | `.modal-backdrop`, `.navbar-backdrop` |
-{: .table .mb-4}
+{: .table .table-matches .mb-4}
 
 Se cambi i colori dell'anello di focus, mantieni tra i due anelli un contrasto di almeno 9:1: così almeno uno dei due resta visibile su qualunque sfondo ([tecnica WCAG C40](https://www.w3.org/WAI/WCAG22/Techniques/css/C40)).
 
@@ -204,7 +204,7 @@ Il prefisso passa da `--bs-` a `--bsi-`: le variabili con `--bs-` non esistono p
 | `--bs-modal-box-shadow`, `--bs-progress-box-shadow`, `--bs-dropdown-inner-border-radius` | Rimosse: non le applicava nessuna regola |
 | `--bs-accordion-btn-icon`, `--bs-accordion-btn-active-icon`, `--bs-accordion-btn-icon-transform`, `--bs-accordion-btn-icon-transition` | Rimosse. L'icona segue il colore del testo del pulsante: `--bsi-accordion-btn-color` e `--bsi-accordion-active-color`, su `.accordion` |
 | `--bs-accordion-btn-focus-border-color`, `--bs-accordion-btn-focus-box-shadow` | Rimosse. Il focus usa l'anello `--bsi-focus-*` |
-{: .table .mb-4}
+{: .table .table-matches .mb-4}
 
 ## JavaScript e font
 
@@ -214,7 +214,7 @@ Il prefisso passa da `--bs-` a `--bsi-`: le variabili con `--bs-` non esistono p
 |---|---|
 | `bootstrap.Toast`, `import { Toast } from 'bootstrap-italia'` | Per i messaggi a comparsa, [Notification]({{ site.baseurl }}/docs/componenti/notification/) |
 | `bootstrap.Offcanvas`, `import { Offcanvas } from 'bootstrap-italia'` | [Modale laterale]({{ site.baseurl }}/docs/componenti/modale/#allineamento-a-sinistra) o navbar, vedi [Altre classi rimosse](#altre-classi-rimosse) |
-{: .table .mb-4}
+{: .table .table-matches .mb-4}
 
 I due plugin non sono più inclusi né esportati, e `Offcanvas` non ha più types. Gli stili di `Toast` erano già stati rimossi.
 
@@ -223,7 +223,7 @@ I due plugin non sono più inclusi né esportati, e `Offcanvas` non ha più type
 | Versione 2 | Versione 3 |
 |---|---|
 | `loadFonts('/fonts')` | Per Titillium Web `loadFonts('/fonts', { titillium: 'web' })`, per Titillium Sans Pro `loadFonts('/fonts', { titillium: 'sans-pro' })` |
-{: .table .mb-4}
+{: .table .table-matches .mb-4}
 
 La chiamata della versione 2, senza il secondo parametro, funziona ancora e carica Titillium Web. Le altre opzioni sono nella scheda [Font]({{ site.baseurl }}/docs/come-iniziare/font/).
 
@@ -261,7 +261,7 @@ Le variabili che cambiavano colori, tipografia, spazi e componenti non sono più
 | `$breadcrumb-divider`, `$breadcrumb-divider-flipped` | Il separatore si scrive nel markup, vedi [Breadcrumbs]({{ site.baseurl }}/docs/menu-di-navigazione/breadcrumbs/) |
 | `$offcanvas-transition-duration`, `$offcanvas-color`, `$offcanvas-backdrop-bg`, `$offcanvas-backdrop-opacity`, `$zindex-offcanvas-backdrop`, `$modal-content-color` | Rimosse con il componente Offcanvas |
 | `$position-values`, `$aspect-ratios`, `$escaped-characters`, `$font-weight-lighter`…`$font-weight-bolder`, `$line-height-base`, `-sm`, `-lg` | Non si configurano più. Le classi che generavano restano uguali |
-{: .table .mb-4}
+{: .table .table-matches .mb-4}
 
 Le classi `.fw-light`, `.fw-normal`, `.fw-semibold`, `.fw-bold` e `.lh-base` ora leggono i token: `--bsi-font-weight-thin`, `-base`, `-solid`, `-strong` e `--bsi-body-leading`.
 
@@ -276,7 +276,7 @@ Le classi `.fw-light`, `.fw-normal`, `.fw-semibold`, `.fw-bold` e `.lh-base` ora
 | Altri mixin: `color-scheme`, `resizable`, `text-emphasis-variant`, `deprecate` | Rimossi, senza sostituto |
 | Funzioni dei colori: `color-hover`, `hsb-with-brightness-modifier`, `color-contrast`, `contrast-ratio`, `luminance`, `opaque`, `tint-color`, `shade-color`, `shift-color`, `to-rgb`, `rgba-css-var`, `url-friendly-color` | Rimosse, senza sostituto |
 | Altre funzioni: `map-get-multiple`, `map-merge-multiple`, `varify`, `valid-radius`, `add`, `subtract` | Rimosse, senza sostituto |
-{: .table .mb-4}
+{: .table .table-matches .mb-4}
 
 Restano i mixin documentati in [Organizzare gli spazi]({{ site.baseurl }}/docs/organizzare-gli-spazi/introduzione/) e [Display]({{ site.baseurl }}/docs/organizzare-gli-spazi/display/): `media-breakpoint-only`, `media-breakpoint-between`, `visually-hidden-focusable`.
 
@@ -301,7 +301,7 @@ Alcuni file Sass della versione 2 non ci sono più nella versione 3. Se il tuo p
 | `base/mixins/_alert.scss`, `_border-radius.scss`, `_box-shadow.scss`, `_buttons.scss`, `_caret.scss`, `_color-scheme.scss`, `_deprecate.scss`, `_forms.scss`, `_list-group.scss`, `_pagination.scss`, `_resize.scss`, `_table-variants.scss`, `_text-emphasis.scss`, `_gradients.scss` | Rimossi, vedi [Mixin e funzioni rimossi](#mixin-e-funzioni-rimossi) |
 | `base/vendor/_rfs.scss` | Rimosso, vedi [Mixin e funzioni rimossi](#mixin-e-funzioni-rimossi) |
 | `utilities/colors.scss`, `base/helpers/_color-bg.scss` | Classi rimosse, vedi [Classi di utility dei colori](#classi-di-utility-dei-colori) |
-{: .table .mb-4}
+{: .table .table-matches .mb-4}
 
 ## Browser supportati
 
