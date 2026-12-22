@@ -25,9 +25,95 @@ Work in progress.
 
 Per saperne di più, leggi [Novità della versione 3]({{ site.baseurl }}/docs/come-iniziare/novita-della-versione-3/).
 
-## Breaking change globali
+## Da dove parti
 
-### CSS custom properties basate su Design Tokens Italia
+**Per migrazioni da versioni più vecchie della v2, è ancora disponibile la precedente [guida per la migrazione da 1 a 2](/docs/come-iniziare/migrazione-dalla-versione-1/).** Considera che questa non tiene di conto di tutte le breaking change poi occorse nella vita della v2, che puoi recuperare dalla pagina di documentazione delle [breaking change]({{ site.baseurl }}/docs/breaking-change/).
+
+## I passi in breve
+
+### Aggiornamento dipendenze
+
+```bash
+# Aggiorna il pacchetto
+npm install bootstrap-italia@^3.0.0
+```
+
+### _Altri passaggi da definire_
+
+_Paragrafo da definire_
+
+## HTML: classi e markup
+
+### Markup dei componenti
+
+Il markup e i css di molti componenti sono cambiati. Consulta le schede di documentazione dettagliata di ogni componente e fai riferimento al paragrafo "Breaking changes" per approfondire i cambiamenti al markup.
+
+[Esplora la lista dei componenti con il markup cambiato rispetto alla v2]({{ site.baseurl }}/docs/breaking-change/)
+
+### Convenzioni di naming
+
+Bootstrap Italia 3 adotta convenzioni chiare per distinguere classi CSS e variabili:
+
+**Classi CSS**
+- Classi Bootstrap standard: **nessun prefisso** (es. `.btn`, `.alert`)
+- Classi specifiche Bootstrap Italia: prefisso **`it-*`** (es. `.it-header`, `.it-card`)
+
+**CSS custom properties (variabili CSS)**
+- Prefisso **`--bsi-*`** per tutte (es. `--bsi-color-text-primary`). Le custom properties `--bs-*` della versione 2 non esistono più.
+
+### Classi di utility dei colori
+
+Le classi di utility legate alla palette dei colori della versione 2 sono state rimosse: `.primary-bg`, `.primary-color`, `.primary-border-color`, `.white-*`, le famiglie `analogue-*`, `complementary-*`, `neutral-*`, `lightgrey-*` e le varianti numerate (ad esempio `.primary-bg-a6`). Al loro posto si usano le classi `.text-*`, `.bg-*`, `.border-*` e le variabili CSS dei colori.
+
+[Vai alla tabella delle classi rimosse e dei sostituti]({{ site.baseurl }}/docs/personalizzare-la-libreria/colori/#classi-rimosse)
+
+Le classi `.text-*` e `.bg-*` leggono le variabili CSS semantiche `--bsi-color-*`: se sovrascrivi un token su `:root`, cambiano insieme ai componenti. Restano le classi che hanno un token, elencate in [Utility colori]({{ site.baseurl }}/docs/utilities/colori/); le altre sono state rimosse.
+
+| Versione 2 | Versione 3 |
+|---|---|
+| `.text-info`, `.bg-info` | Invariate, alias di `.text-secondary` e `.bg-secondary` (stesso colore) |
+| `.text-light` | `.text-white` |
+| `.bg-light` | Invariata nel nome, ora legge `--bsi-color-background-muted` (grigio chiaro) |
+| `.text-100`…`.text-900`, `.bg-100`…`.bg-900` | Rimosse. Usa i token, ad esempio `--bsi-color-background-muted`, `--bsi-color-background-subtle`, `--bsi-color-text-base` |
+| `.bg-body` | `.bg-white` |
+| `.text-black-50`, `.text-white-50` | Rimosse. Ad esempio `color: color-mix(in srgb, var(--bsi-color-black) 50%, transparent);` |
+| `.text-opacity-*`, `.bg-opacity-*` | Rimosse. Usa `color-mix()` con il token, ad esempio `background-color: color-mix(in srgb, var(--bsi-color-background-primary) 50%, transparent);` |
+| `.text-bg-*` | `.text-*` insieme a `.bg-*`, ad esempio `.text-white.bg-primary` |
+| `.list-group-item-primary` e le altre varianti di colore della list group | Rimosse, nessun sostituto diretto |
+| `.link-*`, `.point-aside-*`, `.rating-list-*` per i colori rimossi | Rimosse. Al posto di `.point-aside-info` usa `.point-aside-secondary` |
+| `--bs-primary`…`--bs-white`, `--bs-100`…`--bs-900` (nelle beta della versione 3 `--bsi-primary`…`--bsi-900`) | Rimosse. Usa i token `--bsi-color-text-*` e `--bsi-color-background-*`. Restano `--bsi-black` e `--bsi-white`, alias di `--bsi-color-black` e `--bsi-color-white` |
+| `--bs-primary-rgb` e le altre `--bs-*-rgb` (nelle beta della versione 3 `--bsi-*-rgb`) | Rimosse. Per un colore con trasparenza usa `color-mix()` con il token |
+{: .table .mb-4}
+
+### Dimensioni del testo `.fs-1`…`.fs-6`
+
+Le classi `.fs-1`…`.fs-6` impostano solo la dimensione del carattere e la prendono dai token dei titoli: `.fs-N` vale `var(--bsi-heading-N-font-size)`, la stessa dimensione di `.hN`. Nella versione 2 seguivano la scala di Bootstrap e da `.fs-1` a `.fs-4` erano fluide sotto 1200px. Sotto 576px `.fs-1`…`.fs-4` diventano più grandi; da 576px tutte le classi sono un gradino più grandi.
+
+| Classe | Versione 2, a 375px | Versione 2, da 1200px | Versione 3, sotto 576px | Versione 3, da 576px |
+|---|---|---|---|---|
+| `.fs-1` | circa 28px | 40px | 40px | 48px |
+| `.fs-2` | circa 25px | 32px | 32px | 40px |
+| `.fs-3` | circa 23px | 28px | 28px | 32px |
+| `.fs-4` | circa 22px | 24px | 24px | 28px |
+| `.fs-5` | 20px | 20px | 20px | 24px |
+| `.fs-6` | 16px | 16px | 16px | 18px |
+
+Interlinea, peso e margini restano quelli dell'elemento: se il testo deve avere anche l'aspetto di un titolo usa `.h1`…`.h6`. Controlla le pagine che usano `.fs-1`…`.fs-4` su schermi piccoli.
+
+### Stili rimossi
+
+- **Select personalizzata (bootstrap-select)**: non ci sono più gli stili di `.bootstrap-select-wrapper` e `.bootstrap-select`, con le regole collegate su `.btn-light`. Il plugin e il suo markup non facevano parte della libreria già dalla versione 2 e questi stili non erano documentati. Usa la [select]({{ site.baseurl }}/docs/form/select/) nativa o l'[autocompletamento]({{ site.baseurl }}/docs/form/autocompletamento/).
+- **Taglie della select**: non ci sono più `.form-select-sm` e `.form-select-lg`, classi di Bootstrap mai documentate in Bootstrap Italia. Per un campo più piccolo o più grande usa `.form-control-sm` o `.form-control-lg`, vedi [Input]({{ site.baseurl }}/docs/form/input/#dimensioni).
+- **Barre di avanzamento a strisce**: non ci sono più `.progress-bar-striped` e `.progress-bar-animated`, con l'animazione `progress-bar-stripes`. Venivano da Bootstrap e non erano documentate. Per un avanzamento senza valore usa la [barra indeterminata]({{ site.baseurl }}/docs/componenti/progress-indicators/#progresso-indeterminato).
+- **Offcanvas**: non ci sono più gli stili di `.offcanvas` e delle classi collegate (`.offcanvas-start`, `-end`, `-top`, `-bottom`, `-header`, `-body`, `-title`, `-backdrop` e le varianti responsive `.offcanvas-sm`…`-xxl`), comprese le regole di `.offcanvas` dentro `.navbar-expand-*`. Il componente veniva da Bootstrap, non era documentato e non fa parte del Design system .italia. Per un pannello laterale usa la [modale laterale]({{ site.baseurl }}/docs/componenti/modale/#allineamento-a-sinistra) (`.modal-dialog-left` o `.modal-dialog-right` in `.modal.it-dialog-scrollable`) o, con Dev Kit Italia, `it-modal` con `position="left"` o `"right"`. Per il menu dell'header usa la [navbar]({{ site.baseurl }}/docs/menu-di-navigazione/header/) con il menu mobile.
+
+Le classi `.border-1`…`.border-5` sono state rimosse insieme alla mappa `$border-widths`. Nella versione 2 davano lo spessore del bordo di `.border` e delle classi dei lati; nelle beta della versione 3 non avevano effetto. Al loro posto ci sono `.border-double` (2px), `.border-thick` (4px) e `.border-broad` (8px), che seguono gli spessori di Design Tokens Italia; per gli altri spessori vedi [Bordi]({{ site.baseurl }}/docs/organizzare-gli-spazi/bordi/#spessore).
+
+Le classi definite solo nei file senza corrispondente, come `.form-range` e `.col-form-label`, nella versione 3 non hanno stili.
+
+Anche le classi di validazione di Bootstrap `.valid-feedback`, `.invalid-feedback`, `.valid-tooltip` e `.invalid-tooltip` non hanno più stili propri: resta solo un margine a sinistra su `.valid-feedback` e `.invalid-feedback`. I messaggi si scrivono con `form-feedback text-danger` o `form-feedback text-success`, vedi [Validazione]({{ site.baseurl }}/docs/form/introduzione/#validazione). Con loro è stata rimossa la mappa `$form-validation-states`, insieme alle variabili `$form-feedback-*`, `$success`, `$danger`, `$red`, `$green`, `$red-accessible` e `$green-accessible`.
+
+## Colori e variabili CSS
 
 Dalla versione 2 alla versione 3 si passa dalle variabili SCSS alle CSS custom properties (anche chiamate variabili CSS). Queste sono documentate nella scheda di ciascun componente alla voce Properties, e nel relativo file `.scss`. Le nuove custom properties di Bootstrap Italia referenziano l'ultima versione dei design token, disponibile sul repository [Design Tokens Italia](https://github.com/italia/design-tokens-italia/).
 
@@ -72,31 +158,76 @@ Alcuni esempi:
 
 Le CSS custom properties di ogni componente sono documentate nella tabella Properties delle relative schede di dettaglio. 
 
-### Classi di utility dei colori
+### Da variabili personalizzate a CSS custom properties
 
-Le classi di utility legate alla palette dei colori della versione 2 sono state rimosse: `.primary-bg`, `.primary-color`, `.primary-border-color`, `.white-*`, le famiglie `analogue-*`, `complementary-*`, `neutral-*`, `lightgrey-*` e le varianti numerate (ad esempio `.primary-bg-a6`). Al loro posto si usano le classi `.text-*`, `.bg-*`, `.border-*` e le variabili CSS dei colori.
+```scss
+// ❌ Versione 2
+$primary: #0066cc;
+$font-size-base: 1rem;
 
-[Vai alla tabella delle classi rimosse e dei sostituti]({{ site.baseurl }}/docs/personalizzare-la-libreria/colori/#classi-rimosse)
+// ✅ Versione 3
+:root {
+  --bsi-color-text-primary: #0066cc;
+  --bsi-color-background-primary: #0066cc;
+  --bsi-color-border-primary: #0066cc;
+  --bsi-icon-primary: #0066cc;
+  --bsi-body-font-size: 1rem;
+}
+```
 
-Le classi `.text-*` e `.bg-*` leggono le variabili CSS semantiche `--bsi-color-*`: se sovrascrivi un token su `:root`, cambiano insieme ai componenti. Restano le classi che hanno un token, elencate in [Utility colori]({{ site.baseurl }}/docs/utilities/colori/); le altre sono state rimosse.
+In versione 2 il primario e le sue tonalità si calcolavano in Sass da `$primary-h`, `$primary-s` e `$primary-b`. In versione 3 ogni variante, compresi gli stati hover e active, è una custom property a sé, con il suo valore: vedi [Colori]({{ site.baseurl }}/docs/personalizzare-la-libreria/colori/).
 
-| Versione 2 | Versione 3 |
-|---|---|
-| `.text-info`, `.bg-info` | Invariate, alias di `.text-secondary` e `.bg-secondary` (stesso colore) |
-| `.text-light` | `.text-white` |
-| `.bg-light` | Invariata nel nome, ora legge `--bsi-color-background-muted` (grigio chiaro) |
-| `.text-100`…`.text-900`, `.bg-100`…`.bg-900` | Rimosse. Usa i token, ad esempio `--bsi-color-background-muted`, `--bsi-color-background-subtle`, `--bsi-color-text-base` |
-| `.bg-body` | `.bg-white` |
-| `.text-black-50`, `.text-white-50` | Rimosse. Ad esempio `color: color-mix(in srgb, var(--bsi-color-black) 50%, transparent);` |
-| `.text-opacity-*`, `.bg-opacity-*` | Rimosse. Usa `color-mix()` con il token, ad esempio `background-color: color-mix(in srgb, var(--bsi-color-background-primary) 50%, transparent);` |
-| `.text-bg-*` | `.text-*` insieme a `.bg-*`, ad esempio `.text-white.bg-primary` |
-| `.list-group-item-primary` e le altre varianti di colore della list group | Rimosse, nessun sostituto diretto |
-| `.link-*`, `.point-aside-*`, `.rating-list-*` per i colori rimossi | Rimosse. Al posto di `.point-aside-info` usa `.point-aside-secondary` |
-| `--bs-primary`…`--bs-white`, `--bs-100`…`--bs-900` (nelle beta della versione 3 `--bsi-primary`…`--bsi-900`) | Rimosse. Usa i token `--bsi-color-text-*` e `--bsi-color-background-*`. Restano `--bsi-black` e `--bsi-white`, alias di `--bsi-color-black` e `--bsi-color-white` |
-| `--bs-primary-rgb` e le altre `--bs-*-rgb` (nelle beta della versione 3 `--bsi-*-rgb`) | Rimosse. Per un colore con trasparenza usa `color-mix()` con il token |
-{: .table .mb-4}
+## JavaScript e font
 
-### Variabili Sass, mixin, funzioni e file rimossi
+### Plugin JavaScript rimossi
+
+- **Toast**: il plugin `Toast` non è più incluso né esportato (`bootstrap.Toast`, `import { Toast } from 'bootstrap-italia'`). Gli stili del componente erano già stati rimossi. Per i messaggi a comparsa usa il componente [Notification]({{ site.baseurl }}/docs/componenti/notification/).
+- **Offcanvas**: il plugin `Offcanvas` non è più incluso né esportato (`bootstrap.Offcanvas`, `import { Offcanvas } from 'bootstrap-italia'`) e non ha più types. Vedi [Stili rimossi](#stili-rimossi).
+
+### Caricamento dei font
+
+- **API loadFonts()**
+  - Versione 2: `loadFonts('/fonts')`
+  - Versione 3: `loadFonts('/fonts', { titillium: 'web' })` o `{ titillium: 'sans-pro' }` per il secondo parametro. Retro-compatibile anche la versione senza il secondo parametro che carica "web" come predefinito.
+
+## Solo se compili il Sass
+
+### Da `@import` a `@use`
+
+La versione 3 si carica con `@use` al posto di `@import`, deprecato in Dart Sass:
+
+```scss
+// ❌ Versione 2
+@import "~bootstrap-italia/src/scss/bootstrap-italia.scss";
+
+// ✅ Versione 3
+@use "bootstrap-italia/src/scss/bootstrap-italia.scss";
+```
+
+Per l'import selettivo dei moduli vedi [Con SASS]({{ site.baseurl }}/docs/come-iniziare/installazione/#con-sass) nella pagina Installazione.
+
+Le personalizzazioni passano dalle CSS custom properties, dichiarate dopo gli stili di Bootstrap Italia.
+
+### Variabili Sass di configurazione
+
+Alcune variabili Sass decidono quali classi e media query vengono generate e non hanno un equivalente a runtime. Sono le uniche che si possono configurare, con `with`:
+
+- breakpoint e griglia: `$grid-breakpoints`, `$container-max-widths`, `$grid-gutter-widths`, `$grid-columns`, `$grid-row-columns`, `$grid-gutter-width`;
+- mappe da cui nascono le classi: `$spacer`, `$spacers`, `$utilities`;
+- prefisso delle custom properties: `$prefix` (predefinito `bsi-`);
+- opzioni: `$enable-grid-classes`, `$enable-cssgrid`, `$enable-container-classes`, `$enable-transitions`, `$enable-reduced-motion`, `$enable-smooth-scroll`, `$enable-button-pointers`, `$enable-negative-margins`, `$enable-important-utilities`.
+
+```scss
+@use "bootstrap-italia/src/scss/bootstrap-italia.scss" with (
+  $grid-breakpoints: (xs: 0, sm: 576px, md: 768px, lg: 992px, xl: 1200px, xxl: 1600px),
+  $container-max-widths: (sm: 540px, md: 720px, lg: 960px, xl: 1176px, xxl: 1520px),
+  $enable-cssgrid: true
+);
+```
+
+Queste variabili fanno parte dell'API pubblica della versione 3: un'eventuale rimozione passa da una deprecazione con avviso in compilazione e avviene solo in una versione major. Lo stesso vale per le chiavi delle mappe che generano classi. I valori predefiniti possono cambiare nelle versioni minor. Una mappa passata con `with` sostituisce quella predefinita, tranne `$utilities`, che si unisce a quella predefinita. Le altre variabili non sono configurabili: con `with` danno errore di compilazione. Colori, tipografia, spaziature e componenti si personalizzano con le CSS custom properties.
+
+### Variabili Sass rimosse
 
 La versione 3 non usa più le variabili Sass come superficie di personalizzazione: colori, tipografia, spaziature e stati dei componenti si cambiano con le CSS custom properties. Le variabili Sass della versione 2 che non hanno più effetto sul CSS compilato sono state rimosse da `base/_variables.scss` e `base/_config.scss`. Se il tuo progetto ne ridefinisce una, sostituiscila con la custom property corrispondente: con `@use … with (…)` una variabile rimossa dà errore di compilazione, con `@import` resta senza effetto.
 
@@ -121,7 +252,7 @@ Le mappe `$theme-colors`, `$colors` e `$grays` non generano più classi (vedi [C
 
 Le mappe e le costanti che generano classi senza essere configurabili non sono più esposte da `base/_variables.scss`: `$position-values`, `$aspect-ratios`, `$escaped-characters`, `$font-weight-lighter`…`$font-weight-bolder` e `$line-height-base`, `-sm`, `-lg`. Le classi che ne derivano restano uguali; `.fw-light`, `.fw-normal`, `.fw-semibold`, `.fw-bold` e `.lh-base` leggono i token (`--bsi-font-weight-thin`, `-base`, `-solid`, `-strong`, `--bsi-body-leading`). Il punto d'ingresso `bootstrap-italia.scss` inoltra solo le [variabili Sass di configurazione](#variabili-sass-di-configurazione).
 
-Le classi `.border-1`…`.border-5` sono state rimosse insieme alla mappa `$border-widths`. Nella versione 2 davano lo spessore del bordo di `.border` e delle classi dei lati; nelle beta della versione 3 non avevano effetto. Al loro posto ci sono `.border-double` (2px), `.border-thick` (4px) e `.border-broad` (8px), che seguono gli spessori di Design Tokens Italia; per gli altri spessori vedi [Bordi]({{ site.baseurl }}/docs/organizzare-gli-spazi/bordi/#spessore).
+### Mixin e funzioni rimossi
 
 Sono stati rimossi anche mixin e funzioni che non venivano più usati:
 
@@ -130,6 +261,8 @@ Sono stati rimossi anche mixin e funzioni che non venivano più usati:
 - RFS (Responsive Font Size), per intero: i mixin `rfs`, `font-size`, `padding`, `margin` e le varianti per lato (`padding-top`, `margin-bottom` e le altre), le funzioni `rfs-value` e `rfs-fluid-value`, le variabili `$rfs-*` e l'opzione `rfs` delle voci di `$utilities`. Scrivi la proprietà direttamente; per una dimensione fluida usa `clamp()`.
 
 Restano i mixin documentati in [Organizzare gli spazi]({{ site.baseurl }}/docs/organizzare-gli-spazi/introduzione/) e [Display]({{ site.baseurl }}/docs/organizzare-gli-spazi/display/): `media-breakpoint-only`, `media-breakpoint-between`, `visually-hidden-focusable`.
+
+### File rimossi
 
 Alcuni file Sass della versione 2 non ci sono più nella versione 3. Se il tuo progetto ne importava uno singolarmente, per esempio con `@import 'bootstrap-italia/src/scss/forms/form-range';`, togli l'import: per caricare i moduli della versione 3 vedi [Con SASS]({{ site.baseurl }}/docs/come-iniziare/installazione/#con-sass).
 
@@ -150,134 +283,16 @@ Alcuni file Sass della versione 2 non ci sono più nella versione 3. Se il tuo p
 | `base/mixins/_alert.scss`, `_border-radius.scss`, `_box-shadow.scss`, `_buttons.scss`, `_caret.scss`, `_color-scheme.scss`, `_deprecate.scss`, `_forms.scss`, `_list-group.scss`, `_pagination.scss`, `_resize.scss`, `_table-variants.scss`, `_text-emphasis.scss`, `_gradients.scss` | Mixin rimossi, elencati sopra |
 | `base/vendor/_rfs.scss` | RFS rimosso, vedi sopra |
 
-Le classi definite solo nei file senza corrispondente, come `.form-range` e `.col-form-label`, nella versione 3 non hanno stili.
-
-Anche le classi di validazione di Bootstrap `.valid-feedback`, `.invalid-feedback`, `.valid-tooltip` e `.invalid-tooltip` non hanno più stili propri: resta solo un margine a sinistra su `.valid-feedback` e `.invalid-feedback`. I messaggi si scrivono con `form-feedback text-danger` o `form-feedback text-success`, vedi [Validazione]({{ site.baseurl }}/docs/form/introduzione/#validazione). Con loro è stata rimossa la mappa `$form-validation-states`, insieme alle variabili `$form-feedback-*`, `$success`, `$danger`, `$red`, `$green`, `$red-accessible` e `$green-accessible`.
-
-### Convenzioni di naming
-
-Bootstrap Italia 3 adotta convenzioni chiare per distinguere classi CSS e variabili:
-
-**Classi CSS**
-- Classi Bootstrap standard: **nessun prefisso** (es. `.btn`, `.alert`)
-- Classi specifiche Bootstrap Italia: prefisso **`it-*`** (es. `.it-header`, `.it-card`)
-
-**CSS custom properties (variabili CSS)**
-- Prefisso **`--bsi-*`** per tutte (es. `--bsi-color-text-primary`). Le custom properties `--bs-*` della versione 2 non esistono più.
-
-### Font loading JS
-
-- **API loadFonts()**
-  - Versione 2: `loadFonts('/fonts')`
-  - Versione 3: `loadFonts('/fonts', { titillium: 'web' })` o `{ titillium: 'sans-pro' }` per il secondo parametro. Retro-compatibile anche la versione senza il secondo parametro che carica "web" come predefinito.
-
-### Plugin JavaScript rimossi
-
-- **Toast**: il plugin `Toast` non è più incluso né esportato (`bootstrap.Toast`, `import { Toast } from 'bootstrap-italia'`). Gli stili del componente erano già stati rimossi. Per i messaggi a comparsa usa il componente [Notification]({{ site.baseurl }}/docs/componenti/notification/).
-- **Offcanvas**: il plugin `Offcanvas` non è più incluso né esportato (`bootstrap.Offcanvas`, `import { Offcanvas } from 'bootstrap-italia'`) e non ha più types. Vedi [Stili rimossi](#stili-rimossi).
-
-### Stili rimossi
-
-- **Select personalizzata (bootstrap-select)**: non ci sono più gli stili di `.bootstrap-select-wrapper` e `.bootstrap-select`, con le regole collegate su `.btn-light`. Il plugin e il suo markup non facevano parte della libreria già dalla versione 2 e questi stili non erano documentati. Usa la [select]({{ site.baseurl }}/docs/form/select/) nativa o l'[autocompletamento]({{ site.baseurl }}/docs/form/autocompletamento/).
-- **Taglie della select**: non ci sono più `.form-select-sm` e `.form-select-lg`, classi di Bootstrap mai documentate in Bootstrap Italia. Per un campo più piccolo o più grande usa `.form-control-sm` o `.form-control-lg`, vedi [Input]({{ site.baseurl }}/docs/form/input/#dimensioni).
-- **Barre di avanzamento a strisce**: non ci sono più `.progress-bar-striped` e `.progress-bar-animated`, con l'animazione `progress-bar-stripes`. Venivano da Bootstrap e non erano documentate. Per un avanzamento senza valore usa la [barra indeterminata]({{ site.baseurl }}/docs/componenti/progress-indicators/#progresso-indeterminato).
-- **Offcanvas**: non ci sono più gli stili di `.offcanvas` e delle classi collegate (`.offcanvas-start`, `-end`, `-top`, `-bottom`, `-header`, `-body`, `-title`, `-backdrop` e le varianti responsive `.offcanvas-sm`…`-xxl`), comprese le regole di `.offcanvas` dentro `.navbar-expand-*`. Il componente veniva da Bootstrap, non era documentato e non fa parte del Design system .italia. Per un pannello laterale usa la [modale laterale]({{ site.baseurl }}/docs/componenti/modale/#allineamento-a-sinistra) (`.modal-dialog-left` o `.modal-dialog-right` in `.modal.it-dialog-scrollable`) o, con Dev Kit Italia, `it-modal` con `position="left"` o `"right"`. Per il menu dell'header usa la [navbar]({{ site.baseurl }}/docs/menu-di-navigazione/header/) con il menu mobile.
-
-### Dimensioni del testo `.fs-1`…`.fs-6`
-
-Le classi `.fs-1`…`.fs-6` impostano solo la dimensione del carattere e la prendono dai token dei titoli: `.fs-N` vale `var(--bsi-heading-N-font-size)`, la stessa dimensione di `.hN`. Nella versione 2 seguivano la scala di Bootstrap e da `.fs-1` a `.fs-4` erano fluide sotto 1200px. Sotto 576px `.fs-1`…`.fs-4` diventano più grandi; da 576px tutte le classi sono un gradino più grandi.
-
-| Classe | Versione 2, a 375px | Versione 2, da 1200px | Versione 3, sotto 576px | Versione 3, da 576px |
-|---|---|---|---|---|
-| `.fs-1` | circa 28px | 40px | 40px | 48px |
-| `.fs-2` | circa 25px | 32px | 32px | 40px |
-| `.fs-3` | circa 23px | 28px | 28px | 32px |
-| `.fs-4` | circa 22px | 24px | 24px | 28px |
-| `.fs-5` | 20px | 20px | 20px | 24px |
-| `.fs-6` | 16px | 16px | 16px | 18px |
-
-Interlinea, peso e margini restano quelli dell'elemento: se il testo deve avere anche l'aspetto di un titolo usa `.h1`…`.h6`. Controlla le pagine che usano `.fs-1`…`.fs-4` su schermi piccoli.
-
-## Breaking change componenti
-Il markup e i css di molti componenti sono cambiati. Consulta le schede di documentazione dettagliata di ogni componente e fai riferimento al paragrafo "Breaking changes" per approfondire i cambiamenti al markup.
-
-[Esplora la lista dei componenti con il markup cambiato rispetto alla v2]({{ site.baseurl }}/docs/breaking-change/)
-
 ## Supporto browser
+
 _Paragrafo da definire_
 
 ## Compatibilità con Design system .italia
+
 _Paragrafo da definire_
 
----
+## Verifica la migrazione
 
-## Guida pratica alla migrazione dalla versione 2
-
-### Aggiornamento dipendenze
-
-```bash
-# Aggiorna il pacchetto
-npm install bootstrap-italia@^3.0.0
-```
-
-### Aggiornamento SCSS
-
-La versione 3 si carica con `@use` al posto di `@import`, deprecato in Dart Sass:
-
-```scss
-// ❌ Versione 2
-@import "~bootstrap-italia/src/scss/bootstrap-italia.scss";
-
-// ✅ Versione 3
-@use "bootstrap-italia/src/scss/bootstrap-italia.scss";
-```
-
-Per l'import selettivo dei moduli vedi [Con SASS]({{ site.baseurl }}/docs/come-iniziare/installazione/#con-sass) nella pagina Installazione.
-
-Le personalizzazioni passano dalle CSS custom properties, dichiarate dopo gli stili di Bootstrap Italia.
-
-#### Variabili Sass di configurazione
-
-Alcune variabili Sass decidono quali classi e media query vengono generate e non hanno un equivalente a runtime. Sono le uniche che si possono configurare, con `with`:
-
-- breakpoint e griglia: `$grid-breakpoints`, `$container-max-widths`, `$grid-gutter-widths`, `$grid-columns`, `$grid-row-columns`, `$grid-gutter-width`;
-- mappe da cui nascono le classi: `$spacer`, `$spacers`, `$utilities`;
-- prefisso delle custom properties: `$prefix` (predefinito `bsi-`);
-- opzioni: `$enable-grid-classes`, `$enable-cssgrid`, `$enable-container-classes`, `$enable-transitions`, `$enable-reduced-motion`, `$enable-smooth-scroll`, `$enable-button-pointers`, `$enable-negative-margins`, `$enable-important-utilities`.
-
-```scss
-@use "bootstrap-italia/src/scss/bootstrap-italia.scss" with (
-  $grid-breakpoints: (xs: 0, sm: 576px, md: 768px, lg: 992px, xl: 1200px, xxl: 1600px),
-  $container-max-widths: (sm: 540px, md: 720px, lg: 960px, xl: 1176px, xxl: 1520px),
-  $enable-cssgrid: true
-);
-```
-
-Queste variabili fanno parte dell'API pubblica della versione 3: un'eventuale rimozione passa da una deprecazione con avviso in compilazione e avviene solo in una versione major. Lo stesso vale per le chiavi delle mappe che generano classi. I valori predefiniti possono cambiare nelle versioni minor. Una mappa passata con `with` sostituisce quella predefinita, tranne `$utilities`, che si unisce a quella predefinita. Le altre variabili non sono configurabili: con `with` danno errore di compilazione. Colori, tipografia, spaziature e componenti si personalizzano con le CSS custom properties.
-
-### Da variabili personalizzate a CSS custom properties
-
-```scss
-// ❌ Versione 2
-$primary: #0066cc;
-$font-size-base: 1rem;
-
-// ✅ Versione 3
-:root {
-  --bsi-color-text-primary: #0066cc;
-  --bsi-color-background-primary: #0066cc;
-  --bsi-color-border-primary: #0066cc;
-  --bsi-icon-primary: #0066cc;
-  --bsi-body-font-size: 1rem;
-}
-```
-
-In versione 2 il primario e le sue tonalità si calcolavano in Sass da `$primary-h`, `$primary-s` e `$primary-b`. In versione 3 ogni variante, compresi gli stati hover e active, è una custom property a sé, con il suo valore: vedi [Colori]({{ site.baseurl }}/docs/personalizzare-la-libreria/colori/).
-
-### _Altri passaggi da definire_
-_Paragrafo da definire_
-
-### Verifica la migrazione
 1. Verifica la resa e la funzionalità di tutti i componenti sui browser supportati e a diverse risoluzioni, fattori di ingrandimento e uso con tastiera e lettori di schermo.
 2. Verifica l'accessibilità tecnica per la conformità alle WCAG 2.2 seguendo ad esempio le indicazioni dettagliate del *Workflow per migliorare lo sviluppo dei componenti di .italia* disponibile dalla scheda [fondamento accessibilità](https://designers.italia.it/design-system/fondamenti/accessibilita/).
 3. Controlla le performance del bundle aggiornato.
@@ -290,10 +305,7 @@ npm run bootstrap-italia-v3-migration-checker src/
 ``` -->
 
 ## Serve aiuto?
+
 Hai incontrato problemi di migrazione, o vuoi suggerire un miglioramento? 
 
 - [Apri una segnalazione sul repository](https://github.com/italia/bootstrap-italia/issues)
-
----
-
-**Per migrazioni da versioni più vecchie della v2, è ancora disponibile la precedente [guida per la migrazione da 1 a 2](/docs/come-iniziare/migrazione-dalla-versione-1/).** Considera che questa non tiene di conto di tutte le breaking change poi occorse nella vita della v2, che puoi recuperare dalla pagina di documentazione delle [breaking change]({{ site.baseurl }}/docs/breaking-change/).
