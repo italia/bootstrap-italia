@@ -8,12 +8,91 @@ toc: true
 
 Bootstrap Italia 3 porta nel codice i design token e i componenti aggiornati del [Design system .italia](https://designers.italia.it/design-system/). Questa pagina ti dice cosa trovi di nuovo rispetto alla versione 2. Per aggiornare un progetto segui la [guida alla migrazione]({{ site.baseurl }}/docs/come-iniziare/migrazione-dalla-versione-2/).
 
+<nav aria-label="Novità in questa pagina">
+  <ul class="row row-cols-2 row-cols-lg-4 g-3 list-unstyled mb-5">
+    <li class="col">
+      <div class="it-card it-card-height-full rounded border">
+        <p class="it-card-title h6"><a href="#design-token">Design token</a></p>
+        <div class="it-card-body"><p class="it-card-text">Gli stessi valori di UI Kit Italia</p></div>
+      </div>
+    </li>
+    <li class="col">
+      <div class="it-card it-card-height-full rounded border">
+        <p class="it-card-title h6"><a href="#variabili-css">Variabili CSS</a></p>
+        <div class="it-card-body"><p class="it-card-text">Personalizzi senza ricompilare</p></div>
+      </div>
+    </li>
+    <li class="col">
+      <div class="it-card it-card-height-full rounded border">
+        <p class="it-card-title h6"><a href="#form">Form</a></p>
+        <div class="it-card-body"><p class="it-card-text">Campi, select e toggle ridisegnati</p></div>
+      </div>
+    </li>
+    <li class="col">
+      <div class="it-card it-card-height-full rounded border">
+        <p class="it-card-title h6"><a href="#accessibilita">Accessibilità</a></p>
+        <div class="it-card-body"><p class="it-card-text">Meglio con tastiera e lettori di schermo</p></div>
+      </div>
+    </li>
+    <li class="col">
+      <div class="it-card it-card-height-full rounded border">
+        <p class="it-card-title h6"><a href="#sass-a-moduli">Sass a moduli</a></p>
+        <div class="it-card-body"><p class="it-card-text"><code>@use</code> al posto di <code>@import</code></p></div>
+      </div>
+    </li>
+    <li class="col">
+      <div class="it-card it-card-height-full rounded border">
+        <p class="it-card-title h6"><a href="#titillium-sans-pro">Titillium Sans Pro</a></p>
+        <div class="it-card-body"><p class="it-card-text">Un’alternativa a Titillium Web</p></div>
+      </div>
+    </li>
+    <li class="col">
+      <div class="it-card it-card-height-full rounded border">
+        <p class="it-card-title h6"><a href="#css-piu-leggero">CSS più leggero</a></p>
+        <div class="it-card-body"><p class="it-card-text">27% in meno rispetto alla versione 2</p></div>
+      </div>
+    </li>
+    <li class="col">
+      <div class="it-card it-card-height-full rounded border">
+        <p class="it-card-title h6"><a href="#prima-di-aggiornare">Prima di aggiornare</a></p>
+        <div class="it-card-body"><p class="it-card-text">Che cosa cambia per il tuo progetto</p></div>
+      </div>
+    </li>
+  </ul>
+</nav>
+
 ## Design token
 
 I valori predefiniti di colori, tipografia, spazi, ombre e raggi sono i [design token]({{ site.baseurl }}/docs/personalizzare-la-libreria/design-token/) del Design system .italia, gli stessi di UI Kit Italia. Progetto grafico e codice partono così dagli stessi valori.
 
 - Le variabili CSS globali hanno lo stesso nome dei token: `it-color-text-primary` nei token è `--bsi-color-text-primary` nella libreria.
 - Le classi `.text-*` e `.bg-*` leggono gli stessi token dei componenti: se ne cambi uno, cambiano insieme.
+
+Per esempio, il colore del testo primario arriva così dal token alla chip:
+
+<ol class="row row-cols-1 row-cols-md-3 g-3 list-unstyled mb-5">
+  <li class="col">
+    <div class="border rounded p-3 h-100">
+      <strong class="d-block">1. Design token</strong>
+      <code>it-color-text-primary</code>
+      <span class="d-block small mt-2">Il valore deciso nel Design system .italia</span>
+    </div>
+  </li>
+  <li class="col">
+    <div class="border rounded p-3 h-100">
+      <strong class="d-block">2. Variabile globale</strong>
+      <code>--bsi-color-text-primary</code>
+      <span class="d-block small mt-2">Lo stesso valore, in tutta la libreria</span>
+    </div>
+  </li>
+  <li class="col">
+    <div class="border rounded p-3 h-100">
+      <strong class="d-block">3. Variabile di componente</strong>
+      <code>--bsi-chip-text-color</code>
+      <span class="d-block small mt-2">Legge quella globale, vale solo per la chip primaria</span>
+    </div>
+  </li>
+</ol>
 
 ## Variabili CSS
 
@@ -37,6 +116,17 @@ Le variabili sono quasi 800: 225 globali, le altre dei singoli componenti. Le tr
 
 Campi, select e toggle hanno un aspetto nuovo, coerente con UI Kit Italia v4.
 
+<div class="row row-cols-1 row-cols-md-2 g-3 mb-3">
+  <figure class="col">
+    <img class="img-fluid border rounded" src="{{ site.baseurl }}/docs/assets/img/novita/form-v2.png" width="720" height="632" alt="Form della versione 2: i campi e la select hanno solo il bordo inferiore, l’etichetta del campo vuoto è dentro il campo, il toggle è piccolo con una X nel cursore.">
+    <figcaption class="small mt-2">Versione 2</figcaption>
+  </figure>
+  <figure class="col">
+    <img class="img-fluid border rounded" src="{{ site.baseurl }}/docs/assets/img/novita/form-v3.png" width="720" height="692" alt="Lo stesso form nella versione 3: i campi e la select hanno il bordo su tutti i lati e gli angoli arrotondati, le etichette sono sempre sopra, il toggle è più grande e contrastato.">
+    <figcaption class="small mt-2">Versione 3</figcaption>
+  </figure>
+</div>
+
 - L'etichetta sta sempre sopra il campo: non parte più dentro e non si sposta durante la scrittura.
 - Campi e select hanno il bordo su tutti i lati, gli angoli arrotondati e la stessa altezza, che cambi con una sola variabile.
 - Gli stili di validazione funzionano anche senza JustValidate e si vedono anche su checkbox e radio.
@@ -44,6 +134,7 @@ Campi, select e toggle hanno un aspetto nuovo, coerente con UI Kit Italia v4.
 [Vai alla sezione dedicata ai form]({{ site.baseurl }}/docs/form/introduzione/)
 
 ## Accessibilità
+{: #accessibilita}
 
 Menu su mobile, modale, form e rating funzionano meglio con tastiera e lettori di schermo. Toggle e chip hanno più contrasto con lo sfondo.
 
@@ -73,6 +164,7 @@ Titillium Web resta il font predefinito. Al suo posto puoi usare [Titillium Sans
 Con `loadFonts()` ora scegli quali famiglie caricare. La chiamata della versione 2 continua a funzionare.
 
 ## CSS più leggero
+{: #css-piu-leggero}
 
 | Misura | Versione 2 | Versione 3 | Differenza |
 |---|---|---|---|
