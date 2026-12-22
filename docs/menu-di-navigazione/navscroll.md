@@ -66,7 +66,7 @@ Puoi posizionare una Navscroll a sinistra o a destra, a seconda della classe agg
             <ul class="link-list">
               <li class="nav-link active">
                 <a class="nav-link active" href="#"><span>1.1 Elemento annidato (attivo) </span></a>
-                <ul class="tertiary link-list">
+                <ul class="link-list">
                   <li class="nav-link"><a class="nav-link" href="#"><span>1.1.1 Elemento annidato </span></a></li>
                   <li class="nav-link"><a class="nav-link" href="#"><span>1.1.2 Elemento annidato </span></a></li>
                   <li class="nav-link"><a class="nav-link" href="#"><span>1.1.3 Elemento annidato </span></a></li>
@@ -83,7 +83,7 @@ Puoi posizionare una Navscroll a sinistra o a destra, a seconda della classe agg
             <ul class="link-list">
               <li class="nav-link">
                 <a class="nav-link" href="#"><span>2.1 Elemento annidato </span></a>
-                <ul class="tertiary link-list">
+                <ul class="link-list">
                   <li class="nav-link"><a class="nav-link" href="#"><span>2.1.1 Elemento annidato </span></a></li>
                   <li class="nav-link"><a class="nav-link" href="#"><span>2.1.2 Elemento annidato </span></a></li>
                   <li class="nav-link"><a class="nav-link" href="#"><span>2.1.3 Elemento annidato </span></a></li>
@@ -130,7 +130,7 @@ Puoi posizionare una Navscroll a sinistra o a destra, a seconda della classe agg
             <ul class="link-list">
               <li class="nav-link active">
                 <a class="nav-link active" href="#"><span>1.1 Elemento annidato (attivo) </span></a>
-                <ul class="tertiary link-list">
+                <ul class="link-list">
                   <li class="nav-link"><a class="nav-link" href="#"><span>1.1.1 Elemento annidato </span></a></li>
                   <li class="nav-link"><a class="nav-link" href="#"><span>1.1.2 Elemento annidato </span></a></li>
                   <li class="nav-link"><a class="nav-link" href="#"><span>1.1.3 Elemento annidato </span></a></li>
@@ -147,7 +147,7 @@ Puoi posizionare una Navscroll a sinistra o a destra, a seconda della classe agg
             <ul class="link-list">
               <li class="nav-link">
                 <a class="nav-link" href="#"><span>2.1 Elemento annidato </span></a>
-                <ul class="tertiary link-list">
+                <ul class="link-list">
                   <li class="nav-link"><a class="nav-link" href="#"><span>2.1.1 Elemento annidato </span></a></li>
                   <li class="nav-link"><a class="nav-link" href="#"><span>2.1.2 Elemento annidato </span></a></li>
                   <li class="nav-link"><a class="nav-link" href="#"><span>2.1.3 Elemento annidato </span></a></li>
@@ -222,7 +222,7 @@ Per mostrare una barra di avanzamento nella Navscroll, usa il componente [Progre
                 <a class="nav-link" href="#">
                   <span>1.1 Elemento annidato </span>
                 </a>
-                <ul class="tertiary link-list">
+                <ul class="link-list">
                   <li class="nav-link">
                     <a class="nav-link" href="#">
                       <span>1.1.1 Elemento annidato </span>
@@ -241,7 +241,7 @@ Per mostrare una barra di avanzamento nella Navscroll, usa il componente [Progre
                 <a class="nav-link" href="#">
                   <span>2.1 Elemento annidato </span>
                 </a>
-                <ul class="tertiary link-list">
+                <ul class="link-list">
                   <li class="nav-link">
                     <a class="nav-link" href="#">
                       <span>2.1.1 Elemento annidato </span>
@@ -292,7 +292,7 @@ Utilizza entrambe le classi insieme per attivare il tema scuro su tutti i dispos
             <ul class="link-list">
               <li class="nav-link active">
                 <a class="nav-link active" href="#"><span>1.1 Elemento annidato (attivo) </span></a>
-                <ul class="tertiary link-list">
+                <ul class="link-list">
                   <li class="nav-link"><a class="nav-link" href="#"><span>1.1.1 Elemento annidato </span></a></li>
                   <li class="nav-link"><a class="nav-link" href="#"><span>1.1.2 Elemento annidato </span></a></li>
                   <li class="nav-link"><a class="nav-link" href="#"><span>1.1.3 Elemento annidato </span></a></li>
@@ -309,7 +309,7 @@ Utilizza entrambe le classi insieme per attivare il tema scuro su tutti i dispos
             <ul class="link-list">
               <li class="nav-link">
                 <a class="nav-link" href="#"><span>2.1 Elemento annidato </span></a>
-                <ul class="tertiary link-list">
+                <ul class="link-list">
                   <li class="nav-link"><a class="nav-link" href="#"><span>2.1.1 Elemento annidato </span></a></li>
                   <li class="nav-link"><a class="nav-link" href="#"><span>2.1.2 Elemento annidato </span></a></li>
                   <li class="nav-link"><a class="nav-link" href="#"><span>2.1.3 Elemento annidato </span></a></li>

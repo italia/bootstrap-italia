@@ -148,10 +148,10 @@ La struttura dei metadati include:
       <footer class="it-card-footer">
         <div class="it-card-taxonomy">
           <ul class="it-card-chips" aria-label="Argomenti correlati: ">
-            <li class="list-item"><a class="chip chip-simple chip-sm" href="#">
+            <li class="list-item"><a class="chip" href="#">
               <span class="chip-label"><span class="visually-hidden">Argomento: </span>Argomento 1</span>
             </a></li>
-            <li class="list-item"><a class="chip chip-simple chip-sm" href="#">
+            <li class="list-item"><a class="chip" href="#">
               <span class="chip-label"><span class="visually-hidden">Argomento: </span>Argomento 2</span>
             </a></li>
           </ul>
@@ -280,10 +280,10 @@ Per indicare l'autore del contenuto, usa l'elemento semantico `address` con clas
       <footer class="it-card-footer">
         <div class="it-card-taxonomy">
           <ul class="it-card-chips" aria-label="Argomenti correlati: ">
-            <li class="list-item"><a class="chip chip-simple chip-sm" href="#">
+            <li class="list-item"><a class="chip" href="#">
               <span class="chip-label"><span class="visually-hidden">Argomento: </span>Argomento 1</span>
             </a></li>
-            <li class="list-item"><a class="chip chip-simple chip-sm" href="#">
+            <li class="list-item"><a class="chip" href="#">
               <span class="chip-label"><span class="visually-hidden">Argomento: </span>Argomento 2</span>
             </a></li>
           </ul>
@@ -734,10 +734,10 @@ Negli esempi non abbiamo usato il `target` del link per favorire la normale navi
       <footer class="it-card-footer">
         <div class="it-card-taxonomy">
           <ul class="it-card-chips" aria-label="Argomenti correlati: ">
-            <li class="list-item"><a class="chip chip-simple chip-sm" href="#">
+            <li class="list-item"><a class="chip" href="#">
               <span class="chip-label"><span class="visually-hidden">Argomento: </span>Argomento 1</span>
             </a></li>
-            <li class="list-item"><a class="chip chip-simple chip-sm" href="#">
+            <li class="list-item"><a class="chip" href="#">
               <span class="chip-label"><span class="visually-hidden">Argomento: </span>Argomento 2</span>
             </a></li>
           </ul>
@@ -793,10 +793,10 @@ Negli esempi non abbiamo usato il `target` del link per favorire la normale navi
       <footer class="it-card-footer">
         <div class="it-card-taxonomy">
           <ul class="it-card-chips" aria-label="Argomenti correlati: ">
-            <li class="list-item"><a class="chip chip-simple chip-sm" href="#">
+            <li class="list-item"><a class="chip" href="#">
               <span class="chip-label"><span class="visually-hidden">Argomento: </span>Argomento 1</span>
             </a></li>
-            <li class="list-item"><a class="chip chip-simple chip-sm" href="#">
+            <li class="list-item"><a class="chip" href="#">
               <span class="chip-label"><span class="visually-hidden">Argomento: </span>Argomento 2</span>
             </a></li>
           </ul>
@@ -961,7 +961,7 @@ Ricorda di usare:
       </div>
       <footer class="it-card-footer">
         <div class="it-card-taxonomy">
-          <div class="chip chip-simple chip-sm chip-success">
+          <div class="chip chip-success">
             <span class="visually-hidden">Stato del servizio: </span><span class="chip-label">Attivo</span>
           </div>
         </div>
@@ -985,7 +985,7 @@ Ricorda di usare:
       </div>
       <footer class="it-card-footer">
         <div class="it-card-taxonomy">
-          <div class="chip chip-simple chip-sm chip-success">
+          <div class="chip chip-success">
             <span class="visually-hidden">Stato del bando: </span><span class="chip-label">Aperto</span>
           </div>
         </div>
@@ -2432,6 +2432,7 @@ Svolgi sempre test di usabilità con utenti che utilizzano tecnologie assistive 
 - La doppia classe `.card-profile` è stata sostituita da `.card-profile-content` per le card di tipo profilo e luogo.
 - Per le liste di card `.it-card-list` o di card collegate `list-group`, è consigliabile inserire nell'elemento `<ul>` l'attributo `role="list"` per ripristinare la semantica lista su Safari e VoiceOver (macOS/iOS).
 - Rimosso il componente card legacy (classi `.card`, deprecate) e la relativa documentazione `card-old`; migra alle classi `.it-card` documentate in questa pagina.
+- Nelle chip degli esempi è stata rimossa la classe `.chip-simple`, non più necessaria.
 {% endcapture %}{% include callout-breaking.html content=callout version="3.0.0" type="danger" %}
 
 {% capture callout %}

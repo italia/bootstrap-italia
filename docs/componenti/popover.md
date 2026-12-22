@@ -347,7 +347,7 @@ Le opzioni possono essere passate tramite attributi data o tramite JavaScript. P
           <tr>
               <td><code>template</code></td>
               <td>string</td>
-              <td><code>'&lt;div class="popover" role="popover"&gt;&lt;div class="popover-arrow"&gt;&lt;/div&gt;&lt;div class="popover-inner"&gt;&lt;/div&gt;&lt;/div&gt;'</code>
+              <td><code>'&lt;div class="popover" role="popover"&gt;&lt;div class="popover-arrow"&gt;&lt;/div&gt;&lt;div&gt;&lt;/div&gt;&lt;/div&gt;'</code>
               </td>
               <td>HTML di base da utilizzare durante la creazione del popover. Il <code>title</code> del popover verrà
                   iniettato in

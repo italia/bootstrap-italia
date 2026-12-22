@@ -12,7 +12,7 @@ La descrizione delle custom properties è in inglese perché risiede nei files `
 <h3 id="tipografia">Tipografia</h3>
 
 <div class="table-responsive" style="font-size: 1rem">
-  <table class="table table-simple">
+  <table class="table">
     <thead>
       <tr>
         <th>Variabile CSS</th>
@@ -75,7 +75,7 @@ fare riferimento ai file elencati nella colonna `"File SCSS"` per il dettaglio d
 <h3 id="icons">Icons</h3>
 
 <div class="table-responsive" style="font-size: 1rem">
-  <table class="table table-simple">
+  <table class="table">
     <thead>
       <tr>
         <th>Variabile CSS</th>
@@ -104,7 +104,7 @@ fare riferimento ai file elencati nella colonna `"File SCSS"` per il dettaglio d
 <h3 id="border">Border</h3>
 
 <div class="table-responsive" style="font-size: 1rem">
-  <table class="table table-simple">
+  <table class="table">
     <thead>
       <tr>
         <th>Variabile CSS</th>
@@ -136,7 +136,7 @@ fare riferimento ai file elencati nella colonna `"File SCSS"` per il dettaglio d
 <h3 id="sizing">Sizing</h3>
 
 <div class="table-responsive" style="font-size: 1rem">
-  <table class="table table-simple">
+  <table class="table">
     <thead>
       <tr>
         <th>Variabile CSS</th>
@@ -165,7 +165,7 @@ fare riferimento ai file elencati nella colonna `"File SCSS"` per il dettaglio d
 <h3 id="shadow">Shadow</h3>
 
 <div class="table-responsive" style="font-size: 1rem">
-  <table class="table table-simple">
+  <table class="table">
     <thead>
       <tr>
         <th>Variabile CSS</th>
@@ -194,7 +194,7 @@ fare riferimento ai file elencati nella colonna `"File SCSS"` per il dettaglio d
 <h3 id="spacing">Spacing</h3>
 
 <div class="table-responsive" style="font-size: 1rem">
-  <table class="table table-simple">
+  <table class="table">
     <thead>
       <tr>
         <th>Variabile CSS</th>
@@ -223,7 +223,7 @@ fare riferimento ai file elencati nella colonna `"File SCSS"` per il dettaglio d
 <h3 id="text-colors">Text colors</h3>
 
 <div class="table-responsive" style="font-size: 1rem">
-  <table class="table table-simple">
+  <table class="table">
     <thead>
       <tr>
         <th>Variabile CSS</th>
@@ -252,7 +252,7 @@ fare riferimento ai file elencati nella colonna `"File SCSS"` per il dettaglio d
 <h3 id="border-colors">Border colors</h3>
 
 <div class="table-responsive" style="font-size: 1rem">
-  <table class="table table-simple">
+  <table class="table">
     <thead>
       <tr>
         <th>Variabile CSS</th>
@@ -281,7 +281,7 @@ fare riferimento ai file elencati nella colonna `"File SCSS"` per il dettaglio d
 <h3 id="background-colors">Background colors</h3>
 
 <div class="table-responsive" style="font-size: 1rem">
-  <table class="table table-simple">
+  <table class="table">
     <thead>
       <tr>
         <th>Variabile CSS</th>
@@ -310,7 +310,7 @@ fare riferimento ai file elencati nella colonna `"File SCSS"` per il dettaglio d
 <h3 id="status-colors">Status colors</h3>
 
 <div class="table-responsive" style="font-size: 1rem">
-  <table class="table table-simple">
+  <table class="table">
     <thead>
       <tr>
         <th>Variabile CSS</th>
@@ -339,7 +339,7 @@ fare riferimento ai file elencati nella colonna `"File SCSS"` per il dettaglio d
 <h3 id="icon-colors">Icon colors</h3>
 
 <div class="table-responsive" style="font-size: 1rem">
-  <table class="table table-simple">
+  <table class="table">
     <thead>
       <tr>
         <th>Variabile CSS</th>
@@ -370,7 +370,7 @@ fare riferimento ai file elencati nella colonna `"File SCSS"` per il dettaglio d
 <h3 id="transitions">Transitions</h3>
 
 <div class="table-responsive" style="font-size: 1rem">
-  <table class="table table-simple">
+  <table class="table">
     <thead>
       <tr>
         <th>Variabile CSS</th>

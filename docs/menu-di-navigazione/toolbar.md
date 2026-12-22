@@ -72,7 +72,7 @@ La versione predefinita dell'elemento è quella con icone grandi e label.
 
 Applicando la classe `.toolbar-medium` si ottiene la dimensione media, con testo di dimensione leggermente inferiore. 
 
-In questo caso le label, nascoste visivamente, devono essere contenute in uno `<span>` con classe `.visually-hidden`, per rendere disponibile la descrizione agli screen reader.
+In questo caso le label, nascoste visivamente, devono essere contenute in uno `<span>` con classe `.visually-hidden`, per rendere disponibile la descrizione ai lettori di schermo.
 
 {% comment %}Example name: Media{% endcomment %}
 {% capture example %}
@@ -117,7 +117,7 @@ In questo caso le label, nascoste visivamente, devono essere contenute in uno `<
 
 Applicando la classe `.toolbar-small` si ottiene la dimensione piccola, con testo e icone di dimensione inferiore. Cambia anche il `padding` interno del componente.
 
-Anche in questo caso le label, nascoste visivamente, devono essere contenute in uno `<span>` con classe `.visually-hidden`, per rendere disponibile la descrizione agli screen reader.
+Anche in questo caso le label, nascoste visivamente, devono essere contenute in uno `<span>` con classe `.visually-hidden`, per rendere disponibile la descrizione ai lettori di schermo.
 
 {% comment %}Example name: Piccola{% endcomment %}
 {% capture example %}
@@ -169,7 +169,7 @@ Gli elementi disabilitati avranno invece una classe `.disabled` con ulteriori ac
 
 ## Divisori
 
-Per aggiungere degli elementi divisori fra gli elementi utilizzare dei tag `<li>` con classe `.toolbar-divider`, aggiungendo il ruolo separatore `role="separator"` per indicarne la presenza agli screen reader e `aria-orientation="vertical"` per indicarne l'orientamento.
+Per aggiungere degli elementi divisori fra gli elementi utilizzare dei tag `<li>` con classe `.toolbar-divider`, aggiungendo il ruolo separatore `role="separator"` per indicarne la presenza ai lettori di schermo e `aria-orientation="vertical"` per indicarne l'orientamento.
 
 {% comment %}Example name: Con divisori{% endcomment %}
 {% capture example %}
@@ -263,7 +263,7 @@ I Badge possono essere utilizzati per indicare contenuti non letti o alert di va
 
 ### Grande con Badge
 
-Nella dimensione grande i Badge possono contenere dei numeri. Il numero dei contenuti non letti o nuovi va indicato anche all'interno della label in uno `<span>` con classe `.visually-hidden` riservato agli screen reader.
+Nella dimensione grande i Badge possono contenere dei numeri. Il numero dei contenuti non letti o nuovi va indicato anche all'interno della label in uno `<span>` con classe `.visually-hidden` riservato ai lettori di schermo.
 
 {% comment %}Example name: Grande con badge{% endcomment %}
 {% capture example %}
@@ -308,7 +308,7 @@ Nella dimensione grande i Badge possono contenere dei numeri. Il numero dei cont
 
 ### Media con Badge
 
-Nella versione media i Badge non contengono numeri ma possono essere usati come alert generici. Il numero dei contenuti non letti o nuovi va indicato all'interno della label con classe `.visually-hidden` riservata agli screen reader.
+Nella versione media i Badge non contengono numeri ma possono essere usati come alert generici. Il numero dei contenuti non letti o nuovi va indicato all'interno della label con classe `.visually-hidden` riservata ai lettori di schermo.
 
 {% comment %}Example name: Media con badge{% endcomment %}
 {% capture example %}
@@ -359,7 +359,7 @@ Nella versione media i Badge non contengono numeri ma possono essere usati come 
 
 ### Piccola con Badge
 
-Nella dimensione piccola i Badge non contengono numeri ma possono essere usati come alert generici. Il numero dei contenuti non letti o nuovi va indicato all'interno della label con classe `.visually-hidden` riservata agli screen reader.
+Nella dimensione piccola i Badge non contengono numeri ma possono essere usati come alert generici. Il numero dei contenuti non letti o nuovi va indicato all'interno della label con classe `.visually-hidden` riservata ai lettori di schermo.
 
 {% comment %}Example name: Piccola con badge{% endcomment %}
 {% capture example %}
