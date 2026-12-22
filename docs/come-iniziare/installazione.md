@@ -40,7 +40,7 @@ La libreria è accessibile anche via CDN su [jsDelivr](https://www.jsdelivr.com/
 
 ### Con SASS
 
-Utilizzando SASS nella propria pipeline, puoi sfruttare le funzionalità del sistema di moduli per personalizzare variabili e ottimizzare il bundle finale.
+Utilizzando SASS nella propria pipeline, puoi sfruttare le funzionalità del sistema di moduli per configurare la build e ottimizzare il bundle finale.
 
 #### Metodo raccomandato: import completo
 
@@ -55,6 +55,29 @@ Per utilizzare l'intera libreria:
 
 Per maggiori dettagli sulla personalizzazione di colori e altre variabili, consulta la [guida alla personalizzazione delle variabili CSS]({{ site.baseurl }}/docs/personalizzare-la-libreria/variabili-css/).
 {% endcapture %}{% include callout.html content=callout type="info" %}
+
+#### Variabili Sass di configurazione
+
+Alcune variabili Sass decidono quali classi e media query vengono generate, e con quali valori. Dopo la compilazione non si possono più cambiare. Sono le uniche che puoi configurare, con `with`:
+
+- breakpoint e griglia: `$grid-breakpoints`, `$container-max-widths`, `$grid-gutter-widths`, `$grid-columns`, `$grid-row-columns`, `$grid-gutter-width`;
+- classi di spaziatura e di utility: `$spacer`, `$spacers`, `$utilities`;
+- prefisso delle variabili CSS: `$prefix` (predefinito `bsi-`);
+- opzioni: `$enable-grid-classes`, `$enable-cssgrid`, `$enable-container-classes`, `$enable-transitions`, `$enable-reduced-motion`, `$enable-smooth-scroll`, `$enable-button-pointers`, `$enable-negative-margins`, `$enable-important-utilities`.
+
+```text
+@use "bootstrap-italia/src/scss/bootstrap-italia.scss" with (
+  $grid-breakpoints: (xs: 0, sm: 576px, md: 768px, lg: 992px, xl: 1200px, xxl: 1600px),
+  $container-max-widths: (sm: 540px, md: 720px, lg: 960px, xl: 1176px, xxl: 1520px),
+  $enable-cssgrid: true
+);
+```
+
+Se passi una mappa, la tua sostituisce quella predefinita: riscrivi anche le voci che vuoi tenere. Fa eccezione `$utilities`, che si aggiunge a quella predefinita.
+
+Ogni altra variabile Sass passata con `with` ferma la compilazione con un errore. Colori, tipografia e componenti si personalizzano con le [variabili CSS]({{ site.baseurl }}/docs/personalizzare-la-libreria/variabili-css/).
+
+I nomi di queste variabili e le chiavi delle mappe che generano classi sono stabili per tutta la versione 3: una rimozione è preceduta da un avviso in compilazione e avviene solo in una versione major. I valori predefiniti possono invece cambiare in una versione minor.
 
 #### Ottimizzazione bundle: import selettivo
 Per importare solo i componenti necessari e ridurre le dimensioni del bundle finale:

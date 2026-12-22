@@ -40,6 +40,16 @@
   > p {
     max-width: 50rem;
   }
+
+  // Tables that match version 2 with version 3: equal columns, long names wrap on small screens
+  > .table-matches {
+    table-layout: fixed;
+
+    th,
+    td {
+      overflow-wrap: anywhere;
+    }
+  }
 }
 
 .bd-title {
