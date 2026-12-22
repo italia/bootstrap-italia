@@ -16,7 +16,8 @@
     "*.css",
     "*.scss",
     "dist/bootstrap-italia.esm.js",
-    "dist/plugins/init.js"
+    "dist/plugins/init.js",
+    "dist/plugins/player.js"
   ],
   "description": "Bootstrap Italia è un tema Bootstrap 5 per la creazione di applicazioni web nel pieno rispetto delle linee guida di design per i siti internet e i servizi digitali della PA",
   "homepage": "https://italia.github.io/bootstrap-italia/",
@@ -98,6 +99,8 @@
     "@popperjs/core": "^2.11.6",
     "@splidejs/splide": "^4.1.4",
     "@types/bootstrap": "^5.2.6",
+    "@videojs/html": "10.10.0",
+    "@videojs/youtube-video": "10.10.0",
     "animejs": "^3.2.1",
     "design-tokens-italia": "^1.4.0",
     "just-validate": "^4.3.0",

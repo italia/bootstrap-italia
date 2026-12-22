@@ -1,0 +1,101 @@
+@use '../base/config' as *;
+@use '../base/mixins/breakpoints' as *;
+
+// Component: player
+//
+// Description: Theme for the player based on Video.js 10. The controls live in the shadow DOM
+// of the Video.js skin: only its public --media-* properties are set here
+//
+
+// Properties
+//
+
+.it-player {
+  --#{$prefix}player-accent-color: var(--#{$prefix}color-background-primary); // Slider fill, active controls and menu items
+  --#{$prefix}player-accent-text-color: var(--#{$prefix}color-text-inverse); // Text and icons on the accent color
+  --#{$prefix}player-font-family: var(--#{$prefix}font-sans); // Font family of the controls
+  --#{$prefix}player-radius: 0; // Player corner radius
+  --#{$prefix}player-action-background: var(--#{$prefix}overlay-background-light); // Background of the links placed over the video
+  --#{$prefix}player-action-color: var(--#{$prefix}color-text-inverse); // Text and icon color of the links placed over the video
+}
+
+// Styles
+//
+
+/* stylelint-disable-next-line no-duplicate-selectors */
+.it-player {
+  // Public properties of the Video.js 10 skins
+  --media-accent-color: var(--#{$prefix}player-accent-color);
+  --media-accent-text-color: var(--#{$prefix}player-accent-text-color);
+  --media-font-family: var(--#{$prefix}player-font-family);
+  --media-border-radius: var(--#{$prefix}player-radius);
+  --media-border-color: transparent;
+  --media-controls-before-start: visible;
+  // The default is 16px: with 1rem the controls follow the text size chosen by the user, as long as
+  // the player is wide enough to fit them all (cqi: 1% of the player width)
+  --media-scale-unit: min(1rem, max(16px, 4cqi));
+
+  display: block;
+  width: 100%;
+  // The skin uses high z-index values: keep them inside the player
+  isolation: isolate;
+
+  // 16:9 until the browser knows the proportions of the video
+  > video,
+  > youtube-video {
+    aspect-ratio: auto 16 / 9;
+  }
+}
+
+// Until the consent is given the controls are neither visible nor focusable behind the overlay.
+// The proportions keep the space of the player while its content is skipped
+.acceptoverlayable.show .it-player {
+  aspect-ratio: 16 / 9;
+  content-visibility: hidden;
+}
+
+.it-player-action {
+  position: absolute;
+  top: var(--#{$prefix}spacing-xxs);
+  left: var(--#{$prefix}spacing-xxs);
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--#{$prefix}spacing-3xs);
+  padding: var(--#{$prefix}spacing-3xs) var(--#{$prefix}spacing-xxs);
+  color: var(--#{$prefix}player-action-color);
+  background-color: var(--#{$prefix}player-action-background);
+  opacity: 0;
+
+  &:hover {
+    color: var(--#{$prefix}player-action-color);
+  }
+
+  // .show follows the visibility of the controls, a focused link is never hidden
+  &.show,
+  &:focus {
+    opacity: 1;
+  }
+
+  .icon {
+    fill: currentcolor;
+  }
+}
+
+.player-transcription {
+  display: flex;
+  justify-content: center;
+  border: none;
+
+  .accordion-button {
+    border: none;
+  }
+
+  .accordion-item {
+    width: 100%;
+
+    @include media-breakpoint-up(lg) {
+      width: 75ch;
+    }
+  }
+}
