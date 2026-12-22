@@ -1,0 +1,3 @@
+// Optional stylesheet of the player based on Video.js 10, not part of bootstrap-italia.scss.
+// Load it after bootstrap-italia.min.css, which declares the tokens.
+@forward 'components/player';

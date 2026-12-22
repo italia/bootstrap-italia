@@ -119,9 +119,48 @@ export default [
       terser(),
     ],
   },
+  // Optional player based on Video.js 10: an ES module on its own, not part of the bundle.
+  // Video.js 10 has to be loaded as a module; languages are split in chunks, loaded on demand
+  {
+    input: { 'bootstrap-italia-player.min': 'src/js/bootstrap-italia-player.entry.js' },
+    // The language chunks import from the entry: without this, the entry would only be a stub
+    preserveEntrySignatures: 'allow-extension',
+    output: {
+      dir: 'dist/js',
+      format: 'es',
+      entryFileNames: '[name].js',
+      chunkFileNames: 'player/[name].js',
+    },
+    plugins: [
+      sass({
+        api: 'modern',
+        output: 'dist/css/bootstrap-italia-player.min.css',
+        options: {
+          style: 'compressed',
+          loadPaths: ['node_modules'],
+        },
+      }),
+      nodeResolve(),
+      babel({
+        babelHelpers: 'bundled',
+        exclude: 'node_modules/**',
+      }),
+      terser(),
+      // Same as the bundle: keep a copy in the generated site for local preview
+      copy({
+        targets: [
+          { src: 'dist/js/bootstrap-italia-player.min.js', dest: '_site/dist/js' },
+          { src: 'dist/js/player/*', dest: '_site/dist/js/player' },
+          { src: 'dist/css/bootstrap-italia-player.min.css', dest: '_site/dist/css' },
+        ],
+        hook: 'writeBundle',
+      }),
+    ],
+  },
   // ESM version
   {
-    input: 'src/js/bootstrap-italia.esm.js',
+    // The player has its own input: exporting it from the main file would load Video.js 10 for everyone
+    input: ['src/js/bootstrap-italia.esm.js', 'src/js/plugins/player.js'],
     watch: false,
     output: [
       {

@@ -3001,6 +3001,62 @@
             "variable-name": "--bsi-navscroll-divider-color"
         }
     ],
+    "it-player": [
+        {
+            "description": "Slider fill, active controls and menu items",
+            "files": [
+                "_player.scss"
+            ],
+            "other_values": [],
+            "value": "var(--bsi-color-background-primary)",
+            "variable-name": "--bsi-player-accent-color"
+        },
+        {
+            "description": "Text and icons on the accent color",
+            "files": [
+                "_player.scss"
+            ],
+            "other_values": [],
+            "value": "var(--bsi-color-text-inverse)",
+            "variable-name": "--bsi-player-accent-text-color"
+        },
+        {
+            "description": "Font family of the controls",
+            "files": [
+                "_player.scss"
+            ],
+            "other_values": [],
+            "value": "var(--bsi-font-sans)",
+            "variable-name": "--bsi-player-font-family"
+        },
+        {
+            "description": "Player corner radius",
+            "files": [
+                "_player.scss"
+            ],
+            "other_values": [],
+            "value": "0",
+            "variable-name": "--bsi-player-radius"
+        },
+        {
+            "description": "Background of the links placed over the video",
+            "files": [
+                "_player.scss"
+            ],
+            "other_values": [],
+            "value": "var(--bsi-overlay-background-light)",
+            "variable-name": "--bsi-player-action-background"
+        },
+        {
+            "description": "Text and icon color of the links placed over the video",
+            "files": [
+                "_player.scss"
+            ],
+            "other_values": [],
+            "value": "var(--bsi-color-text-inverse)",
+            "variable-name": "--bsi-player-action-color"
+        }
+    ],
     "it-timeline-wrapper": [
         {
             "description": "",
