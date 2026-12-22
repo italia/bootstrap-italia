@@ -169,7 +169,7 @@ Bootstrap Italia 3 adotta convenzioni chiare per distinguere classi CSS e variab
 
 - **API loadFonts()**
   - Versione 2: `loadFonts('/fonts')`
-  - Versione 3: `loadFonts('/fonts', { titillium: 'web' })` o `{ titillium: 'pro' }` per il secondo parametro. Retro-compatibile anche la versione senza il secondo parametro che carica "web" come predefinito. 
+  - Versione 3: `loadFonts('/fonts', { titillium: 'web' })` o `{ titillium: 'sans-pro' }` per il secondo parametro. Retro-compatibile anche la versione senza il secondo parametro che carica "web" come predefinito.
 
 ### Plugin JavaScript rimossi
 
