@@ -15,9 +15,17 @@ I popovers richiedono il [plugin tooltip]({{ site.baseurl }}/docs/componenti/too
 
 #### Accessibilità
 
-I popover funzionano sia con la tastiera che per gli utenti dotati di tecnologia assistiva.
-Allo stesso modo di quanto avviene per i [Tooltip]({{ site.baseurl }}/docs/componenti/tooltip/),
-il codice generato per i Popover è accessibile.
+I popover di solo testo si aprono anche da tastiera e il loro contenuto è associato al pulsante con `aria-describedby`,
+come avviene per i [Tooltip]({{ site.baseurl }}/docs/componenti/tooltip/).
+
+Se il popover contiene un link o un altro elemento interattivo servono invece alcune attenzioni, perché all'apertura il
+focus resta sul pulsante e il pannello viene aggiunto in fondo alla pagina:
+
+- indica in `data-bs-container` l'elemento che contiene il pulsante, così premendo Tab dal pulsante si arriva al link;
+- mantieni l'apertura al clic, che è quella predefinita: con `data-bs-trigger="focus"` o `data-bs-trigger="hover"` il link
+  non è raggiungibile da tastiera.
+
+Vedi l'esempio [Titolo con icona e link](#titolo-con-icona-e-link).
 {% endcapture %}{% include callout.html content=callout type="accessibility" %}
 
 Cose da sapere quando si utilizza il plugin popover:
@@ -68,7 +76,7 @@ Sono disponibili quattro opzioni: allineato in alto, a destra, in basso e a sini
   <div class="row">
     <div class="col-12 col-md-4"></div>
     <div class="col-12 col-md-4">
-      <button type="button" class="btn btn-secondary fade show" data-container="body" data-bs-toggle="popover" data-bs-placement="top" title="Titolo del Popover" data-bs-content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vel finibus augue." style="width:100%;">
+      <button type="button" class="btn btn-secondary fade show" data-bs-toggle="popover" data-bs-placement="top" title="Titolo del Popover" data-bs-content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vel finibus augue." style="width:100%;">
         Popover in alto
       </button>
     </div>
@@ -76,13 +84,13 @@ Sono disponibili quattro opzioni: allineato in alto, a destra, in basso e a sini
   </div>
   <div class="row mt-4">
     <div class="col-12 col-md-4">
-      <button type="button" class="btn btn-secondary fade show" data-container="body" data-bs-toggle="popover" data-bs-placement="right" title="Titolo del Popover" data-bs-content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vel finibus augue." style="width:100%;">
+      <button type="button" class="btn btn-secondary fade show" data-bs-toggle="popover" data-bs-placement="right" title="Titolo del Popover" data-bs-content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vel finibus augue." style="width:100%;">
         Popover a destra
       </button>
     </div>
     <div class="col-12 col-md-4"></div>
     <div class="col-12 col-md-4 mt-4 mt-md-0">
-      <button type="button" class="btn btn-secondary fade show" data-container="body" data-bs-toggle="popover" data-bs-placement="left" title="Titolo del Popover" data-bs-content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vel finibus augue." style="width:100%;">
+      <button type="button" class="btn btn-secondary fade show" data-bs-toggle="popover" data-bs-placement="left" title="Titolo del Popover" data-bs-content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vel finibus augue." style="width:100%;">
         Popover a sinistra
       </button>
     </div>
@@ -90,7 +98,7 @@ Sono disponibili quattro opzioni: allineato in alto, a destra, in basso e a sini
   <div class="row mt-4">
     <div class="col-12 col-md-4"></div>
     <div class="col-12 col-md-4">
-      <button type="button" class="btn btn-secondary fade show" data-container="body" data-bs-toggle="popover" data-bs-placement="bottom" title="Titolo del Popover" data-bs-content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vel finibus augue." style="width:100%;">
+      <button type="button" class="btn btn-secondary fade show" data-bs-toggle="popover" data-bs-placement="bottom" title="Titolo del Popover" data-bs-content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vel finibus augue." style="width:100%;">
         Popover in basso
       </button>
     </div>
@@ -107,11 +115,15 @@ L'icona va inclusa come HTML nell'attributo `title=""` subito prima del vero e p
 
 Il link come HTML nell'attributo `data-bs-content=""` dopo il contenuto testuale, con classe `.popover-inner-link`.
 
+Per rendere il link raggiungibile da tastiera subito dopo il pulsante, racchiudi il pulsante in un elemento e indicalo in `data-bs-container`.
+
 {% comment %}Example name: Con icona e link{% endcomment %}
 {% capture example %}
-<button type="button" class="btn btn-secondary fade show" data-container="body" data-bs-toggle="popover" data-bs-placement="top" data-bs-html="true" title="<svg class='icon'><use href='{{ site.baseurl }}/dist/svg/sprites.svg#it-help-circle'></use></svg> Titolo con icona" data-bs-content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vel finibus augue.<a href='#' class='popover-inner-link'>Leggi tutto<svg class='icon'><use href='{{ site.baseurl }}/dist/svg/sprites.svg#it-arrow-right'></use></svg></a>">
+<div id="popover-link-container">
+<button type="button" class="btn btn-secondary fade show" data-bs-container="#popover-link-container" data-bs-toggle="popover" data-bs-placement="top" data-bs-html="true" title="<svg class='icon'><use href='{{ site.baseurl }}/dist/svg/sprites.svg#it-help-circle'></use></svg> Titolo con icona" data-bs-content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vel finibus augue.<a href='#' class='popover-inner-link'>Leggi tutto<svg class='icon'><use href='{{ site.baseurl }}/dist/svg/sprites.svg#it-arrow-right'></use></svg></a>">
 Popover con icona e link
 </button>
+</div>
 {% endcapture %}{% include example.html content=example %}
 
 Prestare attenzione alla inizializzazione del Popover contenente le icone
@@ -130,7 +142,7 @@ Per aprire il Popover all'hover del mouse sull'elemento, aggiungere l'attributo 
 
 {% comment %}Example name: Modalità hover{% endcomment %}
 {% capture example %}
-<button type="button" class="btn btn-secondary fade show" data-container="body" data-bs-toggle="popover" data-bs-trigger="hover" data-bs-placement="right" data-html="true" title="Popover in Hover" data-bs-content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vel finibus augue.">
+<button type="button" class="btn btn-secondary fade show" data-bs-toggle="popover" data-bs-trigger="hover" data-bs-placement="right" title="Popover in Hover" data-bs-content="Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vel finibus augue.">
 Apertura in Hover
 </button>
 {% endcapture %}{% include example.html content=example %}
@@ -367,7 +379,7 @@ Le opzioni possono essere passate tramite attributi data o tramite JavaScript. P
           <tr>
               <td><code>trigger</code></td>
               <td>stringa</td>
-              <td><code>'hover focus'</code></td>
+              <td><code>'click'</code></td>
               <td>Come viene attivato il popover: clic, hover, focus, manuale. Puoi passare più trigger; separali
                   con uno spazio. <code>'manual'</code> indica che il popover verrà attivato a livello di programmazione
                   tramite
